@@ -55,6 +55,9 @@ members = [
     "examples/lottie",
     "examples/svg-in-3d",
     "examples/anamorphic-video",
+    "examples/super-enrique-world",
+    "examples/santa-claus-story",
+    "examples/santa-claus-story-en",
 ]
 
 [workspace.lints.rust]

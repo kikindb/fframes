@@ -1,0 +1,155 @@
+//! A 45-second, vertical Christmas story with timed karaoke captions.
+
+use fframes::captions::{CaptionMode, CaptionRect, Captions};
+use fframes::{
+    AudioMap, AudioTimestamp::*, AudioTrack, Color, Duration, FFramesContext, Frame, Svgr, Video,
+    include_media_dir,
+};
+
+include_media_dir!(pub struct SantaClausStoryEnMedia, "examples/santa-claus-story-en/media");
+
+pub const WIDTH: usize = 1080;
+pub const HEIGHT: usize = 1920;
+const CREAM: &str = "#fff4df";
+const GOLD: &str = "#ffd37a";
+
+pub struct SantaClausStoryEnVideo {
+    captions: Captions,
+}
+
+impl Default for SantaClausStoryEnVideo {
+    fn default() -> Self {
+        let captions = Captions::from_media(
+            "story-captions.json",
+            CaptionRect::new(74.0, 1455.0, 932.0, 280.0),
+        )
+        .font("DM Sans", 58)
+        .font_weight(500)
+        .mode(CaptionMode::Karaoke)
+        .active_fill(GOLD)
+        .upcoming_fill(CREAM)
+        .outline("#091326", 5.0);
+        Self { captions }
+    }
+}
+
+impl std::fmt::Debug for SantaClausStoryEnVideo {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("SantaClausStoryVideo")
+            .finish_non_exhaustive()
+    }
+}
+
+impl Video for SantaClausStoryEnVideo {
+    const FPS: usize = 30;
+    const WIDTH: usize = WIDTH;
+    const HEIGHT: usize = HEIGHT;
+    const BACKGROUND_COLOR: Color = Color::BLACK;
+
+    fn duration(&self) -> Duration<'_> {
+        Duration::Seconds(45.0)
+    }
+
+    fn audio(&self) -> AudioMap<'_> {
+        AudioMap::from([
+            AudioTrack::new("narration.wav", Second(0.0)..Eof)
+                .normalize_lufs(-16.0)
+                .fade_in(0.12)
+                .fade_out(0.8)
+                .voice(),
+            AudioTrack::new("winter-story.wav", Second(0.0)..Eof)
+                .gain_db(-12.0)
+                .fade_in(1.0)
+                .fade_out(2.0),
+        ])
+    }
+
+    fn render_frame<'a>(&'a self, mut frame: Frame, ctx: &FFramesContext<'a, '_>) -> Svgr<'a> {
+        let t = frame.seconds().clamp(0.0, 44.999);
+        let chapter = ((t / 5.0).floor() as usize).min(8);
+        let local = (t - chapter as f32 * 5.0) / 5.0;
+        let captions = self.captions.render(&mut frame, ctx);
+        let (eyebrow, title) = match chapter {
+            0 => ("MYRA · 4TH CENTURY", "NICHOLAS"),
+            1 => ("A LEGEND OF GENEROSITY", "A GIFT IN SECRET"),
+            2 => ("EUROPE · THE NETHERLANDS", "SINTERKLAAS"),
+            3 => ("ACROSS THE ATLANTIC", "SANTA CLAUS"),
+            4 => ("THE FAR NORTH", "THE WORKSHOP"),
+            5 => ("CHRISTMAS EVE", "TAKE FLIGHT!"),
+            6 => ("ABOVE SLEEPING ROOFS", "A MAGICAL NIGHT"),
+            7 => ("BENEATH THE TREE", "A SURPRISE"),
+            _ => ("THE MAGIC LIVES ON", "KINDNESS"),
+        };
+        let title_scale = 0.96 + (1.0 - (local - 0.5).abs() * 0.08).max(0.0) * 0.04;
+        let title_y = 245.0 - (1.0 - local.min(0.35) / 0.35) * 24.0;
+        let art_name = match chapter {
+            0 => "scene-01-myra.jpg",
+            1 => "scene-02-kindness.jpg",
+            2 => "scene-03-sinterklaas.jpg",
+            3 => "scene-04-atlantic.jpg",
+            4 => "scene-05-workshop.jpg",
+            5 => "scene-06-flight.jpg",
+            6 => "scene-07-rooftop.jpg",
+            7 => "scene-08-christmas-morning.jpg",
+            _ => "scene-09-sharing.jpg",
+        };
+        let illustration = ctx
+            .get_image(art_name)
+            .map(|image| storybook_art(image, local))
+            .unwrap_or_else(Svgr::empty);
+        let fade = if t > 44.1 {
+            ((45.0 - t) / 0.9).clamp(0.0, 1.0)
+        } else {
+            1.0
+        };
+
+        fframes::svgr!(
+            <svg xmlns="http://www.w3.org/2000/svg" width={WIDTH} height={HEIGHT} viewBox="0 0 1080 1920">
+                <defs>
+                    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#101b3a" />
+                        <stop offset="0.55" stop-color="#244969" />
+                        <stop offset="1" stop-color="#b7cbd0" />
+                    </linearGradient>
+                    <linearGradient id="top-shade" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#091326" stop-opacity="0.82" />
+                        <stop offset="0.72" stop-color="#091326" stop-opacity="0.34" />
+                        <stop offset="1" stop-color="#091326" stop-opacity="0" />
+                    </linearGradient>
+                    <linearGradient id="caption-shade" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#0d1930" stop-opacity="0.05" />
+                        <stop offset="1" stop-color="#0d1930" stop-opacity="0.97" />
+                    </linearGradient>
+                </defs>
+
+                <rect width="1080" height="1920" fill="url(#night)" />
+                {illustration}
+                <rect width="1080" height="390" fill="url(#top-shade)" />
+                <text x="540" y="112" text-anchor="middle" font-family="DM Sans" font-size="22" font-weight="700" letter-spacing="5" fill={GOLD}>{eyebrow}</text>
+                <text x="540" y={title_y} text-anchor="middle" font-family="DM Sans" font-size="58" font-weight="700" letter-spacing="1.4" fill={CREAM} transform={format!("translate(540 0) scale({title_scale} 1) translate(-540 0)")}>{title}</text>
+
+                <g opacity={fade}>
+                    <rect x="0" y="1320" width="1080" height="600" fill="url(#caption-shade)" />
+                    <rect x="54" y="1400" width="972" height="385" rx="44" fill="#09152a" fill-opacity="0.58" stroke="#fff4df" stroke-opacity="0.18" stroke-width="2" />
+                    <path d="M116 1432 H964" stroke={GOLD} stroke-opacity="0.72" stroke-width="3" stroke-linecap="round" />
+                    {captions}
+                    <g font-family="DM Sans" fill={CREAM} opacity="0.62">
+                        <circle cx="540" cy="1825" r="5" fill={GOLD} />
+                        <text x="540" y="1870" text-anchor="middle" font-size="18" letter-spacing="4">"A CHRISTMAS STORY"</text>
+                    </g>
+                </g>
+            </svg>
+        )
+    }
+}
+
+fn storybook_art<'a>(image: &'a fframes::media::ImageData<'a>, local: f32) -> Svgr<'a> {
+    let href = image.href();
+    let scale = 1.015 + local * 0.025;
+    let drift = (local - 0.5) * 14.0;
+    fframes::svgr!(
+        <g transform={format!("translate({drift} -12) translate(540 810) scale({scale}) translate(-540 -810)")}>
+            <image href={href} x="0" y="0" width="1080" height="1620" preserveAspectRatio="xMidYMid slice" />
+        </g>
+    )
+}

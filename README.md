@@ -32,6 +32,11 @@ Start with a skill and ask your favorite AI agent to make something you want. Th
 npx skills add https://fframes.studio
 ```
 
+## Video projects
+
+See [three rendered video examples](examples/README.md), including a gameplay promo and the
+English and Spanish Santa stories.
+
 ## Here is how your videos composed in the code 
 
 Every frame is an SVG tree returned by a Rust function, written with the `svgr!` macro. From

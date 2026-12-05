@@ -1,0 +1,608 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.075,
+      "words": [
+        {
+          "text": "Long",
+          "start": 0.0,
+          "end": 0.285
+        },
+        {
+          "text": "ago,",
+          "start": 0.285,
+          "end": 0.642
+        },
+        {
+          "text": "Nicholas",
+          "start": 0.642,
+          "end": 1.213
+        },
+        {
+          "text": "lived",
+          "start": 1.213,
+          "end": 1.569
+        },
+        {
+          "text": "in",
+          "start": 1.569,
+          "end": 1.712
+        },
+        {
+          "text": "Myra,",
+          "start": 1.712,
+          "end": 2.14
+        },
+        {
+          "text": "known",
+          "start": 2.14,
+          "end": 2.497
+        },
+        {
+          "text": "for",
+          "start": 2.497,
+          "end": 2.711
+        },
+        {
+          "text": "his",
+          "start": 2.711,
+          "end": 2.925
+        },
+        {
+          "text": "generous",
+          "start": 2.925,
+          "end": 3.496
+        },
+        {
+          "text": "heart.",
+          "start": 3.496,
+          "end": 3.995
+        }
+      ]
+    },
+    {
+      "start": 4.255,
+      "end": 9.38,
+      "words": [
+        {
+          "text": "Legend",
+          "start": 4.255,
+          "end": 4.694
+        },
+        {
+          "text": "says",
+          "start": 4.694,
+          "end": 4.986
+        },
+        {
+          "text": "he",
+          "start": 4.986,
+          "end": 5.132
+        },
+        {
+          "text": "helped",
+          "start": 5.132,
+          "end": 5.571
+        },
+        {
+          "text": "families",
+          "start": 5.571,
+          "end": 6.156
+        },
+        {
+          "text": "in",
+          "start": 6.156,
+          "end": 6.302
+        },
+        {
+          "text": "secret,",
+          "start": 6.302,
+          "end": 6.887
+        },
+        {
+          "text": "leaving",
+          "start": 6.887,
+          "end": 7.399
+        },
+        {
+          "text": "gifts",
+          "start": 7.399,
+          "end": 7.765
+        },
+        {
+          "text": "when",
+          "start": 7.765,
+          "end": 8.057
+        },
+        {
+          "text": "hope",
+          "start": 8.057,
+          "end": 8.349
+        },
+        {
+          "text": "felt",
+          "start": 8.349,
+          "end": 8.642
+        },
+        {
+          "text": "far",
+          "start": 8.642,
+          "end": 8.861
+        },
+        {
+          "text": "away.",
+          "start": 8.861,
+          "end": 9.3
+        }
+      ]
+    },
+    {
+      "start": 9.56,
+      "end": 14.21,
+      "words": [
+        {
+          "text": "His",
+          "start": 9.56,
+          "end": 9.759
+        },
+        {
+          "text": "story",
+          "start": 9.759,
+          "end": 10.09
+        },
+        {
+          "text": "crossed",
+          "start": 10.09,
+          "end": 10.553
+        },
+        {
+          "text": "Europe.",
+          "start": 10.553,
+          "end": 11.083
+        },
+        {
+          "text": "In",
+          "start": 11.083,
+          "end": 11.216
+        },
+        {
+          "text": "the",
+          "start": 11.216,
+          "end": 11.414
+        },
+        {
+          "text": "Netherlands,",
+          "start": 11.414,
+          "end": 12.276
+        },
+        {
+          "text": "people",
+          "start": 12.276,
+          "end": 12.673
+        },
+        {
+          "text": "called",
+          "start": 12.673,
+          "end": 13.07
+        },
+        {
+          "text": "him",
+          "start": 13.07,
+          "end": 13.269
+        },
+        {
+          "text": "Sinterklaas.",
+          "start": 13.269,
+          "end": 14.13
+        }
+      ]
+    },
+    {
+      "start": 14.39,
+      "end": 19.715,
+      "words": [
+        {
+          "text": "Across",
+          "start": 14.39,
+          "end": 14.846
+        },
+        {
+          "text": "the",
+          "start": 14.846,
+          "end": 15.074
+        },
+        {
+          "text": "ocean,",
+          "start": 15.074,
+          "end": 15.606
+        },
+        {
+          "text": "that",
+          "start": 15.606,
+          "end": 15.91
+        },
+        {
+          "text": "name",
+          "start": 15.91,
+          "end": 16.214
+        },
+        {
+          "text": "became",
+          "start": 16.214,
+          "end": 16.67
+        },
+        {
+          "text": "Santa",
+          "start": 16.67,
+          "end": 17.051
+        },
+        {
+          "text": "Claus,",
+          "start": 17.051,
+          "end": 17.583
+        },
+        {
+          "text": "a",
+          "start": 17.583,
+          "end": 17.735
+        },
+        {
+          "text": "Christmas",
+          "start": 17.735,
+          "end": 18.419
+        },
+        {
+          "text": "legend",
+          "start": 18.419,
+          "end": 18.875
+        },
+        {
+          "text": "of",
+          "start": 18.875,
+          "end": 19.027
+        },
+        {
+          "text": "its",
+          "start": 19.027,
+          "end": 19.255
+        },
+        {
+          "text": "own.",
+          "start": 19.255,
+          "end": 19.635
+        }
+      ]
+    },
+    {
+      "start": 19.895,
+      "end": 24.82,
+      "words": [
+        {
+          "text": "Stories",
+          "start": 19.895,
+          "end": 20.353
+        },
+        {
+          "text": "placed",
+          "start": 20.353,
+          "end": 20.746
+        },
+        {
+          "text": "him",
+          "start": 20.746,
+          "end": 20.943
+        },
+        {
+          "text": "at",
+          "start": 20.943,
+          "end": 21.074
+        },
+        {
+          "text": "the",
+          "start": 21.074,
+          "end": 21.27
+        },
+        {
+          "text": "North",
+          "start": 21.27,
+          "end": 21.597
+        },
+        {
+          "text": "Pole,",
+          "start": 21.597,
+          "end": 21.99
+        },
+        {
+          "text": "where",
+          "start": 21.99,
+          "end": 22.318
+        },
+        {
+          "text": "a",
+          "start": 22.318,
+          "end": 22.448
+        },
+        {
+          "text": "workshop",
+          "start": 22.448,
+          "end": 22.972
+        },
+        {
+          "text": "brimmed",
+          "start": 22.972,
+          "end": 23.431
+        },
+        {
+          "text": "with",
+          "start": 23.431,
+          "end": 23.692
+        },
+        {
+          "text": "toys",
+          "start": 23.692,
+          "end": 23.954
+        },
+        {
+          "text": "and",
+          "start": 23.954,
+          "end": 24.151
+        },
+        {
+          "text": "letters.",
+          "start": 24.151,
+          "end": 24.74
+        }
+      ]
+    },
+    {
+      "start": 25.0,
+      "end": 29.275,
+      "words": [
+        {
+          "text": "On",
+          "start": 25.0,
+          "end": 25.138
+        },
+        {
+          "text": "Christmas",
+          "start": 25.138,
+          "end": 25.756
+        },
+        {
+          "text": "Eve,",
+          "start": 25.756,
+          "end": 26.1
+        },
+        {
+          "text": "he",
+          "start": 26.1,
+          "end": 26.238
+        },
+        {
+          "text": "takes",
+          "start": 26.238,
+          "end": 26.582
+        },
+        {
+          "text": "to",
+          "start": 26.582,
+          "end": 26.719
+        },
+        {
+          "text": "the",
+          "start": 26.719,
+          "end": 26.926
+        },
+        {
+          "text": "sky",
+          "start": 26.926,
+          "end": 27.132
+        },
+        {
+          "text": "with",
+          "start": 27.132,
+          "end": 27.407
+        },
+        {
+          "text": "reindeer",
+          "start": 27.407,
+          "end": 27.957
+        },
+        {
+          "text": "leading",
+          "start": 27.957,
+          "end": 28.439
+        },
+        {
+          "text": "his",
+          "start": 28.439,
+          "end": 28.645
+        },
+        {
+          "text": "sleigh.",
+          "start": 28.645,
+          "end": 29.195
+        }
+      ]
+    },
+    {
+      "start": 29.455,
+      "end": 33.08,
+      "words": [
+        {
+          "text": "While",
+          "start": 29.455,
+          "end": 29.777
+        },
+        {
+          "text": "homes",
+          "start": 29.777,
+          "end": 30.1
+        },
+        {
+          "text": "are",
+          "start": 30.1,
+          "end": 30.293
+        },
+        {
+          "text": "sleeping,",
+          "start": 30.293,
+          "end": 30.937
+        },
+        {
+          "text": "he",
+          "start": 30.937,
+          "end": 31.066
+        },
+        {
+          "text": "leaves",
+          "start": 31.066,
+          "end": 31.453
+        },
+        {
+          "text": "presents",
+          "start": 31.453,
+          "end": 31.969
+        },
+        {
+          "text": "beneath",
+          "start": 31.969,
+          "end": 32.42
+        },
+        {
+          "text": "the",
+          "start": 32.42,
+          "end": 32.613
+        },
+        {
+          "text": "tree.",
+          "start": 32.613,
+          "end": 33.0
+        }
+      ]
+    },
+    {
+      "start": 33.26,
+      "end": 38.835,
+      "words": [
+        {
+          "text": "The",
+          "start": 33.26,
+          "end": 33.471
+        },
+        {
+          "text": "heart",
+          "start": 33.471,
+          "end": 33.824
+        },
+        {
+          "text": "of",
+          "start": 33.824,
+          "end": 33.964
+        },
+        {
+          "text": "the",
+          "start": 33.964,
+          "end": 34.176
+        },
+        {
+          "text": "story",
+          "start": 34.176,
+          "end": 34.528
+        },
+        {
+          "text": "has",
+          "start": 34.528,
+          "end": 34.739
+        },
+        {
+          "text": "always",
+          "start": 34.739,
+          "end": 35.162
+        },
+        {
+          "text": "been",
+          "start": 35.162,
+          "end": 35.444
+        },
+        {
+          "text": "kindness:",
+          "start": 35.444,
+          "end": 36.148
+        },
+        {
+          "text": "giving,",
+          "start": 36.148,
+          "end": 36.712
+        },
+        {
+          "text": "sharing,",
+          "start": 36.712,
+          "end": 37.346
+        },
+        {
+          "text": "and",
+          "start": 37.346,
+          "end": 37.557
+        },
+        {
+          "text": "caring",
+          "start": 37.557,
+          "end": 37.98
+        },
+        {
+          "text": "for",
+          "start": 37.98,
+          "end": 38.191
+        },
+        {
+          "text": "others.",
+          "start": 38.191,
+          "end": 38.755
+        }
+      ]
+    },
+    {
+      "start": 39.015,
+      "end": 42.14,
+      "words": [
+        {
+          "text": "And",
+          "start": 39.015,
+          "end": 39.238
+        },
+        {
+          "text": "every",
+          "start": 39.238,
+          "end": 39.609
+        },
+        {
+          "text": "Christmas,",
+          "start": 39.609,
+          "end": 40.426
+        },
+        {
+          "text": "the",
+          "start": 40.426,
+          "end": 40.649
+        },
+        {
+          "text": "wonder",
+          "start": 40.649,
+          "end": 41.095
+        },
+        {
+          "text": "begins",
+          "start": 41.095,
+          "end": 41.54
+        },
+        {
+          "text": "again.",
+          "start": 41.54,
+          "end": 42.06
+        }
+      ]
+    }
+  ]
+}

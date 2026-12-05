@@ -1,0 +1,528 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.475,
+      "words": [
+        {
+          "text": "Hace",
+          "start": 0.0,
+          "end": 0.297
+        },
+        {
+          "text": "muchos",
+          "start": 0.297,
+          "end": 0.742
+        },
+        {
+          "text": "siglos,",
+          "start": 0.742,
+          "end": 1.335
+        },
+        {
+          "text": "en",
+          "start": 1.335,
+          "end": 1.483
+        },
+        {
+          "text": "Mira,",
+          "start": 1.483,
+          "end": 1.928
+        },
+        {
+          "text": "vivía",
+          "start": 1.928,
+          "end": 2.299
+        },
+        {
+          "text": "Nicolás,",
+          "start": 2.299,
+          "end": 2.966
+        },
+        {
+          "text": "famoso",
+          "start": 2.966,
+          "end": 3.411
+        },
+        {
+          "text": "por",
+          "start": 3.411,
+          "end": 3.633
+        },
+        {
+          "text": "su",
+          "start": 3.633,
+          "end": 3.782
+        },
+        {
+          "text": "bondad.",
+          "start": 3.782,
+          "end": 4.375
+        }
+      ]
+    },
+    {
+      "start": 5.025,
+      "end": 9.85,
+      "words": [
+        {
+          "text": "Cuenta",
+          "start": 5.025,
+          "end": 5.49
+        },
+        {
+          "text": "la",
+          "start": 5.49,
+          "end": 5.645
+        },
+        {
+          "text": "leyenda",
+          "start": 5.645,
+          "end": 6.187
+        },
+        {
+          "text": "que",
+          "start": 6.187,
+          "end": 6.419
+        },
+        {
+          "text": "ayudaba",
+          "start": 6.419,
+          "end": 6.961
+        },
+        {
+          "text": "en",
+          "start": 6.961,
+          "end": 7.116
+        },
+        {
+          "text": "secreto",
+          "start": 7.116,
+          "end": 7.659
+        },
+        {
+          "text": "a",
+          "start": 7.659,
+          "end": 7.814
+        },
+        {
+          "text": "quienes",
+          "start": 7.814,
+          "end": 8.356
+        },
+        {
+          "text": "más",
+          "start": 8.356,
+          "end": 8.588
+        },
+        {
+          "text": "lo",
+          "start": 8.588,
+          "end": 8.743
+        },
+        {
+          "text": "necesitaban.",
+          "start": 8.743,
+          "end": 9.75
+        }
+      ]
+    },
+    {
+      "start": 10.4,
+      "end": 14.575,
+      "words": [
+        {
+          "text": "Su",
+          "start": 10.4,
+          "end": 10.548
+        },
+        {
+          "text": "historia",
+          "start": 10.548,
+          "end": 11.141
+        },
+        {
+          "text": "llegó",
+          "start": 11.141,
+          "end": 11.511
+        },
+        {
+          "text": "a",
+          "start": 11.511,
+          "end": 11.66
+        },
+        {
+          "text": "los",
+          "start": 11.66,
+          "end": 11.882
+        },
+        {
+          "text": "Países",
+          "start": 11.882,
+          "end": 12.326
+        },
+        {
+          "text": "Bajos.",
+          "start": 12.326,
+          "end": 12.845
+        },
+        {
+          "text": "Allí",
+          "start": 12.845,
+          "end": 13.141
+        },
+        {
+          "text": "nació",
+          "start": 13.141,
+          "end": 13.512
+        },
+        {
+          "text": "Sinterklaas.",
+          "start": 13.512,
+          "end": 14.475
+        }
+      ]
+    },
+    {
+      "start": 15.125,
+      "end": 19.75,
+      "words": [
+        {
+          "text": "Luego",
+          "start": 15.125,
+          "end": 15.529
+        },
+        {
+          "text": "cruzó",
+          "start": 15.529,
+          "end": 15.933
+        },
+        {
+          "text": "el",
+          "start": 15.933,
+          "end": 16.095
+        },
+        {
+          "text": "océano.",
+          "start": 16.095,
+          "end": 16.741
+        },
+        {
+          "text": "Su",
+          "start": 16.741,
+          "end": 16.903
+        },
+        {
+          "text": "nombre",
+          "start": 16.903,
+          "end": 17.388
+        },
+        {
+          "text": "cambió:",
+          "start": 17.388,
+          "end": 18.034
+        },
+        {
+          "text": "ahora",
+          "start": 18.034,
+          "end": 18.438
+        },
+        {
+          "text": "era",
+          "start": 18.438,
+          "end": 18.68
+        },
+        {
+          "text": "Santa",
+          "start": 18.68,
+          "end": 19.084
+        },
+        {
+          "text": "Claus.",
+          "start": 19.084,
+          "end": 19.65
+        }
+      ]
+    },
+    {
+      "start": 20.3,
+      "end": 24.7,
+      "words": [
+        {
+          "text": "Los",
+          "start": 20.3,
+          "end": 20.515
+        },
+        {
+          "text": "cuentos",
+          "start": 20.515,
+          "end": 21.017
+        },
+        {
+          "text": "lo",
+          "start": 21.017,
+          "end": 21.16
+        },
+        {
+          "text": "llevaron",
+          "start": 21.16,
+          "end": 21.733
+        },
+        {
+          "text": "al",
+          "start": 21.733,
+          "end": 21.877
+        },
+        {
+          "text": "Polo",
+          "start": 21.877,
+          "end": 22.163
+        },
+        {
+          "text": "Norte,",
+          "start": 22.163,
+          "end": 22.665
+        },
+        {
+          "text": "a",
+          "start": 22.665,
+          "end": 22.808
+        },
+        {
+          "text": "un",
+          "start": 22.808,
+          "end": 22.952
+        },
+        {
+          "text": "taller",
+          "start": 22.952,
+          "end": 23.382
+        },
+        {
+          "text": "lleno",
+          "start": 23.382,
+          "end": 23.74
+        },
+        {
+          "text": "de",
+          "start": 23.74,
+          "end": 23.883
+        },
+        {
+          "text": "juguetes.",
+          "start": 23.883,
+          "end": 24.6
+        }
+      ]
+    },
+    {
+      "start": 25.25,
+      "end": 28.95,
+      "words": [
+        {
+          "text": "En",
+          "start": 25.25,
+          "end": 25.394
+        },
+        {
+          "text": "Nochebuena,",
+          "start": 25.394,
+          "end": 26.258
+        },
+        {
+          "text": "vuela",
+          "start": 26.258,
+          "end": 26.618
+        },
+        {
+          "text": "en",
+          "start": 26.618,
+          "end": 26.762
+        },
+        {
+          "text": "su",
+          "start": 26.762,
+          "end": 26.906
+        },
+        {
+          "text": "trineo,",
+          "start": 26.906,
+          "end": 27.482
+        },
+        {
+          "text": "guiado",
+          "start": 27.482,
+          "end": 27.914
+        },
+        {
+          "text": "por",
+          "start": 27.914,
+          "end": 28.13
+        },
+        {
+          "text": "sus",
+          "start": 28.13,
+          "end": 28.346
+        },
+        {
+          "text": "renos.",
+          "start": 28.346,
+          "end": 28.85
+        }
+      ]
+    },
+    {
+      "start": 29.5,
+      "end": 33.225,
+      "words": [
+        {
+          "text": "Mientras",
+          "start": 29.5,
+          "end": 30.117
+        },
+        {
+          "text": "todos",
+          "start": 30.117,
+          "end": 30.503
+        },
+        {
+          "text": "duermen,",
+          "start": 30.503,
+          "end": 31.197
+        },
+        {
+          "text": "deja",
+          "start": 31.197,
+          "end": 31.505
+        },
+        {
+          "text": "regalos",
+          "start": 31.505,
+          "end": 32.045
+        },
+        {
+          "text": "junto",
+          "start": 32.045,
+          "end": 32.431
+        },
+        {
+          "text": "al",
+          "start": 32.431,
+          "end": 32.585
+        },
+        {
+          "text": "árbol.",
+          "start": 32.585,
+          "end": 33.125
+        }
+      ]
+    },
+    {
+      "start": 33.775,
+      "end": 37.9,
+      "words": [
+        {
+          "text": "Pero",
+          "start": 33.775,
+          "end": 34.11
+        },
+        {
+          "text": "su",
+          "start": 34.11,
+          "end": 34.278
+        },
+        {
+          "text": "mayor",
+          "start": 34.278,
+          "end": 34.697
+        },
+        {
+          "text": "regalo",
+          "start": 34.697,
+          "end": 35.201
+        },
+        {
+          "text": "es",
+          "start": 35.201,
+          "end": 35.368
+        },
+        {
+          "text": "compartir",
+          "start": 35.368,
+          "end": 36.123
+        },
+        {
+          "text": "y",
+          "start": 36.123,
+          "end": 36.291
+        },
+        {
+          "text": "pensar",
+          "start": 36.291,
+          "end": 36.794
+        },
+        {
+          "text": "en",
+          "start": 36.794,
+          "end": 36.961
+        },
+        {
+          "text": "los",
+          "start": 36.961,
+          "end": 37.213
+        },
+        {
+          "text": "demás.",
+          "start": 37.213,
+          "end": 37.8
+        }
+      ]
+    },
+    {
+      "start": 38.45,
+      "end": 41.55,
+      "words": [
+        {
+          "text": "Y",
+          "start": 38.45,
+          "end": 38.604
+        },
+        {
+          "text": "cada",
+          "start": 38.604,
+          "end": 38.912
+        },
+        {
+          "text": "Navidad,",
+          "start": 38.912,
+          "end": 39.604
+        },
+        {
+          "text": "la",
+          "start": 39.604,
+          "end": 39.758
+        },
+        {
+          "text": "magia",
+          "start": 39.758,
+          "end": 40.142
+        },
+        {
+          "text": "vuelve",
+          "start": 40.142,
+          "end": 40.604
+        },
+        {
+          "text": "a",
+          "start": 40.604,
+          "end": 40.758
+        },
+        {
+          "text": "empezar.",
+          "start": 40.758,
+          "end": 41.45
+        }
+      ]
+    }
+  ]
+}
