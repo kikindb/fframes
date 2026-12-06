@@ -114,6 +114,21 @@ fn test_audio_map_resolve() {
     );
 }
 
+#[test]
+fn audio_map_collects_the_files_its_timestamps_measure() {
+    use AudioTimestamp::{DurationOfAudio, Eof, Second};
+
+    let map = AudioMap::from([(
+        "music.wav",
+        DurationOfAudio("intro.wav")..Eof + DurationOfAudio("voice.wav") + Second(1.),
+    )]);
+
+    assert_eq!(
+        map.used_audio_files::<Vec<_>>().unwrap(),
+        ["intro.wav", "music.wav", "voice.wav"]
+    );
+}
+
 /// `include_media_dir!` mixes audio down to mono unless it gets the `stereo` option.
 mod embedded_audio_channels {
     use crate::StaticMediaProvider;
@@ -152,5 +167,17 @@ mod embedded_audio_channels {
         let (mixed, right) = channels(&media.tone_wav);
         assert!(right.is_none());
         assert!(mixed.iter().any(|s| s.abs() > 0.05));
+    }
+
+    #[test]
+    fn new_and_prepare_share_embedded_static_data() {
+        let from_new = mono::Media::new().unwrap();
+        let from_prepare = mono::Media::prepare().unwrap();
+        let (crate::AudioData::Preloaded(a), crate::AudioData::Preloaded(b)) =
+            (&from_new.tone_wav, &from_prepare.tone_wav)
+        else {
+            panic!("embedded audio is preloaded");
+        };
+        assert!(std::ptr::eq(a.samples.as_ptr(), b.samples.as_ptr()));
     }
 }
