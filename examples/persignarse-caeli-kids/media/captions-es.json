@@ -1,0 +1,349 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.725,
+      "words": [
+        {
+          "text": "Hoy",
+          "start": 0.0,
+          "end": 0.256
+        },
+        {
+          "text": "aprenderemos",
+          "start": 0.256,
+          "end": 1.28
+        },
+        {
+          "text": "a",
+          "start": 1.28,
+          "end": 1.45
+        },
+        {
+          "text": "persignarnos.",
+          "start": 1.45,
+          "end": 2.645
+        }
+      ]
+    },
+    {
+      "start": 4.025,
+      "end": 7.225,
+      "words": [
+        {
+          "text": "Es",
+          "start": 4.025,
+          "end": 4.194
+        },
+        {
+          "text": "un",
+          "start": 4.194,
+          "end": 4.362
+        },
+        {
+          "text": "gesto",
+          "start": 4.362,
+          "end": 4.784
+        },
+        {
+          "text": "sencillo",
+          "start": 4.784,
+          "end": 5.459
+        },
+        {
+          "text": "para",
+          "start": 5.459,
+          "end": 5.796
+        },
+        {
+          "text": "empezar",
+          "start": 5.796,
+          "end": 6.386
+        },
+        {
+          "text": "a",
+          "start": 6.386,
+          "end": 6.555
+        },
+        {
+          "text": "rezar.",
+          "start": 6.555,
+          "end": 7.145
+        }
+      ]
+    },
+    {
+      "start": 8.525,
+      "end": 11.35,
+      "words": [
+        {
+          "text": "Con",
+          "start": 8.525,
+          "end": 8.782
+        },
+        {
+          "text": "tu",
+          "start": 8.782,
+          "end": 8.954
+        },
+        {
+          "text": "mano",
+          "start": 8.954,
+          "end": 9.297
+        },
+        {
+          "text": "derecha,",
+          "start": 9.297,
+          "end": 10.069
+        },
+        {
+          "text": "toca",
+          "start": 10.069,
+          "end": 10.412
+        },
+        {
+          "text": "tu",
+          "start": 10.412,
+          "end": 10.584
+        },
+        {
+          "text": "frente.",
+          "start": 10.584,
+          "end": 11.27
+        }
+      ]
+    },
+    {
+      "start": 12.65,
+      "end": 15.075,
+      "words": [
+        {
+          "text": "Baja",
+          "start": 12.65,
+          "end": 13.041
+        },
+        {
+          "text": "la",
+          "start": 13.041,
+          "end": 13.236
+        },
+        {
+          "text": "mano",
+          "start": 13.236,
+          "end": 13.627
+        },
+        {
+          "text": "hasta",
+          "start": 13.627,
+          "end": 14.116
+        },
+        {
+          "text": "el",
+          "start": 14.116,
+          "end": 14.311
+        },
+        {
+          "text": "pecho.",
+          "start": 14.311,
+          "end": 14.995
+        }
+      ]
+    },
+    {
+      "start": 16.375,
+      "end": 18.5,
+      "words": [
+        {
+          "text": "Toca",
+          "start": 16.375,
+          "end": 16.731
+        },
+        {
+          "text": "tu",
+          "start": 16.731,
+          "end": 16.908
+        },
+        {
+          "text": "hombro",
+          "start": 16.908,
+          "end": 17.442
+        },
+        {
+          "text": "izquierdo.",
+          "start": 17.442,
+          "end": 18.42
+        }
+      ]
+    },
+    {
+      "start": 19.8,
+      "end": 22.6,
+      "words": [
+        {
+          "text": "Luego,",
+          "start": 19.8,
+          "end": 20.344
+        },
+        {
+          "text": "el",
+          "start": 20.344,
+          "end": 20.499
+        },
+        {
+          "text": "hombro",
+          "start": 20.499,
+          "end": 20.966
+        },
+        {
+          "text": "derecho.",
+          "start": 20.966,
+          "end": 21.665
+        },
+        {
+          "text": "Despacito.",
+          "start": 21.665,
+          "end": 22.52
+        }
+      ]
+    },
+    {
+      "start": 23.9,
+      "end": 26.35,
+      "words": [
+        {
+          "text": "Junta",
+          "start": 23.9,
+          "end": 24.374
+        },
+        {
+          "text": "las",
+          "start": 24.374,
+          "end": 24.658
+        },
+        {
+          "text": "manos",
+          "start": 24.658,
+          "end": 25.132
+        },
+        {
+          "text": "y",
+          "start": 25.132,
+          "end": 25.322
+        },
+        {
+          "text": "di:",
+          "start": 25.322,
+          "end": 25.701
+        },
+        {
+          "text": "Amén.",
+          "start": 25.701,
+          "end": 26.27
+        }
+      ]
+    },
+    {
+      "start": 27.65,
+      "end": 30.05,
+      "words": [
+        {
+          "text": "Dios",
+          "start": 27.65,
+          "end": 28.053
+        },
+        {
+          "text": "te",
+          "start": 28.053,
+          "end": 28.255
+        },
+        {
+          "text": "acompaña",
+          "start": 28.255,
+          "end": 29.062
+        },
+        {
+          "text": "y",
+          "start": 29.062,
+          "end": 29.264
+        },
+        {
+          "text": "te",
+          "start": 29.264,
+          "end": 29.466
+        },
+        {
+          "text": "ama.",
+          "start": 29.466,
+          "end": 29.97
+        }
+      ]
+    },
+    {
+      "start": 31.35,
+      "end": 34.625,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 31.35,
+          "end": 31.705
+        },
+        {
+          "text": "me",
+          "start": 31.705,
+          "end": 31.883
+        },
+        {
+          "text": "gusta",
+          "start": 31.883,
+          "end": 32.326
+        },
+        {
+          "text": "y",
+          "start": 32.326,
+          "end": 32.504
+        },
+        {
+          "text": "suscríbete",
+          "start": 32.504,
+          "end": 33.391
+        },
+        {
+          "text": "a",
+          "start": 33.391,
+          "end": 33.569
+        },
+        {
+          "text": "Caeli",
+          "start": 33.569,
+          "end": 34.013
+        },
+        {
+          "text": "Kids.",
+          "start": 34.013,
+          "end": 34.545
+        }
+      ]
+    },
+    {
+      "start": 35.925,
+      "end": 37.65,
+      "words": [
+        {
+          "text": "¡Nos",
+          "start": 35.925,
+          "end": 36.233
+        },
+        {
+          "text": "vemos",
+          "start": 36.233,
+          "end": 36.748
+        },
+        {
+          "text": "pronto!",
+          "start": 36.748,
+          "end": 37.57
+        }
+      ]
+    }
+  ]
+}

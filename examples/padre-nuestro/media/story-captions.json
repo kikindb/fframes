@@ -1,0 +1,442 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 3.975,
+      "words": [
+        {
+          "text": "Vamos",
+          "start": 0.0,
+          "end": 0.51
+        },
+        {
+          "text": "a",
+          "start": 0.51,
+          "end": 0.714
+        },
+        {
+          "text": "rezar",
+          "start": 0.714,
+          "end": 1.224
+        },
+        {
+          "text": "juntos,",
+          "start": 1.224,
+          "end": 2.039
+        },
+        {
+          "text": "con",
+          "start": 2.039,
+          "end": 2.345
+        },
+        {
+          "text": "calma",
+          "start": 2.345,
+          "end": 2.855
+        },
+        {
+          "text": "y",
+          "start": 2.855,
+          "end": 3.059
+        },
+        {
+          "text": "cariño.",
+          "start": 3.059,
+          "end": 3.875
+        }
+      ]
+    },
+    {
+      "start": 5.325,
+      "end": 10.925,
+      "words": [
+        {
+          "text": "Padre",
+          "start": 5.325,
+          "end": 5.807
+        },
+        {
+          "text": "nuestro,",
+          "start": 5.807,
+          "end": 6.676
+        },
+        {
+          "text": "que",
+          "start": 6.676,
+          "end": 6.965
+        },
+        {
+          "text": "estás",
+          "start": 6.965,
+          "end": 7.448
+        },
+        {
+          "text": "en",
+          "start": 7.448,
+          "end": 7.641
+        },
+        {
+          "text": "el",
+          "start": 7.641,
+          "end": 7.834
+        },
+        {
+          "text": "cielo,",
+          "start": 7.834,
+          "end": 8.509
+        },
+        {
+          "text": "santificado",
+          "start": 8.509,
+          "end": 9.571
+        },
+        {
+          "text": "sea",
+          "start": 9.571,
+          "end": 9.86
+        },
+        {
+          "text": "tu",
+          "start": 9.86,
+          "end": 10.053
+        },
+        {
+          "text": "Nombre;",
+          "start": 10.053,
+          "end": 10.825
+        }
+      ]
+    },
+    {
+      "start": 12.275,
+      "end": 14.825,
+      "words": [
+        {
+          "text": "venga",
+          "start": 12.275,
+          "end": 12.785
+        },
+        {
+          "text": "a",
+          "start": 12.785,
+          "end": 12.99
+        },
+        {
+          "text": "nosotros",
+          "start": 12.99,
+          "end": 13.806
+        },
+        {
+          "text": "tu",
+          "start": 13.806,
+          "end": 14.01
+        },
+        {
+          "text": "reino;",
+          "start": 14.01,
+          "end": 14.725
+        }
+      ]
+    },
+    {
+      "start": 16.175,
+      "end": 20.275,
+      "words": [
+        {
+          "text": "hágase",
+          "start": 16.175,
+          "end": 16.76
+        },
+        {
+          "text": "tu",
+          "start": 16.76,
+          "end": 16.955
+        },
+        {
+          "text": "voluntad",
+          "start": 16.955,
+          "end": 17.736
+        },
+        {
+          "text": "en",
+          "start": 17.736,
+          "end": 17.931
+        },
+        {
+          "text": "la",
+          "start": 17.931,
+          "end": 18.126
+        },
+        {
+          "text": "tierra",
+          "start": 18.126,
+          "end": 18.712
+        },
+        {
+          "text": "como",
+          "start": 18.712,
+          "end": 19.102
+        },
+        {
+          "text": "en",
+          "start": 19.102,
+          "end": 19.297
+        },
+        {
+          "text": "el",
+          "start": 19.297,
+          "end": 19.492
+        },
+        {
+          "text": "cielo.",
+          "start": 19.492,
+          "end": 20.175
+        }
+      ]
+    },
+    {
+      "start": 21.625,
+      "end": 24.9,
+      "words": [
+        {
+          "text": "Danos",
+          "start": 21.625,
+          "end": 22.172
+        },
+        {
+          "text": "hoy",
+          "start": 22.172,
+          "end": 22.501
+        },
+        {
+          "text": "nuestro",
+          "start": 22.501,
+          "end": 23.267
+        },
+        {
+          "text": "pan",
+          "start": 23.267,
+          "end": 23.596
+        },
+        {
+          "text": "de",
+          "start": 23.596,
+          "end": 23.815
+        },
+        {
+          "text": "cada",
+          "start": 23.815,
+          "end": 24.253
+        },
+        {
+          "text": "día;",
+          "start": 24.253,
+          "end": 24.8
+        }
+      ]
+    },
+    {
+      "start": 26.25,
+      "end": 32.975,
+      "words": [
+        {
+          "text": "perdona",
+          "start": 26.25,
+          "end": 26.885
+        },
+        {
+          "text": "nuestras",
+          "start": 26.885,
+          "end": 27.611
+        },
+        {
+          "text": "ofensas,",
+          "start": 27.611,
+          "end": 28.428
+        },
+        {
+          "text": "como",
+          "start": 28.428,
+          "end": 28.791
+        },
+        {
+          "text": "también",
+          "start": 28.791,
+          "end": 29.426
+        },
+        {
+          "text": "nosotros",
+          "start": 29.426,
+          "end": 30.152
+        },
+        {
+          "text": "perdonamos",
+          "start": 30.152,
+          "end": 31.06
+        },
+        {
+          "text": "a",
+          "start": 31.06,
+          "end": 31.241
+        },
+        {
+          "text": "los",
+          "start": 31.241,
+          "end": 31.514
+        },
+        {
+          "text": "que",
+          "start": 31.514,
+          "end": 31.786
+        },
+        {
+          "text": "nos",
+          "start": 31.786,
+          "end": 32.058
+        },
+        {
+          "text": "ofenden;",
+          "start": 32.058,
+          "end": 32.875
+        }
+      ]
+    },
+    {
+      "start": 34.325,
+      "end": 39.45,
+      "words": [
+        {
+          "text": "no",
+          "start": 34.325,
+          "end": 34.515
+        },
+        {
+          "text": "nos",
+          "start": 34.515,
+          "end": 34.799
+        },
+        {
+          "text": "dejes",
+          "start": 34.799,
+          "end": 35.273
+        },
+        {
+          "text": "caer",
+          "start": 35.273,
+          "end": 35.652
+        },
+        {
+          "text": "en",
+          "start": 35.652,
+          "end": 35.842
+        },
+        {
+          "text": "la",
+          "start": 35.842,
+          "end": 36.032
+        },
+        {
+          "text": "tentación,",
+          "start": 36.032,
+          "end": 37.075
+        },
+        {
+          "text": "y",
+          "start": 37.075,
+          "end": 37.264
+        },
+        {
+          "text": "líbranos",
+          "start": 37.264,
+          "end": 38.023
+        },
+        {
+          "text": "del",
+          "start": 38.023,
+          "end": 38.307
+        },
+        {
+          "text": "mal.",
+          "start": 38.307,
+          "end": 38.781
+        },
+        {
+          "text": "Amén.",
+          "start": 38.781,
+          "end": 39.35
+        }
+      ]
+    },
+    {
+      "start": 40.8,
+      "end": 45.225,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 40.8,
+          "end": 41.084
+        },
+        {
+          "text": "me",
+          "start": 41.084,
+          "end": 41.225
+        },
+        {
+          "text": "gusta",
+          "start": 41.225,
+          "end": 41.58
+        },
+        {
+          "text": "y",
+          "start": 41.58,
+          "end": 41.722
+        },
+        {
+          "text": "suscríbete",
+          "start": 41.722,
+          "end": 42.431
+        },
+        {
+          "text": "a",
+          "start": 42.431,
+          "end": 42.573
+        },
+        {
+          "text": "Caeli",
+          "start": 42.573,
+          "end": 42.927
+        },
+        {
+          "text": "Kids",
+          "start": 42.927,
+          "end": 43.211
+        },
+        {
+          "text": "para",
+          "start": 43.211,
+          "end": 43.494
+        },
+        {
+          "text": "más",
+          "start": 43.494,
+          "end": 43.707
+        },
+        {
+          "text": "oraciones",
+          "start": 43.707,
+          "end": 44.345
+        },
+        {
+          "text": "en",
+          "start": 44.345,
+          "end": 44.487
+        },
+        {
+          "text": "familia.",
+          "start": 44.487,
+          "end": 45.125
+        }
+      ]
+    }
+  ]
+}

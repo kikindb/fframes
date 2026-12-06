@@ -1,9 +1,9 @@
 # The Story of Santa Claus
 
-A 45-second vertical story (1080 × 1920, 30 fps), narrated in American English with word-by-word
+A 50-second vertical story (1080 × 1920, 30 fps), narrated in American English with word-by-word
 karaoke captions. Nine original, coordinated storybook paintings give the film one visual style;
 fframes adds a subtle camera move, scene titles and captions. It renders with fframes, Skia and
-Metal on macOS.
+Metal on macOS. A five-second Caeli Kids outro asks viewers to like and subscribe.
 
 ## Files
 

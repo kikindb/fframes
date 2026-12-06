@@ -34,8 +34,8 @@ npx skills add https://fframes.studio
 
 ## Video projects
 
-See [three rendered video examples](examples/README.md), including a gameplay promo and the
-English and Spanish Santa stories.
+See the [rendered video projects](examples/README.md), including game promos, Christmas stories,
+and bilingual Caeli Kids prayers.
 
 ## Here is how your videos composed in the code 
 

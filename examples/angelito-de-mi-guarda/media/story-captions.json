@@ -1,0 +1,351 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.475,
+      "words": [
+        {
+          "text": "Cierra",
+          "start": 0.0,
+          "end": 0.61
+        },
+        {
+          "text": "tus",
+          "start": 0.61,
+          "end": 0.916
+        },
+        {
+          "text": "ojos",
+          "start": 0.916,
+          "end": 1.323
+        },
+        {
+          "text": "y",
+          "start": 1.323,
+          "end": 1.526
+        },
+        {
+          "text": "escucha",
+          "start": 1.526,
+          "end": 2.238
+        },
+        {
+          "text": "esta",
+          "start": 2.238,
+          "end": 2.645
+        },
+        {
+          "text": "oración",
+          "start": 2.645,
+          "end": 3.358
+        },
+        {
+          "text": "con",
+          "start": 3.358,
+          "end": 3.663
+        },
+        {
+          "text": "calma.",
+          "start": 3.663,
+          "end": 4.375
+        }
+      ]
+    },
+    {
+      "start": 5.575,
+      "end": 9.175,
+      "words": [
+        {
+          "text": "Angelito",
+          "start": 5.575,
+          "end": 6.375
+        },
+        {
+          "text": "de",
+          "start": 6.375,
+          "end": 6.575
+        },
+        {
+          "text": "mi",
+          "start": 6.575,
+          "end": 6.775
+        },
+        {
+          "text": "guarda,",
+          "start": 6.775,
+          "end": 7.575
+        },
+        {
+          "text": "dulce",
+          "start": 7.575,
+          "end": 8.075
+        },
+        {
+          "text": "compañía,",
+          "start": 8.075,
+          "end": 9.075
+        }
+      ]
+    },
+    {
+      "start": 10.275,
+      "end": 13.9,
+      "words": [
+        {
+          "text": "no",
+          "start": 10.275,
+          "end": 10.495
+        },
+        {
+          "text": "me",
+          "start": 10.495,
+          "end": 10.716
+        },
+        {
+          "text": "desampares",
+          "start": 10.716,
+          "end": 11.817
+        },
+        {
+          "text": "ni",
+          "start": 11.817,
+          "end": 12.037
+        },
+        {
+          "text": "de",
+          "start": 12.037,
+          "end": 12.258
+        },
+        {
+          "text": "noche",
+          "start": 12.258,
+          "end": 12.809
+        },
+        {
+          "text": "ni",
+          "start": 12.809,
+          "end": 13.029
+        },
+        {
+          "text": "de",
+          "start": 13.029,
+          "end": 13.249
+        },
+        {
+          "text": "día.",
+          "start": 13.249,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "start": 15.0,
+      "end": 18.125,
+      "words": [
+        {
+          "text": "No",
+          "start": 15.0,
+          "end": 15.202
+        },
+        {
+          "text": "me",
+          "start": 15.202,
+          "end": 15.403
+        },
+        {
+          "text": "dejes",
+          "start": 15.403,
+          "end": 15.907
+        },
+        {
+          "text": "solo,",
+          "start": 15.907,
+          "end": 16.512
+        },
+        {
+          "text": "que",
+          "start": 16.512,
+          "end": 16.815
+        },
+        {
+          "text": "me",
+          "start": 16.815,
+          "end": 17.017
+        },
+        {
+          "text": "perdería.",
+          "start": 17.017,
+          "end": 18.025
+        }
+      ]
+    },
+    {
+      "start": 19.225,
+      "end": 22.5,
+      "words": [
+        {
+          "text": "Hasta",
+          "start": 19.225,
+          "end": 19.721
+        },
+        {
+          "text": "que",
+          "start": 19.721,
+          "end": 20.019
+        },
+        {
+          "text": "me",
+          "start": 20.019,
+          "end": 20.217
+        },
+        {
+          "text": "pongas",
+          "start": 20.217,
+          "end": 20.812
+        },
+        {
+          "text": "en",
+          "start": 20.812,
+          "end": 21.011
+        },
+        {
+          "text": "paz",
+          "start": 21.011,
+          "end": 21.309
+        },
+        {
+          "text": "y",
+          "start": 21.309,
+          "end": 21.507
+        },
+        {
+          "text": "alegría,",
+          "start": 21.507,
+          "end": 22.4
+        }
+      ]
+    },
+    {
+      "start": 23.6,
+      "end": 28.0,
+      "words": [
+        {
+          "text": "con",
+          "start": 23.6,
+          "end": 23.887
+        },
+        {
+          "text": "todos",
+          "start": 23.887,
+          "end": 24.364
+        },
+        {
+          "text": "los",
+          "start": 24.364,
+          "end": 24.651
+        },
+        {
+          "text": "santos,",
+          "start": 24.651,
+          "end": 25.416
+        },
+        {
+          "text": "Jesús,",
+          "start": 25.416,
+          "end": 26.084
+        },
+        {
+          "text": "José",
+          "start": 26.084,
+          "end": 26.467
+        },
+        {
+          "text": "y",
+          "start": 26.467,
+          "end": 26.658
+        },
+        {
+          "text": "María.",
+          "start": 26.658,
+          "end": 27.327
+        },
+        {
+          "text": "Amén.",
+          "start": 27.327,
+          "end": 27.9
+        }
+      ]
+    },
+    {
+      "start": 34.0,
+      "end": 38.075,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 34.0,
+          "end": 34.284
+        },
+        {
+          "text": "me",
+          "start": 34.284,
+          "end": 34.426
+        },
+        {
+          "text": "gusta",
+          "start": 34.426,
+          "end": 34.781
+        },
+        {
+          "text": "y",
+          "start": 34.781,
+          "end": 34.923
+        },
+        {
+          "text": "suscríbete",
+          "start": 34.923,
+          "end": 35.633
+        },
+        {
+          "text": "a",
+          "start": 35.633,
+          "end": 35.775
+        },
+        {
+          "text": "Caeli",
+          "start": 35.775,
+          "end": 36.129
+        },
+        {
+          "text": "Kids",
+          "start": 36.129,
+          "end": 36.413
+        },
+        {
+          "text": "para",
+          "start": 36.413,
+          "end": 36.697
+        },
+        {
+          "text": "más",
+          "start": 36.697,
+          "end": 36.91
+        },
+        {
+          "text": "momentos",
+          "start": 36.91,
+          "end": 37.478
+        },
+        {
+          "text": "de",
+          "start": 37.478,
+          "end": 37.62
+        },
+        {
+          "text": "paz.",
+          "start": 37.62,
+          "end": 37.975
+        }
+      ]
+    }
+  ]
+}

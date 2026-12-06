@@ -58,6 +58,17 @@ members = [
     "examples/super-enrique-world",
     "examples/santa-claus-story",
     "examples/santa-claus-story-en",
+    "examples/reyes-magos-story",
+    "examples/reyes-magos-story-en",
+    "examples/angelito-de-mi-guarda",
+    "examples/guardian-angel-prayer",
+    "examples/padre-nuestro",
+    "examples/our-father-prayer",
+    "examples/persignarse-caeli-kids",
+    "examples/blessing-before-meals",
+    "examples/bendicion-de-los-alimentos",
+    "examples/ave-maria-prayer",
+    "examples/hail-mary-prayer",
 ]
 
 [workspace.lints.rust]

@@ -15,7 +15,7 @@ if (voice.status !== 0) throw new Error(voice.stderr || "Kokoro voice generation
 process.stdout.write(voice.stdout);
 
 const sampleRate = 48000;
-const duration = 45;
+const duration = 50;
 const samples = new Float32Array(sampleRate * duration);
 const chordProgression = [
   [50, 54, 57, 62], // D major

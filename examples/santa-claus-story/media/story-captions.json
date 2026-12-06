@@ -523,6 +523,72 @@
           "end": 41.45
         }
       ]
+    },
+    {
+      "start": 45.0,
+      "end": 49.225,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 45.0,
+          "end": 45.3
+        },
+        {
+          "text": "me",
+          "start": 45.3,
+          "end": 45.45
+        },
+        {
+          "text": "gusta",
+          "start": 45.45,
+          "end": 45.825
+        },
+        {
+          "text": "y",
+          "start": 45.825,
+          "end": 45.975
+        },
+        {
+          "text": "suscríbete",
+          "start": 45.975,
+          "end": 46.725
+        },
+        {
+          "text": "a",
+          "start": 46.725,
+          "end": 46.875
+        },
+        {
+          "text": "Caeli",
+          "start": 46.875,
+          "end": 47.25
+        },
+        {
+          "text": "Kids",
+          "start": 47.25,
+          "end": 47.55
+        },
+        {
+          "text": "para",
+          "start": 47.55,
+          "end": 47.85
+        },
+        {
+          "text": "ver",
+          "start": 47.85,
+          "end": 48.075
+        },
+        {
+          "text": "más",
+          "start": 48.075,
+          "end": 48.3
+        },
+        {
+          "text": "historias.",
+          "start": 48.3,
+          "end": 49.125
+        }
+      ]
     }
   ]
 }

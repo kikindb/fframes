@@ -1,0 +1,497 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.55,
+      "words": [
+        {
+          "text": "Before",
+          "start": 0.0,
+          "end": 0.571
+        },
+        {
+          "text": "we",
+          "start": 0.571,
+          "end": 0.761
+        },
+        {
+          "text": "eat,",
+          "start": 0.761,
+          "end": 1.236
+        },
+        {
+          "text": "let",
+          "start": 1.236,
+          "end": 1.522
+        },
+        {
+          "text": "us",
+          "start": 1.522,
+          "end": 1.712
+        },
+        {
+          "text": "pause",
+          "start": 1.712,
+          "end": 2.187
+        },
+        {
+          "text": "and",
+          "start": 2.187,
+          "end": 2.473
+        },
+        {
+          "text": "thank",
+          "start": 2.473,
+          "end": 2.948
+        },
+        {
+          "text": "God",
+          "start": 2.948,
+          "end": 3.234
+        },
+        {
+          "text": "for",
+          "start": 3.234,
+          "end": 3.519
+        },
+        {
+          "text": "this",
+          "start": 3.519,
+          "end": 3.899
+        },
+        {
+          "text": "meal.",
+          "start": 3.899,
+          "end": 4.47
+        }
+      ]
+    },
+    {
+      "start": 5.45,
+      "end": 9.475,
+      "words": [
+        {
+          "text": "Jesus,",
+          "start": 5.45,
+          "end": 6.092
+        },
+        {
+          "text": "bless",
+          "start": 6.092,
+          "end": 6.551
+        },
+        {
+          "text": "this",
+          "start": 6.551,
+          "end": 6.918
+        },
+        {
+          "text": "food",
+          "start": 6.918,
+          "end": 7.285
+        },
+        {
+          "text": "that",
+          "start": 7.285,
+          "end": 7.652
+        },
+        {
+          "text": "we",
+          "start": 7.652,
+          "end": 7.835
+        },
+        {
+          "text": "are",
+          "start": 7.835,
+          "end": 8.111
+        },
+        {
+          "text": "about",
+          "start": 8.111,
+          "end": 8.569
+        },
+        {
+          "text": "to",
+          "start": 8.569,
+          "end": 8.753
+        },
+        {
+          "text": "share.",
+          "start": 8.753,
+          "end": 9.395
+        }
+      ]
+    },
+    {
+      "start": 10.375,
+      "end": 13.925,
+      "words": [
+        {
+          "text": "Thank",
+          "start": 10.375,
+          "end": 10.788
+        },
+        {
+          "text": "you",
+          "start": 10.788,
+          "end": 11.036
+        },
+        {
+          "text": "for",
+          "start": 11.036,
+          "end": 11.284
+        },
+        {
+          "text": "everyone",
+          "start": 11.284,
+          "end": 11.945
+        },
+        {
+          "text": "who",
+          "start": 11.945,
+          "end": 12.193
+        },
+        {
+          "text": "prepared",
+          "start": 12.193,
+          "end": 12.854
+        },
+        {
+          "text": "it",
+          "start": 12.854,
+          "end": 13.019
+        },
+        {
+          "text": "with",
+          "start": 13.019,
+          "end": 13.349
+        },
+        {
+          "text": "care.",
+          "start": 13.349,
+          "end": 13.845
+        }
+      ]
+    },
+    {
+      "start": 14.825,
+      "end": 19.575,
+      "words": [
+        {
+          "text": "Thank",
+          "start": 14.825,
+          "end": 15.235
+        },
+        {
+          "text": "you",
+          "start": 15.235,
+          "end": 15.48
+        },
+        {
+          "text": "for",
+          "start": 15.48,
+          "end": 15.726
+        },
+        {
+          "text": "the",
+          "start": 15.726,
+          "end": 15.972
+        },
+        {
+          "text": "earth,",
+          "start": 15.972,
+          "end": 16.546
+        },
+        {
+          "text": "water,",
+          "start": 16.546,
+          "end": 17.119
+        },
+        {
+          "text": "and",
+          "start": 17.119,
+          "end": 17.365
+        },
+        {
+          "text": "sunshine",
+          "start": 17.365,
+          "end": 18.02
+        },
+        {
+          "text": "that",
+          "start": 18.02,
+          "end": 18.348
+        },
+        {
+          "text": "helped",
+          "start": 18.348,
+          "end": 18.84
+        },
+        {
+          "text": "it",
+          "start": 18.84,
+          "end": 19.003
+        },
+        {
+          "text": "grow.",
+          "start": 19.003,
+          "end": 19.495
+        }
+      ]
+    },
+    {
+      "start": 20.475,
+      "end": 24.95,
+      "words": [
+        {
+          "text": "Thank",
+          "start": 20.475,
+          "end": 20.906
+        },
+        {
+          "text": "you",
+          "start": 20.906,
+          "end": 21.164
+        },
+        {
+          "text": "for",
+          "start": 21.164,
+          "end": 21.423
+        },
+        {
+          "text": "our",
+          "start": 21.423,
+          "end": 21.681
+        },
+        {
+          "text": "family",
+          "start": 21.681,
+          "end": 22.199
+        },
+        {
+          "text": "and",
+          "start": 22.199,
+          "end": 22.457
+        },
+        {
+          "text": "everyone",
+          "start": 22.457,
+          "end": 23.146
+        },
+        {
+          "text": "gathered",
+          "start": 23.146,
+          "end": 23.836
+        },
+        {
+          "text": "at",
+          "start": 23.836,
+          "end": 24.008
+        },
+        {
+          "text": "our",
+          "start": 24.008,
+          "end": 24.267
+        },
+        {
+          "text": "table.",
+          "start": 24.267,
+          "end": 24.87
+        }
+      ]
+    },
+    {
+      "start": 25.85,
+      "end": 29.7,
+      "words": [
+        {
+          "text": "Please",
+          "start": 25.85,
+          "end": 26.331
+        },
+        {
+          "text": "care",
+          "start": 26.331,
+          "end": 26.652
+        },
+        {
+          "text": "for",
+          "start": 26.652,
+          "end": 26.893
+        },
+        {
+          "text": "those",
+          "start": 26.893,
+          "end": 27.294
+        },
+        {
+          "text": "who",
+          "start": 27.294,
+          "end": 27.534
+        },
+        {
+          "text": "do",
+          "start": 27.534,
+          "end": 27.695
+        },
+        {
+          "text": "not",
+          "start": 27.695,
+          "end": 27.936
+        },
+        {
+          "text": "have",
+          "start": 27.936,
+          "end": 28.256
+        },
+        {
+          "text": "enough",
+          "start": 28.256,
+          "end": 28.738
+        },
+        {
+          "text": "food",
+          "start": 28.738,
+          "end": 29.059
+        },
+        {
+          "text": "today.",
+          "start": 29.059,
+          "end": 29.62
+        }
+      ]
+    },
+    {
+      "start": 30.6,
+      "end": 34.875,
+      "words": [
+        {
+          "text": "Amen.",
+          "start": 30.6,
+          "end": 31.172
+        },
+        {
+          "text": "Now",
+          "start": 31.172,
+          "end": 31.458
+        },
+        {
+          "text": "let",
+          "start": 31.458,
+          "end": 31.744
+        },
+        {
+          "text": "us",
+          "start": 31.744,
+          "end": 31.935
+        },
+        {
+          "text": "enjoy",
+          "start": 31.935,
+          "end": 32.411
+        },
+        {
+          "text": "our",
+          "start": 32.411,
+          "end": 32.698
+        },
+        {
+          "text": "meal",
+          "start": 32.698,
+          "end": 33.079
+        },
+        {
+          "text": "and",
+          "start": 33.079,
+          "end": 33.365
+        },
+        {
+          "text": "share",
+          "start": 33.365,
+          "end": 33.842
+        },
+        {
+          "text": "with",
+          "start": 33.842,
+          "end": 34.223
+        },
+        {
+          "text": "love.",
+          "start": 34.223,
+          "end": 34.795
+        }
+      ]
+    },
+    {
+      "start": 35.775,
+      "end": 41.4,
+      "words": [
+        {
+          "text": "Please",
+          "start": 35.775,
+          "end": 36.295
+        },
+        {
+          "text": "like",
+          "start": 36.295,
+          "end": 36.641
+        },
+        {
+          "text": "this",
+          "start": 36.641,
+          "end": 36.988
+        },
+        {
+          "text": "video",
+          "start": 36.988,
+          "end": 37.421
+        },
+        {
+          "text": "and",
+          "start": 37.421,
+          "end": 37.681
+        },
+        {
+          "text": "subscribe",
+          "start": 37.681,
+          "end": 38.461
+        },
+        {
+          "text": "to",
+          "start": 38.461,
+          "end": 38.634
+        },
+        {
+          "text": "Caeli",
+          "start": 38.634,
+          "end": 39.067
+        },
+        {
+          "text": "Kids",
+          "start": 39.067,
+          "end": 39.414
+        },
+        {
+          "text": "for",
+          "start": 39.414,
+          "end": 39.674
+        },
+        {
+          "text": "more",
+          "start": 39.674,
+          "end": 40.02
+        },
+        {
+          "text": "family",
+          "start": 40.02,
+          "end": 40.54
+        },
+        {
+          "text": "moments.",
+          "start": 40.54,
+          "end": 41.32
+        }
+      ]
+    }
+  ]
+}

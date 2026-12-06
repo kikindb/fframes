@@ -1,0 +1,511 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.35,
+      "words": [
+        {
+          "text": "Today",
+          "start": 0.0,
+          "end": 0.425
+        },
+        {
+          "text": "we'll",
+          "start": 0.425,
+          "end": 0.765
+        },
+        {
+          "text": "learn",
+          "start": 0.765,
+          "end": 1.19
+        },
+        {
+          "text": "a",
+          "start": 1.19,
+          "end": 1.36
+        },
+        {
+          "text": "well-loved",
+          "start": 1.36,
+          "end": 2.125
+        },
+        {
+          "text": "prayer",
+          "start": 2.125,
+          "end": 2.635
+        },
+        {
+          "text": "called",
+          "start": 2.635,
+          "end": 3.145
+        },
+        {
+          "text": "the",
+          "start": 3.145,
+          "end": 3.4
+        },
+        {
+          "text": "Hail",
+          "start": 3.4,
+          "end": 3.74
+        },
+        {
+          "text": "Mary.",
+          "start": 3.74,
+          "end": 4.25
+        }
+      ]
+    },
+    {
+      "start": 5.45,
+      "end": 10.075,
+      "words": [
+        {
+          "text": "It",
+          "start": 5.45,
+          "end": 5.66
+        },
+        {
+          "text": "is",
+          "start": 5.66,
+          "end": 5.871
+        },
+        {
+          "text": "a",
+          "start": 5.871,
+          "end": 6.081
+        },
+        {
+          "text": "way",
+          "start": 6.081,
+          "end": 6.397
+        },
+        {
+          "text": "to",
+          "start": 6.397,
+          "end": 6.608
+        },
+        {
+          "text": "greet",
+          "start": 6.608,
+          "end": 7.134
+        },
+        {
+          "text": "Mary",
+          "start": 7.134,
+          "end": 7.555
+        },
+        {
+          "text": "and",
+          "start": 7.555,
+          "end": 7.87
+        },
+        {
+          "text": "ask",
+          "start": 7.87,
+          "end": 8.186
+        },
+        {
+          "text": "her",
+          "start": 8.186,
+          "end": 8.502
+        },
+        {
+          "text": "to",
+          "start": 8.502,
+          "end": 8.712
+        },
+        {
+          "text": "pray",
+          "start": 8.712,
+          "end": 9.133
+        },
+        {
+          "text": "with",
+          "start": 9.133,
+          "end": 9.554
+        },
+        {
+          "text": "us.",
+          "start": 9.554,
+          "end": 9.975
+        }
+      ]
+    },
+    {
+      "start": 11.175,
+      "end": 13.9,
+      "words": [
+        {
+          "text": "Let's",
+          "start": 11.175,
+          "end": 11.595
+        },
+        {
+          "text": "say",
+          "start": 11.595,
+          "end": 11.91
+        },
+        {
+          "text": "it",
+          "start": 11.91,
+          "end": 12.12
+        },
+        {
+          "text": "slowly",
+          "start": 12.12,
+          "end": 12.75
+        },
+        {
+          "text": "together.",
+          "start": 12.75,
+          "end": 13.8
+        }
+      ]
+    },
+    {
+      "start": 15.0,
+      "end": 19.375,
+      "words": [
+        {
+          "text": "Hail",
+          "start": 15.0,
+          "end": 15.417
+        },
+        {
+          "text": "Mary,",
+          "start": 15.417,
+          "end": 16.043
+        },
+        {
+          "text": "full",
+          "start": 16.043,
+          "end": 16.46
+        },
+        {
+          "text": "of",
+          "start": 16.46,
+          "end": 16.668
+        },
+        {
+          "text": "grace.",
+          "start": 16.668,
+          "end": 17.398
+        },
+        {
+          "text": "The",
+          "start": 17.398,
+          "end": 17.711
+        },
+        {
+          "text": "Lord",
+          "start": 17.711,
+          "end": 18.128
+        },
+        {
+          "text": "is",
+          "start": 18.128,
+          "end": 18.337
+        },
+        {
+          "text": "with",
+          "start": 18.337,
+          "end": 18.754
+        },
+        {
+          "text": "you.",
+          "start": 18.754,
+          "end": 19.275
+        }
+      ]
+    },
+    {
+      "start": 20.475,
+      "end": 26.25,
+      "words": [
+        {
+          "text": "Blessed",
+          "start": 20.475,
+          "end": 21.096
+        },
+        {
+          "text": "are",
+          "start": 21.096,
+          "end": 21.362
+        },
+        {
+          "text": "you",
+          "start": 21.362,
+          "end": 21.628
+        },
+        {
+          "text": "among",
+          "start": 21.628,
+          "end": 22.071
+        },
+        {
+          "text": "women,",
+          "start": 22.071,
+          "end": 22.692
+        },
+        {
+          "text": "and",
+          "start": 22.692,
+          "end": 22.958
+        },
+        {
+          "text": "blessed",
+          "start": 22.958,
+          "end": 23.579
+        },
+        {
+          "text": "is",
+          "start": 23.579,
+          "end": 23.756
+        },
+        {
+          "text": "the",
+          "start": 23.756,
+          "end": 24.022
+        },
+        {
+          "text": "fruit",
+          "start": 24.022,
+          "end": 24.465
+        },
+        {
+          "text": "of",
+          "start": 24.465,
+          "end": 24.643
+        },
+        {
+          "text": "your",
+          "start": 24.643,
+          "end": 24.997
+        },
+        {
+          "text": "womb,",
+          "start": 24.997,
+          "end": 25.529
+        },
+        {
+          "text": "Jesus.",
+          "start": 25.529,
+          "end": 26.15
+        }
+      ]
+    },
+    {
+      "start": 27.35,
+      "end": 34.675,
+      "words": [
+        {
+          "text": "Holy",
+          "start": 27.35,
+          "end": 27.741
+        },
+        {
+          "text": "Mary,",
+          "start": 27.741,
+          "end": 28.326
+        },
+        {
+          "text": "Mother",
+          "start": 28.326,
+          "end": 28.912
+        },
+        {
+          "text": "of",
+          "start": 28.912,
+          "end": 29.107
+        },
+        {
+          "text": "God,",
+          "start": 29.107,
+          "end": 29.596
+        },
+        {
+          "text": "pray",
+          "start": 29.596,
+          "end": 29.986
+        },
+        {
+          "text": "for",
+          "start": 29.986,
+          "end": 30.279
+        },
+        {
+          "text": "us",
+          "start": 30.279,
+          "end": 30.474
+        },
+        {
+          "text": "sinners,",
+          "start": 30.474,
+          "end": 31.353
+        },
+        {
+          "text": "now",
+          "start": 31.353,
+          "end": 31.646
+        },
+        {
+          "text": "and",
+          "start": 31.646,
+          "end": 31.939
+        },
+        {
+          "text": "at",
+          "start": 31.939,
+          "end": 32.134
+        },
+        {
+          "text": "the",
+          "start": 32.134,
+          "end": 32.427
+        },
+        {
+          "text": "hour",
+          "start": 32.427,
+          "end": 32.818
+        },
+        {
+          "text": "of",
+          "start": 32.818,
+          "end": 33.013
+        },
+        {
+          "text": "our",
+          "start": 33.013,
+          "end": 33.306
+        },
+        {
+          "text": "death.",
+          "start": 33.306,
+          "end": 33.989
+        },
+        {
+          "text": "Amen.",
+          "start": 33.989,
+          "end": 34.575
+        }
+      ]
+    },
+    {
+      "start": 35.775,
+      "end": 44.05,
+      "words": [
+        {
+          "text": "May",
+          "start": 35.775,
+          "end": 36.02
+        },
+        {
+          "text": "Mary's",
+          "start": 36.02,
+          "end": 36.429
+        },
+        {
+          "text": "love",
+          "start": 36.429,
+          "end": 36.756
+        },
+        {
+          "text": "stay",
+          "start": 36.756,
+          "end": 37.083
+        },
+        {
+          "text": "with",
+          "start": 37.083,
+          "end": 37.41
+        },
+        {
+          "text": "your",
+          "start": 37.41,
+          "end": 37.737
+        },
+        {
+          "text": "family.",
+          "start": 37.737,
+          "end": 38.391
+        },
+        {
+          "text": "Please",
+          "start": 38.391,
+          "end": 38.881
+        },
+        {
+          "text": "like",
+          "start": 38.881,
+          "end": 39.208
+        },
+        {
+          "text": "this",
+          "start": 39.208,
+          "end": 39.535
+        },
+        {
+          "text": "video",
+          "start": 39.535,
+          "end": 39.944
+        },
+        {
+          "text": "and",
+          "start": 39.944,
+          "end": 40.189
+        },
+        {
+          "text": "subscribe",
+          "start": 40.189,
+          "end": 40.925
+        },
+        {
+          "text": "to",
+          "start": 40.925,
+          "end": 41.089
+        },
+        {
+          "text": "Caeli",
+          "start": 41.089,
+          "end": 41.497
+        },
+        {
+          "text": "Kids",
+          "start": 41.497,
+          "end": 41.824
+        },
+        {
+          "text": "so",
+          "start": 41.824,
+          "end": 41.988
+        },
+        {
+          "text": "we",
+          "start": 41.988,
+          "end": 42.151
+        },
+        {
+          "text": "can",
+          "start": 42.151,
+          "end": 42.397
+        },
+        {
+          "text": "pray",
+          "start": 42.397,
+          "end": 42.724
+        },
+        {
+          "text": "together",
+          "start": 42.724,
+          "end": 43.378
+        },
+        {
+          "text": "again.",
+          "start": 43.378,
+          "end": 43.95
+        }
+      ]
+    }
+  ]
+}

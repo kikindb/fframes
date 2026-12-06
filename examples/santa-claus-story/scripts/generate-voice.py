@@ -13,6 +13,7 @@ SAMPLE_RATE = 24_000
 VOICE = "em_santa"
 SPEED = 0.88
 PAUSE_SECONDS = 0.55
+CTA_START_SECONDS = 45.0
 SENTENCES = [
     "Hace muchos siglos, en Mira, vivía Nicolás, famoso por su bondad.",
     "Cuenta la leyenda que ayudaba en secreto a quienes más lo necesitaban.",
@@ -23,6 +24,7 @@ SENTENCES = [
     "Mientras todos duermen, deja regalos junto al árbol.",
     "Pero su mayor regalo es compartir y pensar en los demás.",
     "Y cada Navidad, la magia vuelve a empezar.",
+    "Dale me gusta y suscríbete a Caeli Kids para ver más historias.",
 ]
 
 
@@ -51,6 +53,10 @@ def main() -> None:
     pause = np.zeros(round(PAUSE_SECONDS * SAMPLE_RATE), dtype=np.float32)
 
     for index, sentence in enumerate(SENTENCES):
+        if index == len(SENTENCES) - 1 and cursor < CTA_START_SECONDS:
+            gap = np.zeros(round((CTA_START_SECONDS - cursor) * SAMPLE_RATE), dtype=np.float32)
+            audio_parts.append(gap)
+            cursor += len(gap) / SAMPLE_RATE
         chunks = [audio for _, _, audio in pipeline(sentence, voice=VOICE, speed=SPEED)]
         audio = np.concatenate(chunks).astype(np.float32, copy=False)
         duration = len(audio) / SAMPLE_RATE
@@ -66,8 +72,8 @@ def main() -> None:
             cursor += len(pause) / SAMPLE_RATE
         print(f"{index + 1}/{len(SENTENCES)}: {duration:.2f}s")
 
-    if cursor > 44.3:
-        raise SystemExit(f"Narration is too long ({cursor:.2f}s) for a 45-second video.")
+    if cursor > 49.3:
+        raise SystemExit(f"Narration is too long ({cursor:.2f}s) for a 50-second video.")
 
     media = PROJECT / "media"
     sf.write(media / "narration.wav", np.concatenate(audio_parts), SAMPLE_RATE, subtype="PCM_16")

@@ -1,0 +1,660 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 5.575,
+      "words": [
+        {
+          "text": "Hace",
+          "start": 0.0,
+          "end": 0.342
+        },
+        {
+          "text": "muchos",
+          "start": 0.342,
+          "end": 0.855
+        },
+        {
+          "text": "siglos,",
+          "start": 0.855,
+          "end": 1.54
+        },
+        {
+          "text": "tres",
+          "start": 1.54,
+          "end": 1.882
+        },
+        {
+          "text": "sabios",
+          "start": 1.882,
+          "end": 2.395
+        },
+        {
+          "text": "de",
+          "start": 2.395,
+          "end": 2.566
+        },
+        {
+          "text": "Oriente",
+          "start": 2.566,
+          "end": 3.165
+        },
+        {
+          "text": "observaban",
+          "start": 3.165,
+          "end": 4.021
+        },
+        {
+          "text": "el",
+          "start": 4.021,
+          "end": 4.192
+        },
+        {
+          "text": "cielo",
+          "start": 4.192,
+          "end": 4.62
+        },
+        {
+          "text": "nocturno.",
+          "start": 4.62,
+          "end": 5.475
+        }
+      ]
+    },
+    {
+      "start": 5.995,
+      "end": 10.72,
+      "words": [
+        {
+          "text": "Una",
+          "start": 5.995,
+          "end": 6.262
+        },
+        {
+          "text": "estrella",
+          "start": 6.262,
+          "end": 6.973
+        },
+        {
+          "text": "nueva",
+          "start": 6.973,
+          "end": 7.418
+        },
+        {
+          "text": "brilló",
+          "start": 7.418,
+          "end": 7.952
+        },
+        {
+          "text": "con",
+          "start": 7.952,
+          "end": 8.219
+        },
+        {
+          "text": "fuerza",
+          "start": 8.219,
+          "end": 8.752
+        },
+        {
+          "text": "y",
+          "start": 8.752,
+          "end": 8.93
+        },
+        {
+          "text": "despertó",
+          "start": 8.93,
+          "end": 9.642
+        },
+        {
+          "text": "su",
+          "start": 9.642,
+          "end": 9.82
+        },
+        {
+          "text": "asombro.",
+          "start": 9.82,
+          "end": 10.62
+        }
+      ]
+    },
+    {
+      "start": 11.14,
+      "end": 16.79,
+      "words": [
+        {
+          "text": "Convencidos",
+          "start": 11.14,
+          "end": 12.079
+        },
+        {
+          "text": "de",
+          "start": 12.079,
+          "end": 12.25
+        },
+        {
+          "text": "que",
+          "start": 12.25,
+          "end": 12.506
+        },
+        {
+          "text": "anunciaba",
+          "start": 12.506,
+          "end": 13.275
+        },
+        {
+          "text": "un",
+          "start": 13.275,
+          "end": 13.445
+        },
+        {
+          "text": "gran",
+          "start": 13.445,
+          "end": 13.787
+        },
+        {
+          "text": "nacimiento,",
+          "start": 13.787,
+          "end": 14.812
+        },
+        {
+          "text": "emprendieron",
+          "start": 14.812,
+          "end": 15.836
+        },
+        {
+          "text": "el",
+          "start": 15.836,
+          "end": 16.007
+        },
+        {
+          "text": "camino.",
+          "start": 16.007,
+          "end": 16.69
+        }
+      ]
+    },
+    {
+      "start": 17.21,
+      "end": 22.935,
+      "words": [
+        {
+          "text": "Atravesaron",
+          "start": 17.21,
+          "end": 18.134
+        },
+        {
+          "text": "tierras",
+          "start": 18.134,
+          "end": 18.721
+        },
+        {
+          "text": "y",
+          "start": 18.721,
+          "end": 18.889
+        },
+        {
+          "text": "desiertos,",
+          "start": 18.889,
+          "end": 19.813
+        },
+        {
+          "text": "siguiendo",
+          "start": 19.813,
+          "end": 20.568
+        },
+        {
+          "text": "aquella",
+          "start": 20.568,
+          "end": 21.156
+        },
+        {
+          "text": "luz",
+          "start": 21.156,
+          "end": 21.408
+        },
+        {
+          "text": "resplandeciente.",
+          "start": 21.408,
+          "end": 22.835
+        }
+      ]
+    },
+    {
+      "start": 23.355,
+      "end": 28.505,
+      "words": [
+        {
+          "text": "En",
+          "start": 23.355,
+          "end": 23.535
+        },
+        {
+          "text": "Jerusalén",
+          "start": 23.535,
+          "end": 24.347
+        },
+        {
+          "text": "preguntaron",
+          "start": 24.347,
+          "end": 25.339
+        },
+        {
+          "text": "dónde",
+          "start": 25.339,
+          "end": 25.79
+        },
+        {
+          "text": "había",
+          "start": 25.79,
+          "end": 26.241
+        },
+        {
+          "text": "nacido",
+          "start": 26.241,
+          "end": 26.782
+        },
+        {
+          "text": "el",
+          "start": 26.782,
+          "end": 26.962
+        },
+        {
+          "text": "rey",
+          "start": 26.962,
+          "end": 27.233
+        },
+        {
+          "text": "de",
+          "start": 27.233,
+          "end": 27.413
+        },
+        {
+          "text": "los",
+          "start": 27.413,
+          "end": 27.684
+        },
+        {
+          "text": "judíos.",
+          "start": 27.684,
+          "end": 28.405
+        }
+      ]
+    },
+    {
+      "start": 28.925,
+      "end": 34.5,
+      "words": [
+        {
+          "text": "Jesús",
+          "start": 28.925,
+          "end": 29.381
+        },
+        {
+          "text": "ya",
+          "start": 29.381,
+          "end": 29.564
+        },
+        {
+          "text": "había",
+          "start": 29.564,
+          "end": 30.02
+        },
+        {
+          "text": "nacido",
+          "start": 30.02,
+          "end": 30.568
+        },
+        {
+          "text": "en",
+          "start": 30.568,
+          "end": 30.75
+        },
+        {
+          "text": "Belén;",
+          "start": 30.75,
+          "end": 31.389
+        },
+        {
+          "text": "allí",
+          "start": 31.389,
+          "end": 31.754
+        },
+        {
+          "text": "encontraron",
+          "start": 31.754,
+          "end": 32.758
+        },
+        {
+          "text": "a",
+          "start": 32.758,
+          "end": 32.94
+        },
+        {
+          "text": "María",
+          "start": 32.94,
+          "end": 33.396
+        },
+        {
+          "text": "con",
+          "start": 33.396,
+          "end": 33.67
+        },
+        {
+          "text": "el",
+          "start": 33.67,
+          "end": 33.852
+        },
+        {
+          "text": "niño.",
+          "start": 33.852,
+          "end": 34.4
+        }
+      ]
+    },
+    {
+      "start": 34.92,
+      "end": 40.195,
+      "words": [
+        {
+          "text": "Se",
+          "start": 34.92,
+          "end": 35.095
+        },
+        {
+          "text": "postraron",
+          "start": 35.095,
+          "end": 35.885
+        },
+        {
+          "text": "para",
+          "start": 35.885,
+          "end": 36.236
+        },
+        {
+          "text": "adorarlo",
+          "start": 36.236,
+          "end": 36.937
+        },
+        {
+          "text": "y",
+          "start": 36.937,
+          "end": 37.113
+        },
+        {
+          "text": "le",
+          "start": 37.113,
+          "end": 37.288
+        },
+        {
+          "text": "ofrecieron",
+          "start": 37.288,
+          "end": 38.165
+        },
+        {
+          "text": "oro,",
+          "start": 38.165,
+          "end": 38.604
+        },
+        {
+          "text": "incienso",
+          "start": 38.604,
+          "end": 39.306
+        },
+        {
+          "text": "y",
+          "start": 39.306,
+          "end": 39.481
+        },
+        {
+          "text": "mirra.",
+          "start": 39.481,
+          "end": 40.095
+        }
+      ]
+    },
+    {
+      "start": 40.615,
+      "end": 45.69,
+      "words": [
+        {
+          "text": "Advertidos",
+          "start": 40.615,
+          "end": 41.52
+        },
+        {
+          "text": "en",
+          "start": 41.52,
+          "end": 41.7
+        },
+        {
+          "text": "sueños,",
+          "start": 41.7,
+          "end": 42.424
+        },
+        {
+          "text": "regresaron",
+          "start": 42.424,
+          "end": 43.329
+        },
+        {
+          "text": "a",
+          "start": 43.329,
+          "end": 43.51
+        },
+        {
+          "text": "su",
+          "start": 43.51,
+          "end": 43.69
+        },
+        {
+          "text": "tierra",
+          "start": 43.69,
+          "end": 44.233
+        },
+        {
+          "text": "por",
+          "start": 44.233,
+          "end": 44.505
+        },
+        {
+          "text": "otro",
+          "start": 44.505,
+          "end": 44.866
+        },
+        {
+          "text": "camino.",
+          "start": 44.866,
+          "end": 45.59
+        }
+      ]
+    },
+    {
+      "start": 46.11,
+      "end": 53.135,
+      "words": [
+        {
+          "text": "El",
+          "start": 46.11,
+          "end": 46.295
+        },
+        {
+          "text": "Evangelio",
+          "start": 46.295,
+          "end": 47.126
+        },
+        {
+          "text": "no",
+          "start": 47.126,
+          "end": 47.31
+        },
+        {
+          "text": "dice",
+          "start": 47.31,
+          "end": 47.68
+        },
+        {
+          "text": "cuántos",
+          "start": 47.68,
+          "end": 48.326
+        },
+        {
+          "text": "eran;",
+          "start": 48.326,
+          "end": 48.88
+        },
+        {
+          "text": "la",
+          "start": 48.88,
+          "end": 49.065
+        },
+        {
+          "text": "tradición",
+          "start": 49.065,
+          "end": 49.896
+        },
+        {
+          "text": "los",
+          "start": 49.896,
+          "end": 50.173
+        },
+        {
+          "text": "recuerda",
+          "start": 50.173,
+          "end": 50.911
+        },
+        {
+          "text": "como",
+          "start": 50.911,
+          "end": 51.281
+        },
+        {
+          "text": "tres",
+          "start": 51.281,
+          "end": 51.65
+        },
+        {
+          "text": "por",
+          "start": 51.65,
+          "end": 51.927
+        },
+        {
+          "text": "sus",
+          "start": 51.927,
+          "end": 52.204
+        },
+        {
+          "text": "regalos.",
+          "start": 52.204,
+          "end": 53.035
+        }
+      ]
+    },
+    {
+      "start": 53.555,
+      "end": 57.105,
+      "words": [
+        {
+          "text": "Su",
+          "start": 53.555,
+          "end": 53.732
+        },
+        {
+          "text": "historia",
+          "start": 53.732,
+          "end": 54.44
+        },
+        {
+          "text": "anuncia",
+          "start": 54.44,
+          "end": 55.059
+        },
+        {
+          "text": "esperanza",
+          "start": 55.059,
+          "end": 55.855
+        },
+        {
+          "text": "para",
+          "start": 55.855,
+          "end": 56.209
+        },
+        {
+          "text": "el",
+          "start": 56.209,
+          "end": 56.386
+        },
+        {
+          "text": "mundo.",
+          "start": 56.386,
+          "end": 57.005
+        }
+      ]
+    },
+    {
+      "start": 60.0,
+      "end": 63.875,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 60.0,
+          "end": 60.275
+        },
+        {
+          "text": "me",
+          "start": 60.275,
+          "end": 60.412
+        },
+        {
+          "text": "gusta",
+          "start": 60.412,
+          "end": 60.755
+        },
+        {
+          "text": "y",
+          "start": 60.755,
+          "end": 60.892
+        },
+        {
+          "text": "suscríbete",
+          "start": 60.892,
+          "end": 61.579
+        },
+        {
+          "text": "a",
+          "start": 61.579,
+          "end": 61.716
+        },
+        {
+          "text": "Caeli",
+          "start": 61.716,
+          "end": 62.059
+        },
+        {
+          "text": "Kids",
+          "start": 62.059,
+          "end": 62.334
+        },
+        {
+          "text": "para",
+          "start": 62.334,
+          "end": 62.608
+        },
+        {
+          "text": "ver",
+          "start": 62.608,
+          "end": 62.814
+        },
+        {
+          "text": "más",
+          "start": 62.814,
+          "end": 63.02
+        },
+        {
+          "text": "historias.",
+          "start": 63.02,
+          "end": 63.775
+        }
+      ]
+    }
+  ]
+}

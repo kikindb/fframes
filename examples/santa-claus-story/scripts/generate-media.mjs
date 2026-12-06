@@ -23,8 +23,8 @@ try {
   const source = join(scratch, "santa-claus-is-here.mp3");
   await writeFile(source, Buffer.from(await response.arrayBuffer()));
   run("ffmpeg", [
-    "-y", "-v", "error", "-i", source, "-t", "45",
-    "-af", "afade=t=in:st=0:d=1.5,afade=t=out:st=42.5:d=2.5",
+    "-y", "-v", "error", "-i", source, "-t", "50",
+    "-af", "afade=t=in:st=0:d=1.5,afade=t=out:st=47.5:d=2.5",
     "-codec:a", "libmp3lame", "-q:a", "2",
     join(media, "winter-lights.mp3"),
   ]);
@@ -32,4 +32,4 @@ try {
   await rm(scratch, { recursive: true, force: true });
 }
 
-console.log("Created a 45-second festive score with gentle fades.");
+console.log("Created a 50-second festive score with gentle fades.");

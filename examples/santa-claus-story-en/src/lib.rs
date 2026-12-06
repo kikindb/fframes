@@ -47,7 +47,7 @@ impl Video for SantaClausStoryEnVideo {
     const BACKGROUND_COLOR: Color = Color::BLACK;
 
     fn duration(&self) -> Duration<'_> {
-        Duration::Seconds(45.0)
+        Duration::Seconds(50.0)
     }
 
     fn audio(&self) -> AudioMap<'_> {
@@ -65,8 +65,8 @@ impl Video for SantaClausStoryEnVideo {
     }
 
     fn render_frame<'a>(&'a self, mut frame: Frame, ctx: &FFramesContext<'a, '_>) -> Svgr<'a> {
-        let t = frame.seconds().clamp(0.0, 44.999);
-        let chapter = ((t / 5.0).floor() as usize).min(8);
+        let t = frame.seconds().clamp(0.0, 49.999);
+        let chapter = ((t / 5.0).floor() as usize).min(9);
         let local = (t - chapter as f32 * 5.0) / 5.0;
         let captions = self.captions.render(&mut frame, ctx);
         let (eyebrow, title) = match chapter {
@@ -78,7 +78,27 @@ impl Video for SantaClausStoryEnVideo {
             5 => ("CHRISTMAS EVE", "TAKE FLIGHT!"),
             6 => ("ABOVE SLEEPING ROOFS", "A MAGICAL NIGHT"),
             7 => ("BENEATH THE TREE", "A SURPRISE"),
-            _ => ("THE MAGIC LIVES ON", "KINDNESS"),
+            8 => ("THE MAGIC LIVES ON", "KINDNESS"),
+            _ => ("CAELI KIDS", "SUBSCRIBE"),
+        };
+        let (like_label, subscribe_label, card_label) = if chapter == 9 {
+            ("LIKE", "SUBSCRIBE", "MORE STORIES FOR YOU")
+        } else {
+            ("", "", "")
+        };
+        let call_to_action = if chapter == 9 {
+            fframes::svgr!(
+                <g font-family="DM Sans" text-anchor="middle">
+                    <rect x="100" y="650" width="880" height="520" rx="52" fill="#09152a" fill-opacity="0.88" stroke="#fff4df" stroke-opacity="0.4" stroke-width="3" />
+                    <text x="540" y="755" font-size="34" font-weight="600" letter-spacing="2" fill={CREAM}>{card_label}</text>
+                    <rect x="150" y="850" width="340" height="150" rx="42" fill={GOLD} />
+                    <text x="320" y="943" font-size="32" font-weight="700" fill="#09152a">{like_label}</text>
+                    <rect x="530" y="850" width="400" height="150" rx="42" fill="#d6534a" />
+                    <text x="730" y="943" font-size="30" font-weight="700" fill={CREAM}>{subscribe_label}</text>
+                </g>
+            )
+        } else {
+            Svgr::empty()
         };
         let title_scale = 0.96 + (1.0 - (local - 0.5).abs() * 0.08).max(0.0) * 0.04;
         let title_y = 245.0 - (1.0 - local.min(0.35) / 0.35) * 24.0;
@@ -97,8 +117,8 @@ impl Video for SantaClausStoryEnVideo {
             .get_image(art_name)
             .map(|image| storybook_art(image, local))
             .unwrap_or_else(Svgr::empty);
-        let fade = if t > 44.1 {
-            ((45.0 - t) / 0.9).clamp(0.0, 1.0)
+        let fade = if t > 49.1 {
+            ((50.0 - t) / 0.9).clamp(0.0, 1.0)
         } else {
             1.0
         };
@@ -127,6 +147,7 @@ impl Video for SantaClausStoryEnVideo {
                 <rect width="1080" height="390" fill="url(#top-shade)" />
                 <text x="540" y="112" text-anchor="middle" font-family="DM Sans" font-size="22" font-weight="700" letter-spacing="5" fill={GOLD}>{eyebrow}</text>
                 <text x="540" y={title_y} text-anchor="middle" font-family="DM Sans" font-size="58" font-weight="700" letter-spacing="1.4" fill={CREAM} transform={format!("translate(540 0) scale({title_scale} 1) translate(-540 0)")}>{title}</text>
+                {call_to_action}
 
                 <g opacity={fade}>
                     <rect x="0" y="1320" width="1080" height="600" fill="url(#caption-shade)" />

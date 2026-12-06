@@ -603,6 +603,72 @@
           "end": 42.06
         }
       ]
+    },
+    {
+      "start": 45.0,
+      "end": 49.4,
+      "words": [
+        {
+          "text": "Please",
+          "start": 45.0,
+          "end": 45.447
+        },
+        {
+          "text": "like",
+          "start": 45.447,
+          "end": 45.745
+        },
+        {
+          "text": "this",
+          "start": 45.745,
+          "end": 46.043
+        },
+        {
+          "text": "video",
+          "start": 46.043,
+          "end": 46.415
+        },
+        {
+          "text": "and",
+          "start": 46.415,
+          "end": 46.639
+        },
+        {
+          "text": "subscribe",
+          "start": 46.639,
+          "end": 47.309
+        },
+        {
+          "text": "to",
+          "start": 47.309,
+          "end": 47.458
+        },
+        {
+          "text": "Caeli",
+          "start": 47.458,
+          "end": 47.83
+        },
+        {
+          "text": "Kids",
+          "start": 47.83,
+          "end": 48.128
+        },
+        {
+          "text": "for",
+          "start": 48.128,
+          "end": 48.352
+        },
+        {
+          "text": "more",
+          "start": 48.352,
+          "end": 48.65
+        },
+        {
+          "text": "stories.",
+          "start": 48.65,
+          "end": 49.32
+        }
+      ]
     }
   ]
 }

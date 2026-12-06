@@ -1,0 +1,462 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.05,
+      "words": [
+        {
+          "text": "Antes",
+          "start": 0.0,
+          "end": 0.389
+        },
+        {
+          "text": "de",
+          "start": 0.389,
+          "end": 0.545
+        },
+        {
+          "text": "comer,",
+          "start": 0.545,
+          "end": 1.09
+        },
+        {
+          "text": "hagamos",
+          "start": 1.09,
+          "end": 1.635
+        },
+        {
+          "text": "una",
+          "start": 1.635,
+          "end": 1.868
+        },
+        {
+          "text": "pausa",
+          "start": 1.868,
+          "end": 2.257
+        },
+        {
+          "text": "para",
+          "start": 2.257,
+          "end": 2.569
+        },
+        {
+          "text": "dar",
+          "start": 2.569,
+          "end": 2.802
+        },
+        {
+          "text": "gracias",
+          "start": 2.802,
+          "end": 3.347
+        },
+        {
+          "text": "a",
+          "start": 3.347,
+          "end": 3.503
+        },
+        {
+          "text": "Dios.",
+          "start": 3.503,
+          "end": 3.97
+        }
+      ]
+    },
+    {
+      "start": 4.95,
+      "end": 8.85,
+      "words": [
+        {
+          "text": "Jesús,",
+          "start": 4.95,
+          "end": 5.496
+        },
+        {
+          "text": "bendice",
+          "start": 5.496,
+          "end": 6.041
+        },
+        {
+          "text": "estos",
+          "start": 6.041,
+          "end": 6.431
+        },
+        {
+          "text": "alimentos",
+          "start": 6.431,
+          "end": 7.133
+        },
+        {
+          "text": "que",
+          "start": 7.133,
+          "end": 7.367
+        },
+        {
+          "text": "vamos",
+          "start": 7.367,
+          "end": 7.757
+        },
+        {
+          "text": "a",
+          "start": 7.757,
+          "end": 7.912
+        },
+        {
+          "text": "compartir.",
+          "start": 7.912,
+          "end": 8.77
+        }
+      ]
+    },
+    {
+      "start": 9.75,
+      "end": 13.5,
+      "words": [
+        {
+          "text": "Gracias",
+          "start": 9.75,
+          "end": 10.285
+        },
+        {
+          "text": "por",
+          "start": 10.285,
+          "end": 10.515
+        },
+        {
+          "text": "las",
+          "start": 10.515,
+          "end": 10.744
+        },
+        {
+          "text": "personas",
+          "start": 10.744,
+          "end": 11.356
+        },
+        {
+          "text": "que",
+          "start": 11.356,
+          "end": 11.585
+        },
+        {
+          "text": "los",
+          "start": 11.585,
+          "end": 11.814
+        },
+        {
+          "text": "prepararon",
+          "start": 11.814,
+          "end": 12.579
+        },
+        {
+          "text": "con",
+          "start": 12.579,
+          "end": 12.808
+        },
+        {
+          "text": "cariño.",
+          "start": 12.808,
+          "end": 13.42
+        }
+      ]
+    },
+    {
+      "start": 14.4,
+      "end": 18.85,
+      "words": [
+        {
+          "text": "Gracias",
+          "start": 14.4,
+          "end": 14.937
+        },
+        {
+          "text": "por",
+          "start": 14.937,
+          "end": 15.167
+        },
+        {
+          "text": "la",
+          "start": 15.167,
+          "end": 15.32
+        },
+        {
+          "text": "tierra,",
+          "start": 15.32,
+          "end": 15.933
+        },
+        {
+          "text": "el",
+          "start": 15.933,
+          "end": 16.087
+        },
+        {
+          "text": "agua",
+          "start": 16.087,
+          "end": 16.393
+        },
+        {
+          "text": "y",
+          "start": 16.393,
+          "end": 16.547
+        },
+        {
+          "text": "el",
+          "start": 16.547,
+          "end": 16.7
+        },
+        {
+          "text": "sol",
+          "start": 16.7,
+          "end": 16.93
+        },
+        {
+          "text": "que",
+          "start": 16.93,
+          "end": 17.16
+        },
+        {
+          "text": "los",
+          "start": 17.16,
+          "end": 17.39
+        },
+        {
+          "text": "ayudaron",
+          "start": 17.39,
+          "end": 18.003
+        },
+        {
+          "text": "a",
+          "start": 18.003,
+          "end": 18.157
+        },
+        {
+          "text": "crecer.",
+          "start": 18.157,
+          "end": 18.77
+        }
+      ]
+    },
+    {
+      "start": 19.75,
+      "end": 23.975,
+      "words": [
+        {
+          "text": "Gracias",
+          "start": 19.75,
+          "end": 20.268
+        },
+        {
+          "text": "por",
+          "start": 20.268,
+          "end": 20.49
+        },
+        {
+          "text": "nuestra",
+          "start": 20.49,
+          "end": 21.008
+        },
+        {
+          "text": "familia",
+          "start": 21.008,
+          "end": 21.526
+        },
+        {
+          "text": "y",
+          "start": 21.526,
+          "end": 21.674
+        },
+        {
+          "text": "quienes",
+          "start": 21.674,
+          "end": 22.193
+        },
+        {
+          "text": "están",
+          "start": 22.193,
+          "end": 22.563
+        },
+        {
+          "text": "sentados",
+          "start": 22.563,
+          "end": 23.155
+        },
+        {
+          "text": "a",
+          "start": 23.155,
+          "end": 23.303
+        },
+        {
+          "text": "la",
+          "start": 23.303,
+          "end": 23.451
+        },
+        {
+          "text": "mesa.",
+          "start": 23.451,
+          "end": 23.895
+        }
+      ]
+    },
+    {
+      "start": 24.875,
+      "end": 28.225,
+      "words": [
+        {
+          "text": "Cuida",
+          "start": 24.875,
+          "end": 25.255
+        },
+        {
+          "text": "a",
+          "start": 25.255,
+          "end": 25.407
+        },
+        {
+          "text": "quienes",
+          "start": 25.407,
+          "end": 25.94
+        },
+        {
+          "text": "hoy",
+          "start": 25.94,
+          "end": 26.168
+        },
+        {
+          "text": "no",
+          "start": 26.168,
+          "end": 26.32
+        },
+        {
+          "text": "tienen",
+          "start": 26.32,
+          "end": 26.776
+        },
+        {
+          "text": "suficiente",
+          "start": 26.776,
+          "end": 27.537
+        },
+        {
+          "text": "comida.",
+          "start": 27.537,
+          "end": 28.145
+        }
+      ]
+    },
+    {
+      "start": 29.125,
+      "end": 32.825,
+      "words": [
+        {
+          "text": "Amén.",
+          "start": 29.125,
+          "end": 29.568
+        },
+        {
+          "text": "Ahora",
+          "start": 29.568,
+          "end": 29.938
+        },
+        {
+          "text": "disfrutemos",
+          "start": 29.938,
+          "end": 30.75
+        },
+        {
+          "text": "y",
+          "start": 30.75,
+          "end": 30.898
+        },
+        {
+          "text": "compartamos",
+          "start": 30.898,
+          "end": 31.711
+        },
+        {
+          "text": "con",
+          "start": 31.711,
+          "end": 31.932
+        },
+        {
+          "text": "mucho",
+          "start": 31.932,
+          "end": 32.302
+        },
+        {
+          "text": "amor.",
+          "start": 32.302,
+          "end": 32.745
+        }
+      ]
+    },
+    {
+      "start": 33.725,
+      "end": 38.125,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 33.725,
+          "end": 34.013
+        },
+        {
+          "text": "me",
+          "start": 34.013,
+          "end": 34.157
+        },
+        {
+          "text": "gusta",
+          "start": 34.157,
+          "end": 34.517
+        },
+        {
+          "text": "y",
+          "start": 34.517,
+          "end": 34.661
+        },
+        {
+          "text": "suscríbete",
+          "start": 34.661,
+          "end": 35.381
+        },
+        {
+          "text": "a",
+          "start": 35.381,
+          "end": 35.525
+        },
+        {
+          "text": "Caeli",
+          "start": 35.525,
+          "end": 35.885
+        },
+        {
+          "text": "Kids",
+          "start": 35.885,
+          "end": 36.173
+        },
+        {
+          "text": "para",
+          "start": 36.173,
+          "end": 36.461
+        },
+        {
+          "text": "más",
+          "start": 36.461,
+          "end": 36.677
+        },
+        {
+          "text": "momentos",
+          "start": 36.677,
+          "end": 37.253
+        },
+        {
+          "text": "en",
+          "start": 37.253,
+          "end": 37.397
+        },
+        {
+          "text": "familia.",
+          "start": 37.397,
+          "end": 38.045
+        }
+      ]
+    }
+  ]
+}

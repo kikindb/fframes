@@ -1,0 +1,772 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.7,
+      "words": [
+        {
+          "text": "Long",
+          "start": 0.0,
+          "end": 0.347
+        },
+        {
+          "text": "ago,",
+          "start": 0.347,
+          "end": 0.781
+        },
+        {
+          "text": "wise",
+          "start": 0.781,
+          "end": 1.128
+        },
+        {
+          "text": "travelers",
+          "start": 1.128,
+          "end": 1.909
+        },
+        {
+          "text": "from",
+          "start": 1.909,
+          "end": 2.257
+        },
+        {
+          "text": "the",
+          "start": 2.257,
+          "end": 2.517
+        },
+        {
+          "text": "East",
+          "start": 2.517,
+          "end": 2.864
+        },
+        {
+          "text": "studied",
+          "start": 2.864,
+          "end": 3.472
+        },
+        {
+          "text": "the",
+          "start": 3.472,
+          "end": 3.732
+        },
+        {
+          "text": "night",
+          "start": 3.732,
+          "end": 4.166
+        },
+        {
+          "text": "sky.",
+          "start": 4.166,
+          "end": 4.6
+        }
+      ]
+    },
+    {
+      "start": 5.12,
+      "end": 9.42,
+      "words": [
+        {
+          "text": "Then",
+          "start": 5.12,
+          "end": 5.42
+        },
+        {
+          "text": "a",
+          "start": 5.42,
+          "end": 5.57
+        },
+        {
+          "text": "new",
+          "start": 5.57,
+          "end": 5.795
+        },
+        {
+          "text": "star",
+          "start": 5.795,
+          "end": 6.095
+        },
+        {
+          "text": "appeared,",
+          "start": 6.095,
+          "end": 6.845
+        },
+        {
+          "text": "shining",
+          "start": 6.845,
+          "end": 7.37
+        },
+        {
+          "text": "brighter",
+          "start": 7.37,
+          "end": 7.97
+        },
+        {
+          "text": "than",
+          "start": 7.97,
+          "end": 8.27
+        },
+        {
+          "text": "all",
+          "start": 8.27,
+          "end": 8.495
+        },
+        {
+          "text": "the",
+          "start": 8.495,
+          "end": 8.72
+        },
+        {
+          "text": "others.",
+          "start": 8.72,
+          "end": 9.32
+        }
+      ]
+    },
+    {
+      "start": 9.84,
+      "end": 14.415,
+      "words": [
+        {
+          "text": "They",
+          "start": 9.84,
+          "end": 10.138
+        },
+        {
+          "text": "believed",
+          "start": 10.138,
+          "end": 10.735
+        },
+        {
+          "text": "it",
+          "start": 10.735,
+          "end": 10.884
+        },
+        {
+          "text": "announced",
+          "start": 10.884,
+          "end": 11.555
+        },
+        {
+          "text": "the",
+          "start": 11.555,
+          "end": 11.779
+        },
+        {
+          "text": "birth",
+          "start": 11.779,
+          "end": 12.152
+        },
+        {
+          "text": "of",
+          "start": 12.152,
+          "end": 12.301
+        },
+        {
+          "text": "a",
+          "start": 12.301,
+          "end": 12.45
+        },
+        {
+          "text": "great",
+          "start": 12.45,
+          "end": 12.823
+        },
+        {
+          "text": "king,",
+          "start": 12.823,
+          "end": 13.271
+        },
+        {
+          "text": "so",
+          "start": 13.271,
+          "end": 13.42
+        },
+        {
+          "text": "they",
+          "start": 13.42,
+          "end": 13.718
+        },
+        {
+          "text": "set",
+          "start": 13.718,
+          "end": 13.942
+        },
+        {
+          "text": "out.",
+          "start": 13.942,
+          "end": 14.315
+        }
+      ]
+    },
+    {
+      "start": 14.835,
+      "end": 18.685,
+      "words": [
+        {
+          "text": "Across",
+          "start": 14.835,
+          "end": 15.304
+        },
+        {
+          "text": "mountains",
+          "start": 15.304,
+          "end": 16.007
+        },
+        {
+          "text": "and",
+          "start": 16.007,
+          "end": 16.241
+        },
+        {
+          "text": "desert,",
+          "start": 16.241,
+          "end": 16.866
+        },
+        {
+          "text": "they",
+          "start": 16.866,
+          "end": 17.179
+        },
+        {
+          "text": "followed",
+          "start": 17.179,
+          "end": 17.804
+        },
+        {
+          "text": "its",
+          "start": 17.804,
+          "end": 18.038
+        },
+        {
+          "text": "light.",
+          "start": 18.038,
+          "end": 18.585
+        }
+      ]
+    },
+    {
+      "start": 19.105,
+      "end": 24.655,
+      "words": [
+        {
+          "text": "In",
+          "start": 19.105,
+          "end": 19.281
+        },
+        {
+          "text": "Jerusalem,",
+          "start": 19.281,
+          "end": 20.248
+        },
+        {
+          "text": "they",
+          "start": 20.248,
+          "end": 20.599
+        },
+        {
+          "text": "asked",
+          "start": 20.599,
+          "end": 21.039
+        },
+        {
+          "text": "King",
+          "start": 21.039,
+          "end": 21.39
+        },
+        {
+          "text": "Herod,",
+          "start": 21.39,
+          "end": 22.006
+        },
+        {
+          "text": "where",
+          "start": 22.006,
+          "end": 22.445
+        },
+        {
+          "text": "is",
+          "start": 22.445,
+          "end": 22.621
+        },
+        {
+          "text": "the",
+          "start": 22.621,
+          "end": 22.885
+        },
+        {
+          "text": "child",
+          "start": 22.885,
+          "end": 23.324
+        },
+        {
+          "text": "born",
+          "start": 23.324,
+          "end": 23.676
+        },
+        {
+          "text": "to",
+          "start": 23.676,
+          "end": 23.852
+        },
+        {
+          "text": "be",
+          "start": 23.852,
+          "end": 24.028
+        },
+        {
+          "text": "king?",
+          "start": 24.028,
+          "end": 24.555
+        }
+      ]
+    },
+    {
+      "start": 25.075,
+      "end": 30.375,
+      "words": [
+        {
+          "text": "Jesus",
+          "start": 25.075,
+          "end": 25.501
+        },
+        {
+          "text": "had",
+          "start": 25.501,
+          "end": 25.757
+        },
+        {
+          "text": "been",
+          "start": 25.757,
+          "end": 26.098
+        },
+        {
+          "text": "born",
+          "start": 26.098,
+          "end": 26.439
+        },
+        {
+          "text": "in",
+          "start": 26.439,
+          "end": 26.609
+        },
+        {
+          "text": "Bethlehem.",
+          "start": 26.609,
+          "end": 27.547
+        },
+        {
+          "text": "There",
+          "start": 27.547,
+          "end": 27.973
+        },
+        {
+          "text": "they",
+          "start": 27.973,
+          "end": 28.314
+        },
+        {
+          "text": "found",
+          "start": 28.314,
+          "end": 28.741
+        },
+        {
+          "text": "Mary",
+          "start": 28.741,
+          "end": 29.082
+        },
+        {
+          "text": "with",
+          "start": 29.082,
+          "end": 29.423
+        },
+        {
+          "text": "her",
+          "start": 29.423,
+          "end": 29.678
+        },
+        {
+          "text": "child.",
+          "start": 29.678,
+          "end": 30.275
+        }
+      ]
+    },
+    {
+      "start": 30.795,
+      "end": 36.745,
+      "words": [
+        {
+          "text": "They",
+          "start": 30.795,
+          "end": 31.125
+        },
+        {
+          "text": "knelt",
+          "start": 31.125,
+          "end": 31.537
+        },
+        {
+          "text": "to",
+          "start": 31.537,
+          "end": 31.701
+        },
+        {
+          "text": "honor",
+          "start": 31.701,
+          "end": 32.113
+        },
+        {
+          "text": "him",
+          "start": 32.113,
+          "end": 32.36
+        },
+        {
+          "text": "and",
+          "start": 32.36,
+          "end": 32.608
+        },
+        {
+          "text": "offered",
+          "start": 32.608,
+          "end": 33.184
+        },
+        {
+          "text": "three",
+          "start": 33.184,
+          "end": 33.596
+        },
+        {
+          "text": "gifts:",
+          "start": 33.596,
+          "end": 34.173
+        },
+        {
+          "text": "gold,",
+          "start": 34.173,
+          "end": 34.668
+        },
+        {
+          "text": "frankincense,",
+          "start": 34.668,
+          "end": 35.821
+        },
+        {
+          "text": "and",
+          "start": 35.821,
+          "end": 36.068
+        },
+        {
+          "text": "myrrh.",
+          "start": 36.068,
+          "end": 36.645
+        }
+      ]
+    },
+    {
+      "start": 37.165,
+      "end": 41.565,
+      "words": [
+        {
+          "text": "That",
+          "start": 37.165,
+          "end": 37.523
+        },
+        {
+          "text": "night,",
+          "start": 37.523,
+          "end": 38.15
+        },
+        {
+          "text": "a",
+          "start": 38.15,
+          "end": 38.33
+        },
+        {
+          "text": "dream",
+          "start": 38.33,
+          "end": 38.778
+        },
+        {
+          "text": "warned",
+          "start": 38.778,
+          "end": 39.315
+        },
+        {
+          "text": "them",
+          "start": 39.315,
+          "end": 39.673
+        },
+        {
+          "text": "not",
+          "start": 39.673,
+          "end": 39.942
+        },
+        {
+          "text": "to",
+          "start": 39.942,
+          "end": 40.121
+        },
+        {
+          "text": "return",
+          "start": 40.121,
+          "end": 40.659
+        },
+        {
+          "text": "to",
+          "start": 40.659,
+          "end": 40.838
+        },
+        {
+          "text": "Herod.",
+          "start": 40.838,
+          "end": 41.465
+        }
+      ]
+    },
+    {
+      "start": 41.985,
+      "end": 44.685,
+      "words": [
+        {
+          "text": "So",
+          "start": 41.985,
+          "end": 42.164
+        },
+        {
+          "text": "they",
+          "start": 42.164,
+          "end": 42.523
+        },
+        {
+          "text": "went",
+          "start": 42.523,
+          "end": 42.882
+        },
+        {
+          "text": "home",
+          "start": 42.882,
+          "end": 43.24
+        },
+        {
+          "text": "by",
+          "start": 43.24,
+          "end": 43.419
+        },
+        {
+          "text": "another",
+          "start": 43.419,
+          "end": 44.047
+        },
+        {
+          "text": "road.",
+          "start": 44.047,
+          "end": 44.585
+        }
+      ]
+    },
+    {
+      "start": 45.105,
+      "end": 48.33,
+      "words": [
+        {
+          "text": "Matthew",
+          "start": 45.105,
+          "end": 45.768
+        },
+        {
+          "text": "never",
+          "start": 45.768,
+          "end": 46.241
+        },
+        {
+          "text": "says",
+          "start": 46.241,
+          "end": 46.62
+        },
+        {
+          "text": "how",
+          "start": 46.62,
+          "end": 46.904
+        },
+        {
+          "text": "many",
+          "start": 46.904,
+          "end": 47.283
+        },
+        {
+          "text": "Magi",
+          "start": 47.283,
+          "end": 47.662
+        },
+        {
+          "text": "came.",
+          "start": 47.662,
+          "end": 48.23
+        }
+      ]
+    },
+    {
+      "start": 48.75,
+      "end": 52.95,
+      "words": [
+        {
+          "text": "Later",
+          "start": 48.75,
+          "end": 49.196
+        },
+        {
+          "text": "tradition",
+          "start": 49.196,
+          "end": 49.998
+        },
+        {
+          "text": "remembers",
+          "start": 49.998,
+          "end": 50.8
+        },
+        {
+          "text": "three,",
+          "start": 50.8,
+          "end": 51.424
+        },
+        {
+          "text": "one",
+          "start": 51.424,
+          "end": 51.691
+        },
+        {
+          "text": "for",
+          "start": 51.691,
+          "end": 51.959
+        },
+        {
+          "text": "each",
+          "start": 51.959,
+          "end": 52.315
+        },
+        {
+          "text": "gift.",
+          "start": 52.315,
+          "end": 52.85
+        }
+      ]
+    },
+    {
+      "start": 53.37,
+      "end": 56.87,
+      "words": [
+        {
+          "text": "Their",
+          "start": 53.37,
+          "end": 53.775
+        },
+        {
+          "text": "journey",
+          "start": 53.775,
+          "end": 54.341
+        },
+        {
+          "text": "still",
+          "start": 54.341,
+          "end": 54.746
+        },
+        {
+          "text": "points",
+          "start": 54.746,
+          "end": 55.232
+        },
+        {
+          "text": "to",
+          "start": 55.232,
+          "end": 55.394
+        },
+        {
+          "text": "hope",
+          "start": 55.394,
+          "end": 55.718
+        },
+        {
+          "text": "for",
+          "start": 55.718,
+          "end": 55.96
+        },
+        {
+          "text": "the",
+          "start": 55.96,
+          "end": 56.203
+        },
+        {
+          "text": "world.",
+          "start": 56.203,
+          "end": 56.77
+        }
+      ]
+    },
+    {
+      "start": 60.0,
+      "end": 64.7,
+      "words": [
+        {
+          "text": "Please",
+          "start": 60.0,
+          "end": 60.476
+        },
+        {
+          "text": "like",
+          "start": 60.476,
+          "end": 60.793
+        },
+        {
+          "text": "this",
+          "start": 60.793,
+          "end": 61.11
+        },
+        {
+          "text": "video",
+          "start": 61.11,
+          "end": 61.507
+        },
+        {
+          "text": "and",
+          "start": 61.507,
+          "end": 61.745
+        },
+        {
+          "text": "subscribe",
+          "start": 61.745,
+          "end": 62.459
+        },
+        {
+          "text": "to",
+          "start": 62.459,
+          "end": 62.617
+        },
+        {
+          "text": "Caeli",
+          "start": 62.617,
+          "end": 63.014
+        },
+        {
+          "text": "Kids",
+          "start": 63.014,
+          "end": 63.331
+        },
+        {
+          "text": "for",
+          "start": 63.331,
+          "end": 63.569
+        },
+        {
+          "text": "more",
+          "start": 63.569,
+          "end": 63.886
+        },
+        {
+          "text": "stories.",
+          "start": 63.886,
+          "end": 64.6
+        }
+      ]
+    }
+  ]
+}

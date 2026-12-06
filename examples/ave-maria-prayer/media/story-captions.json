@@ -1,0 +1,516 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 5.075,
+      "words": [
+        {
+          "text": "Hoy",
+          "start": 0.0,
+          "end": 0.267
+        },
+        {
+          "text": "conoceremos",
+          "start": 0.267,
+          "end": 1.244
+        },
+        {
+          "text": "el",
+          "start": 1.244,
+          "end": 1.421
+        },
+        {
+          "text": "Ave",
+          "start": 1.421,
+          "end": 1.688
+        },
+        {
+          "text": "María,",
+          "start": 1.688,
+          "end": 2.31
+        },
+        {
+          "text": "una",
+          "start": 2.31,
+          "end": 2.576
+        },
+        {
+          "text": "oración",
+          "start": 2.576,
+          "end": 3.198
+        },
+        {
+          "text": "para",
+          "start": 3.198,
+          "end": 3.554
+        },
+        {
+          "text": "saludar",
+          "start": 3.554,
+          "end": 4.175
+        },
+        {
+          "text": "a",
+          "start": 4.175,
+          "end": 4.353
+        },
+        {
+          "text": "María.",
+          "start": 4.353,
+          "end": 4.975
+        }
+      ]
+    },
+    {
+      "start": 6.175,
+      "end": 10.425,
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 6.175,
+          "end": 6.728
+        },
+        {
+          "text": "la",
+          "start": 6.728,
+          "end": 6.913
+        },
+        {
+          "text": "rezamos,",
+          "start": 6.913,
+          "end": 7.743
+        },
+        {
+          "text": "le",
+          "start": 7.743,
+          "end": 7.927
+        },
+        {
+          "text": "pedimos",
+          "start": 7.927,
+          "end": 8.573
+        },
+        {
+          "text": "que",
+          "start": 8.573,
+          "end": 8.849
+        },
+        {
+          "text": "ore",
+          "start": 8.849,
+          "end": 9.126
+        },
+        {
+          "text": "por",
+          "start": 9.126,
+          "end": 9.403
+        },
+        {
+          "text": "nosotros.",
+          "start": 9.403,
+          "end": 10.325
+        }
+      ]
+    },
+    {
+      "start": 11.525,
+      "end": 14.725,
+      "words": [
+        {
+          "text": "Vamos",
+          "start": 11.525,
+          "end": 12.009
+        },
+        {
+          "text": "a",
+          "start": 12.009,
+          "end": 12.203
+        },
+        {
+          "text": "decirla",
+          "start": 12.203,
+          "end": 12.881
+        },
+        {
+          "text": "juntos,",
+          "start": 12.881,
+          "end": 13.656
+        },
+        {
+          "text": "con",
+          "start": 13.656,
+          "end": 13.947
+        },
+        {
+          "text": "calma.",
+          "start": 13.947,
+          "end": 14.625
+        }
+      ]
+    },
+    {
+      "start": 15.825,
+      "end": 21.075,
+      "words": [
+        {
+          "text": "Dios",
+          "start": 15.825,
+          "end": 16.186
+        },
+        {
+          "text": "te",
+          "start": 16.186,
+          "end": 16.367
+        },
+        {
+          "text": "salve,",
+          "start": 16.367,
+          "end": 17.0
+        },
+        {
+          "text": "María,",
+          "start": 17.0,
+          "end": 17.632
+        },
+        {
+          "text": "llena",
+          "start": 17.632,
+          "end": 18.084
+        },
+        {
+          "text": "eres",
+          "start": 18.084,
+          "end": 18.445
+        },
+        {
+          "text": "de",
+          "start": 18.445,
+          "end": 18.626
+        },
+        {
+          "text": "gracia.",
+          "start": 18.626,
+          "end": 19.349
+        },
+        {
+          "text": "El",
+          "start": 19.349,
+          "end": 19.529
+        },
+        {
+          "text": "Señor",
+          "start": 19.529,
+          "end": 19.981
+        },
+        {
+          "text": "es",
+          "start": 19.981,
+          "end": 20.162
+        },
+        {
+          "text": "contigo.",
+          "start": 20.162,
+          "end": 20.975
+        }
+      ]
+    },
+    {
+      "start": 22.175,
+      "end": 28.875,
+      "words": [
+        {
+          "text": "Bendita",
+          "start": 22.175,
+          "end": 22.808
+        },
+        {
+          "text": "tú",
+          "start": 22.808,
+          "end": 22.989
+        },
+        {
+          "text": "eres",
+          "start": 22.989,
+          "end": 23.35
+        },
+        {
+          "text": "entre",
+          "start": 23.35,
+          "end": 23.802
+        },
+        {
+          "text": "todas",
+          "start": 23.802,
+          "end": 24.254
+        },
+        {
+          "text": "las",
+          "start": 24.254,
+          "end": 24.526
+        },
+        {
+          "text": "mujeres,",
+          "start": 24.526,
+          "end": 25.339
+        },
+        {
+          "text": "y",
+          "start": 25.339,
+          "end": 25.52
+        },
+        {
+          "text": "bendito",
+          "start": 25.52,
+          "end": 26.153
+        },
+        {
+          "text": "es",
+          "start": 26.153,
+          "end": 26.334
+        },
+        {
+          "text": "el",
+          "start": 26.334,
+          "end": 26.515
+        },
+        {
+          "text": "fruto",
+          "start": 26.515,
+          "end": 26.967
+        },
+        {
+          "text": "de",
+          "start": 26.967,
+          "end": 27.148
+        },
+        {
+          "text": "tu",
+          "start": 27.148,
+          "end": 27.328
+        },
+        {
+          "text": "vientre,",
+          "start": 27.328,
+          "end": 28.142
+        },
+        {
+          "text": "Jesús.",
+          "start": 28.142,
+          "end": 28.775
+        }
+      ]
+    },
+    {
+      "start": 29.975,
+      "end": 37.375,
+      "words": [
+        {
+          "text": "Santa",
+          "start": 29.975,
+          "end": 30.372
+        },
+        {
+          "text": "María,",
+          "start": 30.372,
+          "end": 30.927
+        },
+        {
+          "text": "Madre",
+          "start": 30.927,
+          "end": 31.324
+        },
+        {
+          "text": "de",
+          "start": 31.324,
+          "end": 31.483
+        },
+        {
+          "text": "Dios,",
+          "start": 31.483,
+          "end": 31.959
+        },
+        {
+          "text": "ruega",
+          "start": 31.959,
+          "end": 32.355
+        },
+        {
+          "text": "por",
+          "start": 32.355,
+          "end": 32.593
+        },
+        {
+          "text": "nosotros,",
+          "start": 32.593,
+          "end": 33.387
+        },
+        {
+          "text": "pecadores,",
+          "start": 33.387,
+          "end": 34.26
+        },
+        {
+          "text": "ahora",
+          "start": 34.26,
+          "end": 34.657
+        },
+        {
+          "text": "y",
+          "start": 34.657,
+          "end": 34.815
+        },
+        {
+          "text": "en",
+          "start": 34.815,
+          "end": 34.974
+        },
+        {
+          "text": "la",
+          "start": 34.974,
+          "end": 35.133
+        },
+        {
+          "text": "hora",
+          "start": 35.133,
+          "end": 35.45
+        },
+        {
+          "text": "de",
+          "start": 35.45,
+          "end": 35.609
+        },
+        {
+          "text": "nuestra",
+          "start": 35.609,
+          "end": 36.164
+        },
+        {
+          "text": "muerte.",
+          "start": 36.164,
+          "end": 36.799
+        },
+        {
+          "text": "Amén.",
+          "start": 36.799,
+          "end": 37.275
+        }
+      ]
+    },
+    {
+      "start": 38.475,
+      "end": 45.55,
+      "words": [
+        {
+          "text": "Que",
+          "start": 38.475,
+          "end": 38.691
+        },
+        {
+          "text": "el",
+          "start": 38.691,
+          "end": 38.835
+        },
+        {
+          "text": "cariño",
+          "start": 38.835,
+          "end": 39.266
+        },
+        {
+          "text": "de",
+          "start": 39.266,
+          "end": 39.41
+        },
+        {
+          "text": "María",
+          "start": 39.41,
+          "end": 39.769
+        },
+        {
+          "text": "acompañe",
+          "start": 39.769,
+          "end": 40.345
+        },
+        {
+          "text": "a",
+          "start": 40.345,
+          "end": 40.488
+        },
+        {
+          "text": "tu",
+          "start": 40.488,
+          "end": 40.632
+        },
+        {
+          "text": "familia.",
+          "start": 40.632,
+          "end": 41.279
+        },
+        {
+          "text": "Dale",
+          "start": 41.279,
+          "end": 41.567
+        },
+        {
+          "text": "me",
+          "start": 41.567,
+          "end": 41.711
+        },
+        {
+          "text": "gusta",
+          "start": 41.711,
+          "end": 42.07
+        },
+        {
+          "text": "y",
+          "start": 42.07,
+          "end": 42.214
+        },
+        {
+          "text": "suscríbete",
+          "start": 42.214,
+          "end": 42.933
+        },
+        {
+          "text": "a",
+          "start": 42.933,
+          "end": 43.077
+        },
+        {
+          "text": "Caeli",
+          "start": 43.077,
+          "end": 43.437
+        },
+        {
+          "text": "Kids",
+          "start": 43.437,
+          "end": 43.724
+        },
+        {
+          "text": "para",
+          "start": 43.724,
+          "end": 44.012
+        },
+        {
+          "text": "rezar",
+          "start": 44.012,
+          "end": 44.371
+        },
+        {
+          "text": "juntos",
+          "start": 44.371,
+          "end": 44.803
+        },
+        {
+          "text": "otra",
+          "start": 44.803,
+          "end": 45.09
+        },
+        {
+          "text": "vez.",
+          "start": 45.09,
+          "end": 45.45
+        }
+      ]
+    }
+  ]
+}

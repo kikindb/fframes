@@ -11,6 +11,7 @@ PROJECT = Path(__file__).resolve().parents[1]
 WORK = PROJECT / "work"
 WORK.mkdir(exist_ok=True)
 VOICE = "af_heart"
+CTA_START_SECONDS = 45.0
 SENTENCES = [
     "Long ago, Nicholas lived in Myra, known for his generous heart.",
     "Legend says he helped families in secret, leaving gifts when hope felt far away.",
@@ -21,6 +22,7 @@ SENTENCES = [
     "While homes are sleeping, he leaves presents beneath the tree.",
     "The heart of the story has always been kindness: giving, sharing, and caring for others.",
     "And every Christmas, the wonder begins again.",
+    "Please like this video and subscribe to Caeli Kids for more stories.",
 ]
 
 
@@ -31,6 +33,10 @@ def main():
     rendered = []
     cursor = 0.0
     for index, sentence in enumerate(SENTENCES):
+        if index == len(SENTENCES) - 1 and cursor < CTA_START_SECONDS:
+            gap = np.zeros(round((CTA_START_SECONDS - cursor) * 24000), dtype=np.float32)
+            rendered.append(gap)
+            cursor += len(gap) / 24000
         chunks = [audio for _, _, audio in pipeline(sentence, voice=VOICE, speed=1.05)]
         audio = np.concatenate(chunks)
         duration = len(audio) / 24000
@@ -53,8 +59,8 @@ def main():
             cursor += len(pause) / 24000
         print(f"{index + 1}/{len(SENTENCES)}: {seconds[-1]:.2f}s")
 
-    if cursor > 44.3:
-        raise SystemExit(f"Narration is too long ({cursor:.2f}s) for a 45-second video.")
+    if cursor > 49.8:
+        raise SystemExit(f"Narration is too long ({cursor:.2f}s) for a 50-second video.")
     sf.write(PROJECT / "media" / "narration.wav", np.concatenate(rendered), 24000, subtype="PCM_16")
     (PROJECT / "media" / "story-captions.json").write_text(json.dumps({"cues": cues}, indent=2) + "\n")
     for part in WORK.glob("voice-*.wav"):

@@ -1,0 +1,442 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 4.325,
+      "words": [
+        {
+          "text": "Let",
+          "start": 0.0,
+          "end": 0.264
+        },
+        {
+          "text": "us",
+          "start": 0.264,
+          "end": 0.44
+        },
+        {
+          "text": "pray",
+          "start": 0.44,
+          "end": 0.792
+        },
+        {
+          "text": "together,",
+          "start": 0.792,
+          "end": 1.672
+        },
+        {
+          "text": "slowly",
+          "start": 1.672,
+          "end": 2.201
+        },
+        {
+          "text": "and",
+          "start": 2.201,
+          "end": 2.465
+        },
+        {
+          "text": "with",
+          "start": 2.465,
+          "end": 2.817
+        },
+        {
+          "text": "peaceful",
+          "start": 2.817,
+          "end": 3.521
+        },
+        {
+          "text": "hearts.",
+          "start": 3.521,
+          "end": 4.225
+        }
+      ]
+    },
+    {
+      "start": 5.675,
+      "end": 10.05,
+      "words": [
+        {
+          "text": "Our",
+          "start": 5.675,
+          "end": 5.954
+        },
+        {
+          "text": "Father,",
+          "start": 5.954,
+          "end": 6.697
+        },
+        {
+          "text": "who",
+          "start": 6.697,
+          "end": 6.976
+        },
+        {
+          "text": "art",
+          "start": 6.976,
+          "end": 7.255
+        },
+        {
+          "text": "in",
+          "start": 7.255,
+          "end": 7.441
+        },
+        {
+          "text": "heaven,",
+          "start": 7.441,
+          "end": 8.184
+        },
+        {
+          "text": "hallowed",
+          "start": 8.184,
+          "end": 8.928
+        },
+        {
+          "text": "be",
+          "start": 8.928,
+          "end": 9.114
+        },
+        {
+          "text": "thy",
+          "start": 9.114,
+          "end": 9.392
+        },
+        {
+          "text": "name;",
+          "start": 9.392,
+          "end": 9.95
+        }
+      ]
+    },
+    {
+      "start": 11.4,
+      "end": 13.55,
+      "words": [
+        {
+          "text": "thy",
+          "start": 11.4,
+          "end": 11.784
+        },
+        {
+          "text": "kingdom",
+          "start": 11.784,
+          "end": 12.681
+        },
+        {
+          "text": "come;",
+          "start": 12.681,
+          "end": 13.45
+        }
+      ]
+    },
+    {
+      "start": 14.9,
+      "end": 18.95,
+      "words": [
+        {
+          "text": "thy",
+          "start": 14.9,
+          "end": 15.212
+        },
+        {
+          "text": "will",
+          "start": 15.212,
+          "end": 15.628
+        },
+        {
+          "text": "be",
+          "start": 15.628,
+          "end": 15.836
+        },
+        {
+          "text": "done,",
+          "start": 15.836,
+          "end": 16.459
+        },
+        {
+          "text": "on",
+          "start": 16.459,
+          "end": 16.667
+        },
+        {
+          "text": "earth",
+          "start": 16.667,
+          "end": 17.187
+        },
+        {
+          "text": "as",
+          "start": 17.187,
+          "end": 17.395
+        },
+        {
+          "text": "it",
+          "start": 17.395,
+          "end": 17.603
+        },
+        {
+          "text": "is",
+          "start": 17.603,
+          "end": 17.811
+        },
+        {
+          "text": "in",
+          "start": 17.811,
+          "end": 18.018
+        },
+        {
+          "text": "heaven.",
+          "start": 18.018,
+          "end": 18.85
+        }
+      ]
+    },
+    {
+      "start": 20.3,
+      "end": 23.25,
+      "words": [
+        {
+          "text": "Give",
+          "start": 20.3,
+          "end": 20.707
+        },
+        {
+          "text": "us",
+          "start": 20.707,
+          "end": 20.911
+        },
+        {
+          "text": "this",
+          "start": 20.911,
+          "end": 21.318
+        },
+        {
+          "text": "day",
+          "start": 21.318,
+          "end": 21.623
+        },
+        {
+          "text": "our",
+          "start": 21.623,
+          "end": 21.929
+        },
+        {
+          "text": "daily",
+          "start": 21.929,
+          "end": 22.438
+        },
+        {
+          "text": "bread;",
+          "start": 22.438,
+          "end": 23.15
+        }
+      ]
+    },
+    {
+      "start": 24.6,
+      "end": 30.625,
+      "words": [
+        {
+          "text": "and",
+          "start": 24.6,
+          "end": 24.873
+        },
+        {
+          "text": "forgive",
+          "start": 24.873,
+          "end": 25.512
+        },
+        {
+          "text": "us",
+          "start": 25.512,
+          "end": 25.694
+        },
+        {
+          "text": "our",
+          "start": 25.694,
+          "end": 25.967
+        },
+        {
+          "text": "trespasses,",
+          "start": 25.967,
+          "end": 27.061
+        },
+        {
+          "text": "as",
+          "start": 27.061,
+          "end": 27.243
+        },
+        {
+          "text": "we",
+          "start": 27.243,
+          "end": 27.426
+        },
+        {
+          "text": "forgive",
+          "start": 27.426,
+          "end": 28.064
+        },
+        {
+          "text": "those",
+          "start": 28.064,
+          "end": 28.52
+        },
+        {
+          "text": "who",
+          "start": 28.52,
+          "end": 28.793
+        },
+        {
+          "text": "trespass",
+          "start": 28.793,
+          "end": 29.522
+        },
+        {
+          "text": "against",
+          "start": 29.522,
+          "end": 30.16
+        },
+        {
+          "text": "us;",
+          "start": 30.16,
+          "end": 30.525
+        }
+      ]
+    },
+    {
+      "start": 31.975,
+      "end": 37.675,
+      "words": [
+        {
+          "text": "and",
+          "start": 31.975,
+          "end": 32.275
+        },
+        {
+          "text": "lead",
+          "start": 32.275,
+          "end": 32.675
+        },
+        {
+          "text": "us",
+          "start": 32.675,
+          "end": 32.875
+        },
+        {
+          "text": "not",
+          "start": 32.875,
+          "end": 33.175
+        },
+        {
+          "text": "into",
+          "start": 33.175,
+          "end": 33.575
+        },
+        {
+          "text": "temptation,",
+          "start": 33.575,
+          "end": 34.775
+        },
+        {
+          "text": "but",
+          "start": 34.775,
+          "end": 35.075
+        },
+        {
+          "text": "deliver",
+          "start": 35.075,
+          "end": 35.775
+        },
+        {
+          "text": "us",
+          "start": 35.775,
+          "end": 35.975
+        },
+        {
+          "text": "from",
+          "start": 35.975,
+          "end": 36.375
+        },
+        {
+          "text": "evil.",
+          "start": 36.375,
+          "end": 36.975
+        },
+        {
+          "text": "Amen.",
+          "start": 36.975,
+          "end": 37.575
+        }
+      ]
+    },
+    {
+      "start": 39.025,
+      "end": 44.725,
+      "words": [
+        {
+          "text": "Please",
+          "start": 39.025,
+          "end": 39.55
+        },
+        {
+          "text": "like",
+          "start": 39.55,
+          "end": 39.9
+        },
+        {
+          "text": "this",
+          "start": 39.9,
+          "end": 40.25
+        },
+        {
+          "text": "video",
+          "start": 40.25,
+          "end": 40.688
+        },
+        {
+          "text": "and",
+          "start": 40.688,
+          "end": 40.95
+        },
+        {
+          "text": "subscribe",
+          "start": 40.95,
+          "end": 41.738
+        },
+        {
+          "text": "to",
+          "start": 41.738,
+          "end": 41.913
+        },
+        {
+          "text": "Caeli",
+          "start": 41.913,
+          "end": 42.35
+        },
+        {
+          "text": "Kids",
+          "start": 42.35,
+          "end": 42.7
+        },
+        {
+          "text": "for",
+          "start": 42.7,
+          "end": 42.963
+        },
+        {
+          "text": "more",
+          "start": 42.963,
+          "end": 43.313
+        },
+        {
+          "text": "family",
+          "start": 43.313,
+          "end": 43.838
+        },
+        {
+          "text": "prayers.",
+          "start": 43.838,
+          "end": 44.625
+        }
+      ]
+    }
+  ]
+}
