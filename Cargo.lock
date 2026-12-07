@@ -211,6 +211,16 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "dde20b3d026af13f561bdd0f15edf01fc734f0dafcedbaf42bba506a9517f223"
 
 [[package]]
+name = "arca-de-noe"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
+]
+
+[[package]]
 name = "arg_enum_proc_macro"
 version = "0.3.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -319,6 +329,26 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "98922d6a4cfbcb08820c69d8eeccc05bb1f29bfa06b4f5b1dbfe9a868bd7608e"
 dependencies = [
  "arrayvec",
+]
+
+[[package]]
+name = "baby-moses-story"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
+]
+
+[[package]]
+name = "baby-moses-story-tiktok"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
 ]
 
 [[package]]
@@ -937,6 +967,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "credo-apostoles"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
+]
+
+[[package]]
 name = "criterion"
 version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1029,6 +1069,26 @@ name = "data-url"
 version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5c297a1c74b71ae29df00c3e22dd9534821d60eb9af5a0192823fa2acea70c2a"
+
+[[package]]
+name = "david-y-goliat"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
+]
+
+[[package]]
+name = "david-y-goliath-en"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
+]
 
 [[package]]
 name = "dialoguer"
@@ -2300,6 +2360,16 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "16cf681a23b4d0a43fc35024c176437f9dcd818db34e0f42ab456a0ee5ad497b"
 
 [[package]]
+name = "nacimiento-jesus"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
+]
+
+[[package]]
 name = "naga"
 version = "30.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2335,6 +2405,16 @@ dependencies = [
  "indexmap",
  "rustc-hash 1.1.0",
  "thiserror 2.0.21",
+]
+
+[[package]]
+name = "nativity-of-jesus"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
 ]
 
 [[package]]
@@ -2393,6 +2473,16 @@ name = "new_debug_unreachable"
 version = "1.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086"
+
+[[package]]
+name = "noahs-ark-story-en"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
+]
 
 [[package]]
 name = "nom"

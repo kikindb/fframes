@@ -1,0 +1,809 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.369,
+      "words": [
+        {
+          "text": "Long",
+          "start": 0.0,
+          "end": 0.229
+        },
+        {
+          "text": "ago,",
+          "start": 0.229,
+          "end": 0.764
+        },
+        {
+          "text": "two",
+          "start": 0.764,
+          "end": 0.993
+        },
+        {
+          "text": "armies",
+          "start": 0.993,
+          "end": 1.452
+        },
+        {
+          "text": "prepared",
+          "start": 1.452,
+          "end": 2.139
+        },
+        {
+          "text": "to",
+          "start": 2.139,
+          "end": 2.369
+        }
+      ]
+    },
+    {
+      "start": 2.369,
+      "end": 4.355,
+      "words": [
+        {
+          "text": "fight",
+          "start": 2.369,
+          "end": 2.598
+        },
+        {
+          "text": "in",
+          "start": 2.598,
+          "end": 2.827
+        },
+        {
+          "text": "the",
+          "start": 2.827,
+          "end": 3.056
+        },
+        {
+          "text": "Valley",
+          "start": 3.056,
+          "end": 3.515
+        },
+        {
+          "text": "of",
+          "start": 3.515,
+          "end": 3.744
+        },
+        {
+          "text": "Elah.",
+          "start": 3.744,
+          "end": 4.355
+        }
+      ]
+    },
+    {
+      "start": 4.925,
+      "end": 7.395,
+      "words": [
+        {
+          "text": "Each",
+          "start": 4.925,
+          "end": 5.19
+        },
+        {
+          "text": "day,",
+          "start": 5.19,
+          "end": 5.543
+        },
+        {
+          "text": "the",
+          "start": 5.543,
+          "end": 5.807
+        },
+        {
+          "text": "giant",
+          "start": 5.807,
+          "end": 6.072
+        },
+        {
+          "text": "Goliath",
+          "start": 6.072,
+          "end": 6.601
+        },
+        {
+          "text": "challenged",
+          "start": 6.601,
+          "end": 7.395
+        }
+      ]
+    },
+    {
+      "start": 7.395,
+      "end": 10.13,
+      "words": [
+        {
+          "text": "Israel.",
+          "start": 7.395,
+          "end": 8.101
+        },
+        {
+          "text": "The",
+          "start": 8.101,
+          "end": 8.366
+        },
+        {
+          "text": "people",
+          "start": 8.366,
+          "end": 8.895
+        },
+        {
+          "text": "were",
+          "start": 8.895,
+          "end": 9.424
+        },
+        {
+          "text": "afraid.",
+          "start": 9.424,
+          "end": 10.13
+        }
+      ]
+    },
+    {
+      "start": 10.7,
+      "end": 12.632,
+      "words": [
+        {
+          "text": "David",
+          "start": 10.7,
+          "end": 11.183
+        },
+        {
+          "text": "came",
+          "start": 11.183,
+          "end": 11.666
+        },
+        {
+          "text": "to",
+          "start": 11.666,
+          "end": 11.907
+        },
+        {
+          "text": "bring",
+          "start": 11.907,
+          "end": 12.149
+        },
+        {
+          "text": "food",
+          "start": 12.149,
+          "end": 12.39
+        },
+        {
+          "text": "to",
+          "start": 12.39,
+          "end": 12.632
+        }
+      ]
+    },
+    {
+      "start": 12.632,
+      "end": 14.805,
+      "words": [
+        {
+          "text": "his",
+          "start": 12.632,
+          "end": 12.873
+        },
+        {
+          "text": "brothers.",
+          "start": 12.873,
+          "end": 13.517
+        },
+        {
+          "text": "When",
+          "start": 13.517,
+          "end": 13.758
+        },
+        {
+          "text": "he",
+          "start": 13.758,
+          "end": 14.0
+        },
+        {
+          "text": "heard",
+          "start": 14.0,
+          "end": 14.241
+        },
+        {
+          "text": "Goliath,",
+          "start": 14.241,
+          "end": 14.805
+        }
+      ]
+    },
+    {
+      "start": 14.805,
+      "end": 17.38,
+      "words": [
+        {
+          "text": "he",
+          "start": 14.805,
+          "end": 15.046
+        },
+        {
+          "text": "asked",
+          "start": 15.046,
+          "end": 15.529
+        },
+        {
+          "text": "why",
+          "start": 15.529,
+          "end": 15.77
+        },
+        {
+          "text": "no",
+          "start": 15.77,
+          "end": 16.012
+        },
+        {
+          "text": "one",
+          "start": 16.012,
+          "end": 16.495
+        },
+        {
+          "text": "answered.",
+          "start": 16.495,
+          "end": 17.38
+        }
+      ]
+    },
+    {
+      "start": 17.95,
+      "end": 20.135,
+      "words": [
+        {
+          "text": "David",
+          "start": 17.95,
+          "end": 18.574
+        },
+        {
+          "text": "told",
+          "start": 18.574,
+          "end": 18.886
+        },
+        {
+          "text": "King",
+          "start": 18.886,
+          "end": 19.198
+        },
+        {
+          "text": "Saul",
+          "start": 19.198,
+          "end": 19.511
+        },
+        {
+          "text": "he",
+          "start": 19.511,
+          "end": 19.823
+        },
+        {
+          "text": "would",
+          "start": 19.823,
+          "end": 20.135
+        }
+      ]
+    },
+    {
+      "start": 20.135,
+      "end": 20.655,
+      "words": [
+        {
+          "text": "go.",
+          "start": 20.135,
+          "end": 20.655
+        }
+      ]
+    },
+    {
+      "start": 21.225,
+      "end": 23.79,
+      "words": [
+        {
+          "text": "Saul",
+          "start": 21.225,
+          "end": 21.473
+        },
+        {
+          "text": "offered",
+          "start": 21.473,
+          "end": 22.218
+        },
+        {
+          "text": "David",
+          "start": 22.218,
+          "end": 22.714
+        },
+        {
+          "text": "his",
+          "start": 22.714,
+          "end": 22.963
+        },
+        {
+          "text": "armor,",
+          "start": 22.963,
+          "end": 23.542
+        },
+        {
+          "text": "but",
+          "start": 23.542,
+          "end": 23.79
+        }
+      ]
+    },
+    {
+      "start": 23.79,
+      "end": 25.693,
+      "words": [
+        {
+          "text": "it",
+          "start": 23.79,
+          "end": 24.038
+        },
+        {
+          "text": "was",
+          "start": 24.038,
+          "end": 24.286
+        },
+        {
+          "text": "too",
+          "start": 24.286,
+          "end": 24.535
+        },
+        {
+          "text": "heavy.",
+          "start": 24.535,
+          "end": 24.948
+        },
+        {
+          "text": "David",
+          "start": 24.948,
+          "end": 25.445
+        },
+        {
+          "text": "took",
+          "start": 25.445,
+          "end": 25.693
+        }
+      ]
+    },
+    {
+      "start": 25.693,
+      "end": 26.355,
+      "words": [
+        {
+          "text": "it",
+          "start": 25.693,
+          "end": 25.941
+        },
+        {
+          "text": "off.",
+          "start": 25.941,
+          "end": 26.355
+        }
+      ]
+    },
+    {
+      "start": 26.925,
+      "end": 29.655,
+      "words": [
+        {
+          "text": "At",
+          "start": 26.925,
+          "end": 27.217
+        },
+        {
+          "text": "a",
+          "start": 27.217,
+          "end": 27.51
+        },
+        {
+          "text": "stream,",
+          "start": 27.51,
+          "end": 27.9
+        },
+        {
+          "text": "David",
+          "start": 27.9,
+          "end": 28.485
+        },
+        {
+          "text": "chose",
+          "start": 28.485,
+          "end": 29.07
+        },
+        {
+          "text": "five",
+          "start": 29.07,
+          "end": 29.655
+        }
+      ]
+    },
+    {
+      "start": 29.655,
+      "end": 31.605,
+      "words": [
+        {
+          "text": "smooth",
+          "start": 29.655,
+          "end": 29.948
+        },
+        {
+          "text": "stones",
+          "start": 29.948,
+          "end": 30.533
+        },
+        {
+          "text": "for",
+          "start": 30.533,
+          "end": 30.825
+        },
+        {
+          "text": "his",
+          "start": 30.825,
+          "end": 31.118
+        },
+        {
+          "text": "sling.",
+          "start": 31.118,
+          "end": 31.605
+        }
+      ]
+    },
+    {
+      "start": 32.175,
+      "end": 35.076,
+      "words": [
+        {
+          "text": "He",
+          "start": 32.175,
+          "end": 32.456
+        },
+        {
+          "text": "walked",
+          "start": 32.456,
+          "end": 33.017
+        },
+        {
+          "text": "toward",
+          "start": 33.017,
+          "end": 33.579
+        },
+        {
+          "text": "Goliath,",
+          "start": 33.579,
+          "end": 34.234
+        },
+        {
+          "text": "trusting",
+          "start": 34.234,
+          "end": 34.795
+        },
+        {
+          "text": "God",
+          "start": 34.795,
+          "end": 35.076
+        }
+      ]
+    },
+    {
+      "start": 35.076,
+      "end": 36.105,
+      "words": [
+        {
+          "text": "to",
+          "start": 35.076,
+          "end": 35.356
+        },
+        {
+          "text": "help",
+          "start": 35.356,
+          "end": 35.637
+        },
+        {
+          "text": "him.",
+          "start": 35.637,
+          "end": 36.105
+        }
+      ]
+    },
+    {
+      "start": 36.675,
+      "end": 38.933,
+      "words": [
+        {
+          "text": "David",
+          "start": 36.675,
+          "end": 37.177
+        },
+        {
+          "text": "placed",
+          "start": 37.177,
+          "end": 37.679
+        },
+        {
+          "text": "a",
+          "start": 37.679,
+          "end": 37.93
+        },
+        {
+          "text": "stone",
+          "start": 37.93,
+          "end": 38.431
+        },
+        {
+          "text": "in",
+          "start": 38.431,
+          "end": 38.682
+        },
+        {
+          "text": "his",
+          "start": 38.682,
+          "end": 38.933
+        }
+      ]
+    },
+    {
+      "start": 38.933,
+      "end": 40.355,
+      "words": [
+        {
+          "text": "sling",
+          "start": 38.933,
+          "end": 39.184
+        },
+        {
+          "text": "and",
+          "start": 39.184,
+          "end": 39.435
+        },
+        {
+          "text": "let",
+          "start": 39.435,
+          "end": 39.686
+        },
+        {
+          "text": "it",
+          "start": 39.686,
+          "end": 39.937
+        },
+        {
+          "text": "fly.",
+          "start": 39.937,
+          "end": 40.355
+        }
+      ]
+    },
+    {
+      "start": 40.925,
+      "end": 43.162,
+      "words": [
+        {
+          "text": "Goliath",
+          "start": 40.925,
+          "end": 41.462
+        },
+        {
+          "text": "fell,",
+          "start": 41.462,
+          "end": 41.82
+        },
+        {
+          "text": "and",
+          "start": 41.82,
+          "end": 42.088
+        },
+        {
+          "text": "Israel’s",
+          "start": 42.088,
+          "end": 42.625
+        },
+        {
+          "text": "army",
+          "start": 42.625,
+          "end": 42.894
+        },
+        {
+          "text": "found",
+          "start": 42.894,
+          "end": 43.162
+        }
+      ]
+    },
+    {
+      "start": 43.162,
+      "end": 46.026,
+      "words": [
+        {
+          "text": "courage",
+          "start": 43.162,
+          "end": 43.967
+        },
+        {
+          "text": "again.",
+          "start": 43.967,
+          "end": 44.683
+        },
+        {
+          "text": "The",
+          "start": 44.683,
+          "end": 44.952
+        },
+        {
+          "text": "story",
+          "start": 44.952,
+          "end": 45.22
+        },
+        {
+          "text": "reminds",
+          "start": 45.22,
+          "end": 45.757
+        },
+        {
+          "text": "us",
+          "start": 45.757,
+          "end": 46.026
+        }
+      ]
+    },
+    {
+      "start": 46.026,
+      "end": 48.173,
+      "words": [
+        {
+          "text": "that",
+          "start": 46.026,
+          "end": 46.294
+        },
+        {
+          "text": "courage",
+          "start": 46.294,
+          "end": 47.099
+        },
+        {
+          "text": "can",
+          "start": 47.099,
+          "end": 47.368
+        },
+        {
+          "text": "grow",
+          "start": 47.368,
+          "end": 47.636
+        },
+        {
+          "text": "when",
+          "start": 47.636,
+          "end": 47.905
+        },
+        {
+          "text": "we",
+          "start": 47.905,
+          "end": 48.173
+        }
+      ]
+    },
+    {
+      "start": 48.173,
+      "end": 50.052,
+      "words": [
+        {
+          "text": "trust",
+          "start": 48.173,
+          "end": 48.442
+        },
+        {
+          "text": "God",
+          "start": 48.442,
+          "end": 48.71
+        },
+        {
+          "text": "and",
+          "start": 48.71,
+          "end": 48.978
+        },
+        {
+          "text": "use",
+          "start": 48.978,
+          "end": 49.515
+        },
+        {
+          "text": "what",
+          "start": 49.515,
+          "end": 49.784
+        },
+        {
+          "text": "we",
+          "start": 49.784,
+          "end": 50.052
+        }
+      ]
+    },
+    {
+      "start": 50.052,
+      "end": 51.305,
+      "words": [
+        {
+          "text": "have",
+          "start": 50.052,
+          "end": 50.589
+        },
+        {
+          "text": "wisely.",
+          "start": 50.589,
+          "end": 51.305
+        }
+      ]
+    },
+    {
+      "start": 51.875,
+      "end": 54.645,
+      "words": [
+        {
+          "text": "Please",
+          "start": 51.875,
+          "end": 52.379
+        },
+        {
+          "text": "like",
+          "start": 52.379,
+          "end": 52.882
+        },
+        {
+          "text": "this",
+          "start": 52.882,
+          "end": 53.134
+        },
+        {
+          "text": "video",
+          "start": 53.134,
+          "end": 53.638
+        },
+        {
+          "text": "and",
+          "start": 53.638,
+          "end": 53.89
+        },
+        {
+          "text": "subscribe",
+          "start": 53.89,
+          "end": 54.645
+        }
+      ]
+    },
+    {
+      "start": 54.645,
+      "end": 57.08,
+      "words": [
+        {
+          "text": "to",
+          "start": 54.645,
+          "end": 54.897
+        },
+        {
+          "text": "Caeli",
+          "start": 54.897,
+          "end": 55.401
+        },
+        {
+          "text": "Kids",
+          "start": 55.401,
+          "end": 55.653
+        },
+        {
+          "text": "for",
+          "start": 55.653,
+          "end": 55.905
+        },
+        {
+          "text": "more",
+          "start": 55.905,
+          "end": 56.408
+        },
+        {
+          "text": "stories.",
+          "start": 56.408,
+          "end": 57.08
+        }
+      ]
+    }
+  ]
+}

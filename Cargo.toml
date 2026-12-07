@@ -60,6 +60,8 @@ members = [
     "examples/santa-claus-story-en",
     "examples/reyes-magos-story",
     "examples/reyes-magos-story-en",
+    "examples/nacimiento-jesus",
+    "examples/nacimiento-jesus-en",
     "examples/angelito-de-mi-guarda",
     "examples/guardian-angel-prayer",
     "examples/padre-nuestro",
@@ -69,6 +71,13 @@ members = [
     "examples/bendicion-de-los-alimentos",
     "examples/ave-maria-prayer",
     "examples/hail-mary-prayer",
+    "examples/credo-apostoles",
+    "examples/arca-de-noe",
+    "examples/noahs-ark-story-en",
+    "examples/david-y-goliat",
+    "examples/david-y-goliath-en",
+    "examples/baby-moses-story",
+    "examples/baby-moses-story-tiktok",
 ]
 
 [workspace.lints.rust]

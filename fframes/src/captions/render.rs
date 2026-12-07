@@ -46,6 +46,15 @@ pub enum CaptionMode {
     Karaoke,
 }
 
+/// Vertical placement of the complete active caption block inside its bounds.
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
+pub enum CaptionVerticalAlignment {
+    Top,
+    Center,
+    #[default]
+    Bottom,
+}
+
 /// Scene-local time by default, matching other frame animation APIs. At video level
 /// scene and global time are equal. Use `Global` for a whole-video transcript.
 /// `words_at` and explicit render-at methods always accept track seconds.
@@ -219,6 +228,7 @@ pub struct Captions {
     font_weight: u16,
     bounds: CaptionRect,
     mode: CaptionMode,
+    vertical_alignment: CaptionVerticalAlignment,
     clock: CaptionClock,
     upcoming: String,
     active: String,
@@ -254,6 +264,7 @@ impl Captions {
             font_weight: 600,
             bounds,
             mode: CaptionMode::default(),
+            vertical_alignment: CaptionVerticalAlignment::default(),
             clock: CaptionClock::default(),
             upcoming: "#aeb4c0".into(),
             active: "#ffd166".into(),
@@ -294,8 +305,8 @@ impl Captions {
         self.layout.get_mut().take();
         self
     }
-    /// Change the logical bounds supplied at construction. The text sits at the bottom of this
-    /// area; overlapping cues stack vertically. Draft output scaling does not change it.
+    /// Change the logical bounds supplied at construction. Overlapping cues stack vertically.
+    /// Draft output scaling does not change the bounds.
     pub fn bounds(mut self, bounds: CaptionRect) -> Self {
         self.bounds = bounds;
         self.layout.get_mut().take();
@@ -309,6 +320,11 @@ impl Captions {
     pub fn mode(mut self, mode: CaptionMode) -> Self {
         self.mode = mode;
         self.layout.get_mut().take();
+        self
+    }
+    /// Align the complete active caption block inside its bounds.
+    pub fn vertical_alignment(mut self, alignment: CaptionVerticalAlignment) -> Self {
+        self.vertical_alignment = alignment;
         self
     }
     pub fn clock(mut self, clock: CaptionClock) -> Self {
@@ -564,7 +580,13 @@ impl Captions {
                 "simultaneous cues exceed caption height; enlarge the area or use separate components",
             ));
         }
-        let mut top = layout.inner.y + layout.inner.height - total;
+        let remaining = (layout.inner.height - total).max(0.0);
+        let mut top = layout.inner.y
+            + match self.vertical_alignment {
+                CaptionVerticalAlignment::Top => 0.0,
+                CaptionVerticalAlignment::Center => remaining / 2.0,
+                CaptionVerticalAlignment::Bottom => remaining,
+            };
         let mut views = Vec::new();
         for (cue_index, cue) in active {
             let single_word = self.mode == CaptionMode::Word && !cue.words.is_empty();

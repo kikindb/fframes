@@ -1,0 +1,867 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.513,
+      "words": [
+        {
+          "text": "Hace",
+          "start": 0.0,
+          "end": 0.408
+        },
+        {
+          "text": "mucho",
+          "start": 0.408,
+          "end": 0.815
+        },
+        {
+          "text": "tiempo,",
+          "start": 0.815,
+          "end": 1.29
+        },
+        {
+          "text": "dos",
+          "start": 1.29,
+          "end": 1.494
+        },
+        {
+          "text": "ejércitos",
+          "start": 1.494,
+          "end": 2.309
+        },
+        {
+          "text": "se",
+          "start": 2.309,
+          "end": 2.513
+        }
+      ]
+    },
+    {
+      "start": 2.513,
+      "end": 4.958,
+      "words": [
+        {
+          "text": "preparaban",
+          "start": 2.513,
+          "end": 3.328
+        },
+        {
+          "text": "para",
+          "start": 3.328,
+          "end": 3.735
+        },
+        {
+          "text": "luchar",
+          "start": 3.735,
+          "end": 4.143
+        },
+        {
+          "text": "en",
+          "start": 4.143,
+          "end": 4.347
+        },
+        {
+          "text": "el",
+          "start": 4.347,
+          "end": 4.55
+        },
+        {
+          "text": "valle",
+          "start": 4.55,
+          "end": 4.958
+        }
+      ]
+    },
+    {
+      "start": 4.958,
+      "end": 5.705,
+      "words": [
+        {
+          "text": "de",
+          "start": 4.958,
+          "end": 5.162
+        },
+        {
+          "text": "Ela.",
+          "start": 5.162,
+          "end": 5.705
+        }
+      ]
+    },
+    {
+      "start": 6.275,
+      "end": 8.875,
+      "words": [
+        {
+          "text": "Cada",
+          "start": 6.275,
+          "end": 6.734
+        },
+        {
+          "text": "día,",
+          "start": 6.734,
+          "end": 7.04
+        },
+        {
+          "text": "el",
+          "start": 7.04,
+          "end": 7.269
+        },
+        {
+          "text": "gigante",
+          "start": 7.269,
+          "end": 7.957
+        },
+        {
+          "text": "Goliat",
+          "start": 7.957,
+          "end": 8.416
+        },
+        {
+          "text": "salía",
+          "start": 8.416,
+          "end": 8.875
+        }
+      ]
+    },
+    {
+      "start": 8.875,
+      "end": 11.551,
+      "words": [
+        {
+          "text": "y",
+          "start": 8.875,
+          "end": 9.104
+        },
+        {
+          "text": "desafiaba",
+          "start": 9.104,
+          "end": 10.022
+        },
+        {
+          "text": "al",
+          "start": 10.022,
+          "end": 10.251
+        },
+        {
+          "text": "pueblo",
+          "start": 10.251,
+          "end": 10.71
+        },
+        {
+          "text": "de",
+          "start": 10.71,
+          "end": 10.939
+        },
+        {
+          "text": "Israel.",
+          "start": 10.939,
+          "end": 11.551
+        }
+      ]
+    },
+    {
+      "start": 11.551,
+      "end": 13.08,
+      "words": [
+        {
+          "text": "Todos",
+          "start": 11.551,
+          "end": 12.01
+        },
+        {
+          "text": "tenían",
+          "start": 12.01,
+          "end": 12.468
+        },
+        {
+          "text": "miedo.",
+          "start": 12.468,
+          "end": 13.08
+        }
+      ]
+    },
+    {
+      "start": 13.65,
+      "end": 16.525,
+      "words": [
+        {
+          "text": "David",
+          "start": 13.65,
+          "end": 14.092
+        },
+        {
+          "text": "llegó",
+          "start": 14.092,
+          "end": 14.535
+        },
+        {
+          "text": "al",
+          "start": 14.535,
+          "end": 14.756
+        },
+        {
+          "text": "campamento",
+          "start": 14.756,
+          "end": 15.64
+        },
+        {
+          "text": "para",
+          "start": 15.64,
+          "end": 16.083
+        },
+        {
+          "text": "llevar",
+          "start": 16.083,
+          "end": 16.525
+        }
+      ]
+    },
+    {
+      "start": 16.525,
+      "end": 18.884,
+      "words": [
+        {
+          "text": "comida",
+          "start": 16.525,
+          "end": 17.188
+        },
+        {
+          "text": "a",
+          "start": 17.188,
+          "end": 17.41
+        },
+        {
+          "text": "sus",
+          "start": 17.41,
+          "end": 17.631
+        },
+        {
+          "text": "hermanos.",
+          "start": 17.631,
+          "end": 18.442
+        },
+        {
+          "text": "Al",
+          "start": 18.442,
+          "end": 18.663
+        },
+        {
+          "text": "oír",
+          "start": 18.663,
+          "end": 18.884
+        }
+      ]
+    },
+    {
+      "start": 18.884,
+      "end": 21.169,
+      "words": [
+        {
+          "text": "a",
+          "start": 18.884,
+          "end": 19.105
+        },
+        {
+          "text": "Goliat,",
+          "start": 19.105,
+          "end": 19.621
+        },
+        {
+          "text": "preguntó",
+          "start": 19.621,
+          "end": 20.285
+        },
+        {
+          "text": "por",
+          "start": 20.285,
+          "end": 20.506
+        },
+        {
+          "text": "qué",
+          "start": 20.506,
+          "end": 20.727
+        },
+        {
+          "text": "nadie",
+          "start": 20.727,
+          "end": 21.169
+        }
+      ]
+    },
+    {
+      "start": 21.169,
+      "end": 21.98,
+      "words": [
+        {
+          "text": "respondía.",
+          "start": 21.169,
+          "end": 21.98
+        }
+      ]
+    },
+    {
+      "start": 22.55,
+      "end": 24.669,
+      "words": [
+        {
+          "text": "David",
+          "start": 22.55,
+          "end": 23.08
+        },
+        {
+          "text": "le",
+          "start": 23.08,
+          "end": 23.345
+        },
+        {
+          "text": "dijo",
+          "start": 23.345,
+          "end": 23.874
+        },
+        {
+          "text": "al",
+          "start": 23.874,
+          "end": 24.139
+        },
+        {
+          "text": "rey",
+          "start": 24.139,
+          "end": 24.404
+        },
+        {
+          "text": "Saúl",
+          "start": 24.404,
+          "end": 24.669
+        }
+      ]
+    },
+    {
+      "start": 24.669,
+      "end": 25.905,
+      "words": [
+        {
+          "text": "que",
+          "start": 24.669,
+          "end": 24.934
+        },
+        {
+          "text": "él",
+          "start": 24.934,
+          "end": 25.199
+        },
+        {
+          "text": "iría.",
+          "start": 25.199,
+          "end": 25.905
+        }
+      ]
+    },
+    {
+      "start": 26.475,
+      "end": 28.973,
+      "words": [
+        {
+          "text": "Saúl",
+          "start": 26.475,
+          "end": 26.677
+        },
+        {
+          "text": "le",
+          "start": 26.677,
+          "end": 26.88
+        },
+        {
+          "text": "ofreció",
+          "start": 26.88,
+          "end": 27.487
+        },
+        {
+          "text": "su",
+          "start": 27.487,
+          "end": 27.69
+        },
+        {
+          "text": "armadura,",
+          "start": 27.69,
+          "end": 28.567
+        },
+        {
+          "text": "pero",
+          "start": 28.567,
+          "end": 28.973
+        }
+      ]
+    },
+    {
+      "start": 28.973,
+      "end": 31.74,
+      "words": [
+        {
+          "text": "era",
+          "start": 28.973,
+          "end": 29.378
+        },
+        {
+          "text": "demasiado",
+          "start": 29.378,
+          "end": 30.188
+        },
+        {
+          "text": "pesada.",
+          "start": 30.188,
+          "end": 30.93
+        },
+        {
+          "text": "David",
+          "start": 30.93,
+          "end": 31.335
+        },
+        {
+          "text": "se",
+          "start": 31.335,
+          "end": 31.538
+        },
+        {
+          "text": "la",
+          "start": 31.538,
+          "end": 31.74
+        }
+      ]
+    },
+    {
+      "start": 31.74,
+      "end": 32.28,
+      "words": [
+        {
+          "text": "quitó.",
+          "start": 31.74,
+          "end": 32.28
+        }
+      ]
+    },
+    {
+      "start": 32.85,
+      "end": 35.751,
+      "words": [
+        {
+          "text": "Junto",
+          "start": 32.85,
+          "end": 33.285
+        },
+        {
+          "text": "al",
+          "start": 33.285,
+          "end": 33.503
+        },
+        {
+          "text": "arroyo,",
+          "start": 33.503,
+          "end": 34.228
+        },
+        {
+          "text": "David",
+          "start": 34.228,
+          "end": 34.663
+        },
+        {
+          "text": "escogió",
+          "start": 34.663,
+          "end": 35.316
+        },
+        {
+          "text": "cinco",
+          "start": 35.316,
+          "end": 35.751
+        }
+      ]
+    },
+    {
+      "start": 35.751,
+      "end": 37.855,
+      "words": [
+        {
+          "text": "piedras",
+          "start": 35.751,
+          "end": 36.187
+        },
+        {
+          "text": "lisas",
+          "start": 36.187,
+          "end": 36.622
+        },
+        {
+          "text": "para",
+          "start": 36.622,
+          "end": 37.057
+        },
+        {
+          "text": "su",
+          "start": 37.057,
+          "end": 37.275
+        },
+        {
+          "text": "honda.",
+          "start": 37.275,
+          "end": 37.855
+        }
+      ]
+    },
+    {
+      "start": 38.425,
+      "end": 41.138,
+      "words": [
+        {
+          "text": "Caminó",
+          "start": 38.425,
+          "end": 39.085
+        },
+        {
+          "text": "hacia",
+          "start": 39.085,
+          "end": 39.525
+        },
+        {
+          "text": "Goliat,",
+          "start": 39.525,
+          "end": 40.038
+        },
+        {
+          "text": "confiando",
+          "start": 40.038,
+          "end": 40.698
+        },
+        {
+          "text": "en",
+          "start": 40.698,
+          "end": 40.918
+        },
+        {
+          "text": "que",
+          "start": 40.918,
+          "end": 41.138
+        }
+      ]
+    },
+    {
+      "start": 41.138,
+      "end": 42.605,
+      "words": [
+        {
+          "text": "Dios",
+          "start": 41.138,
+          "end": 41.358
+        },
+        {
+          "text": "lo",
+          "start": 41.358,
+          "end": 41.578
+        },
+        {
+          "text": "ayudaría.",
+          "start": 41.578,
+          "end": 42.605
+        }
+      ]
+    },
+    {
+      "start": 43.175,
+      "end": 45.293,
+      "words": [
+        {
+          "text": "David",
+          "start": 43.175,
+          "end": 43.599
+        },
+        {
+          "text": "puso",
+          "start": 43.599,
+          "end": 44.022
+        },
+        {
+          "text": "una",
+          "start": 44.022,
+          "end": 44.446
+        },
+        {
+          "text": "piedra",
+          "start": 44.446,
+          "end": 44.869
+        },
+        {
+          "text": "en",
+          "start": 44.869,
+          "end": 45.081
+        },
+        {
+          "text": "la",
+          "start": 45.081,
+          "end": 45.293
+        }
+      ]
+    },
+    {
+      "start": 45.293,
+      "end": 46.705,
+      "words": [
+        {
+          "text": "honda",
+          "start": 45.293,
+          "end": 45.717
+        },
+        {
+          "text": "y",
+          "start": 45.717,
+          "end": 45.928
+        },
+        {
+          "text": "la",
+          "start": 45.928,
+          "end": 46.14
+        },
+        {
+          "text": "lanzó.",
+          "start": 46.14,
+          "end": 46.705
+        }
+      ]
+    },
+    {
+      "start": 47.275,
+      "end": 49.739,
+      "words": [
+        {
+          "text": "Goliat",
+          "start": 47.275,
+          "end": 47.71
+        },
+        {
+          "text": "cayó,",
+          "start": 47.71,
+          "end": 48.217
+        },
+        {
+          "text": "y",
+          "start": 48.217,
+          "end": 48.435
+        },
+        {
+          "text": "el",
+          "start": 48.435,
+          "end": 48.652
+        },
+        {
+          "text": "ejército",
+          "start": 48.652,
+          "end": 49.522
+        },
+        {
+          "text": "de",
+          "start": 49.522,
+          "end": 49.739
+        }
+      ]
+    },
+    {
+      "start": 49.739,
+      "end": 52.929,
+      "words": [
+        {
+          "text": "Israel",
+          "start": 49.739,
+          "end": 50.174
+        },
+        {
+          "text": "recuperó",
+          "start": 50.174,
+          "end": 51.044
+        },
+        {
+          "text": "el",
+          "start": 51.044,
+          "end": 51.262
+        },
+        {
+          "text": "valor.",
+          "start": 51.262,
+          "end": 51.842
+        },
+        {
+          "text": "Esta",
+          "start": 51.842,
+          "end": 52.276
+        },
+        {
+          "text": "historia",
+          "start": 52.276,
+          "end": 52.929
+        }
+      ]
+    },
+    {
+      "start": 52.929,
+      "end": 55.538,
+      "words": [
+        {
+          "text": "nos",
+          "start": 52.929,
+          "end": 53.146
+        },
+        {
+          "text": "recuerda",
+          "start": 53.146,
+          "end": 53.799
+        },
+        {
+          "text": "que",
+          "start": 53.799,
+          "end": 54.016
+        },
+        {
+          "text": "podemos",
+          "start": 54.016,
+          "end": 54.668
+        },
+        {
+          "text": "ser",
+          "start": 54.668,
+          "end": 54.886
+        },
+        {
+          "text": "valientes",
+          "start": 54.886,
+          "end": 55.538
+        }
+      ]
+    },
+    {
+      "start": 55.538,
+      "end": 57.93,
+      "words": [
+        {
+          "text": "cuando",
+          "start": 55.538,
+          "end": 55.973
+        },
+        {
+          "text": "confiamos",
+          "start": 55.973,
+          "end": 56.626
+        },
+        {
+          "text": "en",
+          "start": 56.626,
+          "end": 56.843
+        },
+        {
+          "text": "Dios",
+          "start": 56.843,
+          "end": 57.06
+        },
+        {
+          "text": "y",
+          "start": 57.06,
+          "end": 57.278
+        },
+        {
+          "text": "usamos",
+          "start": 57.278,
+          "end": 57.93
+        }
+      ]
+    },
+    {
+      "start": 57.93,
+      "end": 59.38,
+      "words": [
+        {
+          "text": "bien",
+          "start": 57.93,
+          "end": 58.148
+        },
+        {
+          "text": "lo",
+          "start": 58.148,
+          "end": 58.365
+        },
+        {
+          "text": "que",
+          "start": 58.365,
+          "end": 58.583
+        },
+        {
+          "text": "tenemos.",
+          "start": 58.583,
+          "end": 59.38
+        }
+      ]
+    },
+    {
+      "start": 59.95,
+      "end": 62.692,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 59.95,
+          "end": 60.407
+        },
+        {
+          "text": "like",
+          "start": 60.407,
+          "end": 60.864
+        },
+        {
+          "text": "y",
+          "start": 60.864,
+          "end": 61.093
+        },
+        {
+          "text": "suscríbete",
+          "start": 61.093,
+          "end": 62.007
+        },
+        {
+          "text": "a",
+          "start": 62.007,
+          "end": 62.235
+        },
+        {
+          "text": "Caeli",
+          "start": 62.235,
+          "end": 62.692
+        }
+      ]
+    },
+    {
+      "start": 62.692,
+      "end": 65.13,
+      "words": [
+        {
+          "text": "Kids",
+          "start": 62.692,
+          "end": 62.921
+        },
+        {
+          "text": "para",
+          "start": 62.921,
+          "end": 63.378
+        },
+        {
+          "text": "descubrir",
+          "start": 63.378,
+          "end": 64.064
+        },
+        {
+          "text": "más",
+          "start": 64.064,
+          "end": 64.292
+        },
+        {
+          "text": "historias.",
+          "start": 64.292,
+          "end": 65.13
+        }
+      ]
+    }
+  ]
+}

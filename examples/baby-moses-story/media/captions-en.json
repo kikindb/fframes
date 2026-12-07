@@ -1,0 +1,1022 @@
+{
+  "cues": [
+    {
+      "start": 0.425,
+      "end": 2.737,
+      "words": [
+        {
+          "text": "A",
+          "start": 0.425,
+          "end": 0.525
+        },
+        {
+          "text": "Hebrew",
+          "start": 0.525,
+          "end": 1.062
+        },
+        {
+          "text": "baby",
+          "start": 1.062,
+          "end": 1.613
+        },
+        {
+          "text": "named",
+          "start": 1.613,
+          "end": 1.975
+        },
+        {
+          "text": "Moses",
+          "start": 1.975,
+          "end": 2.55
+        },
+        {
+          "text": "was",
+          "start": 2.55,
+          "end": 2.737
+        }
+      ]
+    },
+    {
+      "start": 2.737,
+      "end": 4.987,
+      "words": [
+        {
+          "text": "born",
+          "start": 2.737,
+          "end": 3.1
+        },
+        {
+          "text": "in",
+          "start": 3.1,
+          "end": 3.263
+        },
+        {
+          "text": "Egypt.",
+          "start": 3.263,
+          "end": 4.2
+        },
+        {
+          "text": "His",
+          "start": 4.338,
+          "end": 4.55
+        },
+        {
+          "text": "mother",
+          "start": 4.55,
+          "end": 4.875
+        },
+        {
+          "text": "and",
+          "start": 4.875,
+          "end": 4.987
+        }
+      ]
+    },
+    {
+      "start": 4.987,
+      "end": 7.125,
+      "words": [
+        {
+          "text": "his",
+          "start": 4.987,
+          "end": 5.188
+        },
+        {
+          "text": "sister",
+          "start": 5.188,
+          "end": 5.6
+        },
+        {
+          "text": "Miriam",
+          "start": 5.6,
+          "end": 6.287
+        },
+        {
+          "text": "loved",
+          "start": 6.287,
+          "end": 6.588
+        },
+        {
+          "text": "him",
+          "start": 6.588,
+          "end": 6.812
+        },
+        {
+          "text": "very",
+          "start": 6.812,
+          "end": 7.125
+        }
+      ]
+    },
+    {
+      "start": 7.125,
+      "end": 7.85,
+      "words": [
+        {
+          "text": "much.",
+          "start": 7.125,
+          "end": 7.85
+        }
+      ]
+    },
+    {
+      "start": 8.895,
+      "end": 11.145,
+      "words": [
+        {
+          "text": "Pharaoh",
+          "start": 8.895,
+          "end": 9.283
+        },
+        {
+          "text": "ordered",
+          "start": 9.283,
+          "end": 9.695
+        },
+        {
+          "text": "that",
+          "start": 9.695,
+          "end": 9.908
+        },
+        {
+          "text": "Hebrew",
+          "start": 9.908,
+          "end": 10.295
+        },
+        {
+          "text": "baby",
+          "start": 10.295,
+          "end": 10.707
+        },
+        {
+          "text": "boys",
+          "start": 10.707,
+          "end": 11.145
+        }
+      ]
+    },
+    {
+      "start": 11.145,
+      "end": 13.558,
+      "words": [
+        {
+          "text": "be",
+          "start": 11.145,
+          "end": 11.345
+        },
+        {
+          "text": "thrown",
+          "start": 11.345,
+          "end": 11.733
+        },
+        {
+          "text": "into",
+          "start": 11.733,
+          "end": 11.908
+        },
+        {
+          "text": "the",
+          "start": 11.908,
+          "end": 11.995
+        },
+        {
+          "text": "Nile.",
+          "start": 11.995,
+          "end": 12.845
+        },
+        {
+          "text": "Moses'",
+          "start": 13.02,
+          "end": 13.558
+        }
+      ]
+    },
+    {
+      "start": 13.558,
+      "end": 15.67,
+      "words": [
+        {
+          "text": "family",
+          "start": 13.558,
+          "end": 14.17
+        },
+        {
+          "text": "chose",
+          "start": 14.17,
+          "end": 14.57
+        },
+        {
+          "text": "to",
+          "start": 14.57,
+          "end": 14.67
+        },
+        {
+          "text": "protect",
+          "start": 14.67,
+          "end": 15.058
+        },
+        {
+          "text": "him.",
+          "start": 15.058,
+          "end": 15.67
+        }
+      ]
+    },
+    {
+      "start": 16.665,
+      "end": 18.303,
+      "words": [
+        {
+          "text": "For",
+          "start": 16.665,
+          "end": 16.777
+        },
+        {
+          "text": "a",
+          "start": 16.777,
+          "end": 16.84
+        },
+        {
+          "text": "while,",
+          "start": 16.84,
+          "end": 17.465
+        },
+        {
+          "text": "his",
+          "start": 17.565,
+          "end": 17.765
+        },
+        {
+          "text": "mother",
+          "start": 17.765,
+          "end": 18.04
+        },
+        {
+          "text": "kept",
+          "start": 18.04,
+          "end": 18.303
+        }
+      ]
+    },
+    {
+      "start": 18.303,
+      "end": 20.14,
+      "words": [
+        {
+          "text": "him",
+          "start": 18.303,
+          "end": 18.49
+        },
+        {
+          "text": "safely",
+          "start": 18.49,
+          "end": 18.94
+        },
+        {
+          "text": "hidden",
+          "start": 18.94,
+          "end": 19.253
+        },
+        {
+          "text": "at",
+          "start": 19.253,
+          "end": 19.34
+        },
+        {
+          "text": "home.",
+          "start": 19.34,
+          "end": 20.14
+        }
+      ]
+    },
+    {
+      "start": 21.185,
+      "end": 22.56,
+      "words": [
+        {
+          "text": "Then",
+          "start": 21.185,
+          "end": 21.448
+        },
+        {
+          "text": "she",
+          "start": 21.448,
+          "end": 21.598
+        },
+        {
+          "text": "made",
+          "start": 21.598,
+          "end": 21.773
+        },
+        {
+          "text": "a",
+          "start": 21.773,
+          "end": 21.835
+        },
+        {
+          "text": "basket",
+          "start": 21.835,
+          "end": 22.36
+        },
+        {
+          "text": "from",
+          "start": 22.36,
+          "end": 22.56
+        }
+      ]
+    },
+    {
+      "start": 22.56,
+      "end": 24.66,
+      "words": [
+        {
+          "text": "reeds",
+          "start": 22.56,
+          "end": 23.385
+        },
+        {
+          "text": "and",
+          "start": 23.385,
+          "end": 23.548
+        },
+        {
+          "text": "covered",
+          "start": 23.548,
+          "end": 23.935
+        },
+        {
+          "text": "it",
+          "start": 23.935,
+          "end": 24.085
+        },
+        {
+          "text": "so",
+          "start": 24.085,
+          "end": 24.273
+        },
+        {
+          "text": "water",
+          "start": 24.273,
+          "end": 24.66
+        }
+      ]
+    },
+    {
+      "start": 24.66,
+      "end": 25.835,
+      "words": [
+        {
+          "text": "could",
+          "start": 24.66,
+          "end": 24.785
+        },
+        {
+          "text": "not",
+          "start": 24.785,
+          "end": 25.01
+        },
+        {
+          "text": "get",
+          "start": 25.01,
+          "end": 25.185
+        },
+        {
+          "text": "in.",
+          "start": 25.185,
+          "end": 25.835
+        }
+      ]
+    },
+    {
+      "start": 26.855,
+      "end": 28.593,
+      "words": [
+        {
+          "text": "With",
+          "start": 26.855,
+          "end": 26.993
+        },
+        {
+          "text": "a",
+          "start": 26.993,
+          "end": 27.055
+        },
+        {
+          "text": "heavy",
+          "start": 27.055,
+          "end": 27.38
+        },
+        {
+          "text": "heart,",
+          "start": 27.38,
+          "end": 28.005
+        },
+        {
+          "text": "she",
+          "start": 28.143,
+          "end": 28.305
+        },
+        {
+          "text": "placed",
+          "start": 28.305,
+          "end": 28.593
+        }
+      ]
+    },
+    {
+      "start": 28.593,
+      "end": 30.368,
+      "words": [
+        {
+          "text": "the",
+          "start": 28.593,
+          "end": 28.68
+        },
+        {
+          "text": "basket",
+          "start": 28.68,
+          "end": 29.205
+        },
+        {
+          "text": "among",
+          "start": 29.205,
+          "end": 29.468
+        },
+        {
+          "text": "the",
+          "start": 29.468,
+          "end": 29.555
+        },
+        {
+          "text": "reeds",
+          "start": 29.555,
+          "end": 30.055
+        },
+        {
+          "text": "along",
+          "start": 30.055,
+          "end": 30.368
+        }
+      ]
+    },
+    {
+      "start": 30.368,
+      "end": 31.505,
+      "words": [
+        {
+          "text": "the",
+          "start": 30.368,
+          "end": 30.455
+        },
+        {
+          "text": "Nile",
+          "start": 30.455,
+          "end": 30.755
+        },
+        {
+          "text": "River.",
+          "start": 30.755,
+          "end": 31.505
+        }
+      ]
+    },
+    {
+      "start": 32.575,
+      "end": 35.225,
+      "words": [
+        {
+          "text": "Miriam",
+          "start": 32.575,
+          "end": 33.05
+        },
+        {
+          "text": "stayed",
+          "start": 33.05,
+          "end": 33.45
+        },
+        {
+          "text": "nearby,",
+          "start": 33.45,
+          "end": 34.275
+        },
+        {
+          "text": "watching",
+          "start": 34.462,
+          "end": 34.9
+        },
+        {
+          "text": "to",
+          "start": 34.9,
+          "end": 35.025
+        },
+        {
+          "text": "see",
+          "start": 35.025,
+          "end": 35.225
+        }
+      ]
+    },
+    {
+      "start": 35.225,
+      "end": 36.35,
+      "words": [
+        {
+          "text": "what",
+          "start": 35.225,
+          "end": 35.362
+        },
+        {
+          "text": "would",
+          "start": 35.362,
+          "end": 35.475
+        },
+        {
+          "text": "happen",
+          "start": 35.475,
+          "end": 35.85
+        },
+        {
+          "text": "to",
+          "start": 35.85,
+          "end": 35.975
+        },
+        {
+          "text": "her",
+          "start": 35.975,
+          "end": 36.1
+        },
+        {
+          "text": "little",
+          "start": 36.1,
+          "end": 36.35
+        }
+      ]
+    },
+    {
+      "start": 36.35,
+      "end": 37.125,
+      "words": [
+        {
+          "text": "brother.",
+          "start": 36.35,
+          "end": 37.125
+        }
+      ]
+    },
+    {
+      "start": 38.17,
+      "end": 40.62,
+      "words": [
+        {
+          "text": "Pharaoh's",
+          "start": 38.17,
+          "end": 38.595
+        },
+        {
+          "text": "daughter",
+          "start": 38.595,
+          "end": 38.982
+        },
+        {
+          "text": "found",
+          "start": 38.982,
+          "end": 39.282
+        },
+        {
+          "text": "the",
+          "start": 39.282,
+          "end": 39.37
+        },
+        {
+          "text": "basket.",
+          "start": 39.37,
+          "end": 40.345
+        },
+        {
+          "text": "When",
+          "start": 40.47,
+          "end": 40.62
+        }
+      ]
+    },
+    {
+      "start": 40.62,
+      "end": 42.295,
+      "words": [
+        {
+          "text": "she",
+          "start": 40.62,
+          "end": 40.782
+        },
+        {
+          "text": "saw",
+          "start": 40.782,
+          "end": 41.02
+        },
+        {
+          "text": "the",
+          "start": 41.02,
+          "end": 41.12
+        },
+        {
+          "text": "baby,",
+          "start": 41.12,
+          "end": 41.72
+        },
+        {
+          "text": "she",
+          "start": 41.857,
+          "end": 42.032
+        },
+        {
+          "text": "felt",
+          "start": 42.032,
+          "end": 42.295
+        }
+      ]
+    },
+    {
+      "start": 42.295,
+      "end": 43.82,
+      "words": [
+        {
+          "text": "compassion",
+          "start": 42.295,
+          "end": 42.945
+        },
+        {
+          "text": "for",
+          "start": 42.945,
+          "end": 43.145
+        },
+        {
+          "text": "him.",
+          "start": 43.145,
+          "end": 43.82
+        }
+      ]
+    },
+    {
+      "start": 44.89,
+      "end": 46.877,
+      "words": [
+        {
+          "text": "Miriam",
+          "start": 44.89,
+          "end": 45.427
+        },
+        {
+          "text": "offered",
+          "start": 45.427,
+          "end": 45.79
+        },
+        {
+          "text": "to",
+          "start": 45.79,
+          "end": 45.915
+        },
+        {
+          "text": "find",
+          "start": 45.915,
+          "end": 46.203
+        },
+        {
+          "text": "a",
+          "start": 46.203,
+          "end": 46.315
+        },
+        {
+          "text": "Hebrew",
+          "start": 46.315,
+          "end": 46.877
+        }
+      ]
+    },
+    {
+      "start": 46.877,
+      "end": 48.69,
+      "words": [
+        {
+          "text": "woman",
+          "start": 46.877,
+          "end": 47.24
+        },
+        {
+          "text": "to",
+          "start": 47.24,
+          "end": 47.377
+        },
+        {
+          "text": "care",
+          "start": 47.377,
+          "end": 47.69
+        },
+        {
+          "text": "for",
+          "start": 47.69,
+          "end": 47.802
+        },
+        {
+          "text": "the",
+          "start": 47.802,
+          "end": 47.89
+        },
+        {
+          "text": "baby.",
+          "start": 47.89,
+          "end": 48.69
+        }
+      ]
+    },
+    {
+      "start": 48.877,
+      "end": 50.165,
+      "words": [
+        {
+          "text": "Then",
+          "start": 48.877,
+          "end": 49.165
+        },
+        {
+          "text": "his",
+          "start": 49.165,
+          "end": 49.34
+        },
+        {
+          "text": "mother",
+          "start": 49.34,
+          "end": 49.665
+        },
+        {
+          "text": "could",
+          "start": 49.665,
+          "end": 49.79
+        },
+        {
+          "text": "hold",
+          "start": 49.79,
+          "end": 50.027
+        },
+        {
+          "text": "him",
+          "start": 50.027,
+          "end": 50.165
+        }
+      ]
+    },
+    {
+      "start": 50.165,
+      "end": 50.99,
+      "words": [
+        {
+          "text": "again.",
+          "start": 50.165,
+          "end": 50.99
+        }
+      ]
+    },
+    {
+      "start": 52.01,
+      "end": 53.947,
+      "words": [
+        {
+          "text": "When",
+          "start": 52.01,
+          "end": 52.135
+        },
+        {
+          "text": "Moses",
+          "start": 52.135,
+          "end": 52.648
+        },
+        {
+          "text": "grew",
+          "start": 52.648,
+          "end": 52.898
+        },
+        {
+          "text": "older,",
+          "start": 52.898,
+          "end": 53.535
+        },
+        {
+          "text": "he",
+          "start": 53.66,
+          "end": 53.785
+        },
+        {
+          "text": "went",
+          "start": 53.785,
+          "end": 53.947
+        }
+      ]
+    },
+    {
+      "start": 53.947,
+      "end": 55.197,
+      "words": [
+        {
+          "text": "to",
+          "start": 53.947,
+          "end": 54.06
+        },
+        {
+          "text": "live",
+          "start": 54.06,
+          "end": 54.322
+        },
+        {
+          "text": "in",
+          "start": 54.322,
+          "end": 54.398
+        },
+        {
+          "text": "the",
+          "start": 54.398,
+          "end": 54.498
+        },
+        {
+          "text": "palace",
+          "start": 54.498,
+          "end": 55.01
+        },
+        {
+          "text": "with",
+          "start": 55.01,
+          "end": 55.197
+        }
+      ]
+    },
+    {
+      "start": 55.197,
+      "end": 57.898,
+      "words": [
+        {
+          "text": "Pharaoh's",
+          "start": 55.197,
+          "end": 55.672
+        },
+        {
+          "text": "daughter.",
+          "start": 55.672,
+          "end": 56.56
+        },
+        {
+          "text": "His",
+          "start": 56.773,
+          "end": 56.96
+        },
+        {
+          "text": "story",
+          "start": 56.96,
+          "end": 57.335
+        },
+        {
+          "text": "began",
+          "start": 57.335,
+          "end": 57.76
+        },
+        {
+          "text": "with",
+          "start": 57.76,
+          "end": 57.898
+        }
+      ]
+    },
+    {
+      "start": 57.898,
+      "end": 59.847,
+      "words": [
+        {
+          "text": "a",
+          "start": 57.898,
+          "end": 57.972
+        },
+        {
+          "text": "brave",
+          "start": 57.972,
+          "end": 58.447
+        },
+        {
+          "text": "family",
+          "start": 58.447,
+          "end": 59.097
+        },
+        {
+          "text": "and",
+          "start": 59.097,
+          "end": 59.222
+        },
+        {
+          "text": "a",
+          "start": 59.222,
+          "end": 59.322
+        },
+        {
+          "text": "watchful",
+          "start": 59.322,
+          "end": 59.847
+        }
+      ]
+    },
+    {
+      "start": 59.847,
+      "end": 60.685,
+      "words": [
+        {
+          "text": "sister.",
+          "start": 59.847,
+          "end": 60.685
+        }
+      ]
+    },
+    {
+      "start": 61.68,
+      "end": 63.468,
+      "words": [
+        {
+          "text": "Please",
+          "start": 61.68,
+          "end": 62.03
+        },
+        {
+          "text": "like",
+          "start": 62.03,
+          "end": 62.218
+        },
+        {
+          "text": "and",
+          "start": 62.218,
+          "end": 62.33
+        },
+        {
+          "text": "subscribe",
+          "start": 62.33,
+          "end": 62.955
+        },
+        {
+          "text": "to",
+          "start": 62.955,
+          "end": 63.08
+        },
+        {
+          "text": "Caeli",
+          "start": 63.08,
+          "end": 63.468
+        }
+      ]
+    },
+    {
+      "start": 63.468,
+      "end": 65.855,
+      "words": [
+        {
+          "text": "Kids",
+          "start": 63.468,
+          "end": 63.855
+        },
+        {
+          "text": "for",
+          "start": 63.855,
+          "end": 63.98
+        },
+        {
+          "text": "more",
+          "start": 63.98,
+          "end": 64.205
+        },
+        {
+          "text": "Bible",
+          "start": 64.205,
+          "end": 64.555
+        },
+        {
+          "text": "stories.",
+          "start": 64.555,
+          "end": 65.455
+        },
+        {
+          "text": "See",
+          "start": 65.63,
+          "end": 65.855
+        }
+      ]
+    },
+    {
+      "start": 65.855,
+      "end": 66.755,
+      "words": [
+        {
+          "text": "you",
+          "start": 65.855,
+          "end": 66.03
+        },
+        {
+          "text": "soon!",
+          "start": 66.03,
+          "end": 66.755
+        }
+      ]
+    }
+  ]
+}

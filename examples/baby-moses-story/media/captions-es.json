@@ -1,0 +1,994 @@
+{
+  "cues": [
+    {
+      "start": 0.25,
+      "end": 2.1,
+      "words": [
+        {
+          "text": "En",
+          "start": 0.25,
+          "end": 0.325
+        },
+        {
+          "text": "Egipto",
+          "start": 0.35,
+          "end": 0.775
+        },
+        {
+          "text": "nació",
+          "start": 0.825,
+          "end": 1.125
+        },
+        {
+          "text": "un",
+          "start": 1.175,
+          "end": 1.25
+        },
+        {
+          "text": "bebé",
+          "start": 1.3,
+          "end": 1.6
+        },
+        {
+          "text": "hebreo",
+          "start": 1.675,
+          "end": 2.1
+        }
+      ]
+    },
+    {
+      "start": 2.15,
+      "end": 4.4,
+      "words": [
+        {
+          "text": "llamado",
+          "start": 2.15,
+          "end": 2.55
+        },
+        {
+          "text": "Moisés.",
+          "start": 2.6,
+          "end": 3.475
+        },
+        {
+          "text": "Su",
+          "start": 3.65,
+          "end": 3.775
+        },
+        {
+          "text": "mamá",
+          "start": 3.825,
+          "end": 4.15
+        },
+        {
+          "text": "y",
+          "start": 4.2,
+          "end": 4.25
+        },
+        {
+          "text": "su",
+          "start": 4.3,
+          "end": 4.4
+        }
+      ]
+    },
+    {
+      "start": 4.45,
+      "end": 6.425,
+      "words": [
+        {
+          "text": "hermana",
+          "start": 4.45,
+          "end": 4.9
+        },
+        {
+          "text": "Miriam",
+          "start": 5.0,
+          "end": 5.325
+        },
+        {
+          "text": "lo",
+          "start": 5.35,
+          "end": 5.45
+        },
+        {
+          "text": "querían",
+          "start": 5.5,
+          "end": 5.9
+        },
+        {
+          "text": "mucho.",
+          "start": 5.95,
+          "end": 6.425
+        }
+      ]
+    },
+    {
+      "start": 7.12,
+      "end": 9.045,
+      "words": [
+        {
+          "text": "El",
+          "start": 7.12,
+          "end": 7.22
+        },
+        {
+          "text": "faraón",
+          "start": 7.27,
+          "end": 7.645
+        },
+        {
+          "text": "ordenó",
+          "start": 7.695,
+          "end": 8.145
+        },
+        {
+          "text": "que",
+          "start": 8.195,
+          "end": 8.27
+        },
+        {
+          "text": "arrojaran",
+          "start": 8.32,
+          "end": 8.895
+        },
+        {
+          "text": "al",
+          "start": 8.945,
+          "end": 9.045
+        }
+      ]
+    },
+    {
+      "start": 9.12,
+      "end": 11.595,
+      "words": [
+        {
+          "text": "río",
+          "start": 9.12,
+          "end": 9.495
+        },
+        {
+          "text": "a",
+          "start": 9.545,
+          "end": 9.57
+        },
+        {
+          "text": "los",
+          "start": 9.595,
+          "end": 9.72
+        },
+        {
+          "text": "bebés",
+          "start": 9.77,
+          "end": 10.095
+        },
+        {
+          "text": "hebreos",
+          "start": 10.145,
+          "end": 10.67
+        },
+        {
+          "text": "varones.",
+          "start": 10.72,
+          "end": 11.595
+        }
+      ]
+    },
+    {
+      "start": 11.745,
+      "end": 14.42,
+      "words": [
+        {
+          "text": "La",
+          "start": 11.745,
+          "end": 11.845
+        },
+        {
+          "text": "familia",
+          "start": 11.895,
+          "end": 12.345
+        },
+        {
+          "text": "de",
+          "start": 12.37,
+          "end": 12.445
+        },
+        {
+          "text": "Moisés",
+          "start": 12.495,
+          "end": 13.12
+        },
+        {
+          "text": "decidió",
+          "start": 13.17,
+          "end": 13.545
+        },
+        {
+          "text": "protegerlo.",
+          "start": 13.595,
+          "end": 14.42
+        }
+      ]
+    },
+    {
+      "start": 15.115,
+      "end": 16.54,
+      "words": [
+        {
+          "text": "Por",
+          "start": 15.115,
+          "end": 15.24
+        },
+        {
+          "text": "un",
+          "start": 15.29,
+          "end": 15.39
+        },
+        {
+          "text": "tiempo,",
+          "start": 15.44,
+          "end": 15.965
+        },
+        {
+          "text": "su",
+          "start": 16.065,
+          "end": 16.165
+        },
+        {
+          "text": "mamá",
+          "start": 16.215,
+          "end": 16.465
+        },
+        {
+          "text": "lo",
+          "start": 16.49,
+          "end": 16.54
+        }
+      ]
+    },
+    {
+      "start": 16.59,
+      "end": 18.915,
+      "words": [
+        {
+          "text": "escondió",
+          "start": 16.59,
+          "end": 17.115
+        },
+        {
+          "text": "en",
+          "start": 17.165,
+          "end": 17.265
+        },
+        {
+          "text": "casa",
+          "start": 17.34,
+          "end": 17.74
+        },
+        {
+          "text": "con",
+          "start": 17.79,
+          "end": 17.94
+        },
+        {
+          "text": "mucho",
+          "start": 17.99,
+          "end": 18.29
+        },
+        {
+          "text": "cuidado.",
+          "start": 18.34,
+          "end": 18.915
+        }
+      ]
+    },
+    {
+      "start": 19.635,
+      "end": 22.11,
+      "words": [
+        {
+          "text": "Luego",
+          "start": 19.635,
+          "end": 20.01
+        },
+        {
+          "text": "preparó",
+          "start": 20.06,
+          "end": 20.435
+        },
+        {
+          "text": "una",
+          "start": 20.485,
+          "end": 20.635
+        },
+        {
+          "text": "canasta",
+          "start": 20.685,
+          "end": 21.11
+        },
+        {
+          "text": "de",
+          "start": 21.135,
+          "end": 21.235
+        },
+        {
+          "text": "juncos",
+          "start": 21.31,
+          "end": 22.11
+        }
+      ]
+    },
+    {
+      "start": 22.21,
+      "end": 23.435,
+      "words": [
+        {
+          "text": "y",
+          "start": 22.21,
+          "end": 22.26
+        },
+        {
+          "text": "la",
+          "start": 22.31,
+          "end": 22.41
+        },
+        {
+          "text": "cubrió",
+          "start": 22.46,
+          "end": 22.885
+        },
+        {
+          "text": "para",
+          "start": 22.935,
+          "end": 23.135
+        },
+        {
+          "text": "que",
+          "start": 23.185,
+          "end": 23.285
+        },
+        {
+          "text": "no",
+          "start": 23.335,
+          "end": 23.435
+        }
+      ]
+    },
+    {
+      "start": 23.46,
+      "end": 24.41,
+      "words": [
+        {
+          "text": "entrara",
+          "start": 23.46,
+          "end": 23.935
+        },
+        {
+          "text": "agua.",
+          "start": 24.06,
+          "end": 24.41
+        }
+      ]
+    },
+    {
+      "start": 25.105,
+      "end": 27.28,
+      "words": [
+        {
+          "text": "Con",
+          "start": 25.105,
+          "end": 25.23
+        },
+        {
+          "text": "el",
+          "start": 25.255,
+          "end": 25.33
+        },
+        {
+          "text": "corazón",
+          "start": 25.38,
+          "end": 25.83
+        },
+        {
+          "text": "apretado,",
+          "start": 25.88,
+          "end": 26.705
+        },
+        {
+          "text": "dejó",
+          "start": 26.83,
+          "end": 27.13
+        },
+        {
+          "text": "la",
+          "start": 27.18,
+          "end": 27.28
+        }
+      ]
+    },
+    {
+      "start": 27.33,
+      "end": 29.18,
+      "words": [
+        {
+          "text": "canasta",
+          "start": 27.33,
+          "end": 27.73
+        },
+        {
+          "text": "entre",
+          "start": 27.78,
+          "end": 27.98
+        },
+        {
+          "text": "los",
+          "start": 28.005,
+          "end": 28.155
+        },
+        {
+          "text": "juncos",
+          "start": 28.23,
+          "end": 28.705
+        },
+        {
+          "text": "del",
+          "start": 28.755,
+          "end": 28.905
+        },
+        {
+          "text": "río",
+          "start": 28.955,
+          "end": 29.18
+        }
+      ]
+    },
+    {
+      "start": 29.23,
+      "end": 29.655,
+      "words": [
+        {
+          "text": "Nilo.",
+          "start": 29.23,
+          "end": 29.655
+        }
+      ]
+    },
+    {
+      "start": 30.375,
+      "end": 32.825,
+      "words": [
+        {
+          "text": "Miriam",
+          "start": 30.375,
+          "end": 30.775
+        },
+        {
+          "text": "se",
+          "start": 30.825,
+          "end": 30.925
+        },
+        {
+          "text": "quedó",
+          "start": 30.975,
+          "end": 31.25
+        },
+        {
+          "text": "cerca,",
+          "start": 31.35,
+          "end": 32.05
+        },
+        {
+          "text": "mirando",
+          "start": 32.175,
+          "end": 32.6
+        },
+        {
+          "text": "para",
+          "start": 32.65,
+          "end": 32.825
+        }
+      ]
+    },
+    {
+      "start": 32.875,
+      "end": 35.0,
+      "words": [
+        {
+          "text": "saber",
+          "start": 32.875,
+          "end": 33.225
+        },
+        {
+          "text": "qué",
+          "start": 33.275,
+          "end": 33.375
+        },
+        {
+          "text": "pasaría",
+          "start": 33.425,
+          "end": 34.0
+        },
+        {
+          "text": "con",
+          "start": 34.05,
+          "end": 34.2
+        },
+        {
+          "text": "su",
+          "start": 34.25,
+          "end": 34.325
+        },
+        {
+          "text": "hermanito.",
+          "start": 34.375,
+          "end": 35.0
+        }
+      ]
+    },
+    {
+      "start": 35.72,
+      "end": 37.57,
+      "words": [
+        {
+          "text": "La",
+          "start": 35.72,
+          "end": 35.82
+        },
+        {
+          "text": "hija",
+          "start": 35.92,
+          "end": 36.12
+        },
+        {
+          "text": "del",
+          "start": 36.145,
+          "end": 36.27
+        },
+        {
+          "text": "faraón",
+          "start": 36.32,
+          "end": 36.795
+        },
+        {
+          "text": "encontró",
+          "start": 36.87,
+          "end": 37.42
+        },
+        {
+          "text": "la",
+          "start": 37.47,
+          "end": 37.57
+        }
+      ]
+    },
+    {
+      "start": 37.62,
+      "end": 39.845,
+      "words": [
+        {
+          "text": "canasta.",
+          "start": 37.62,
+          "end": 38.42
+        },
+        {
+          "text": "Al",
+          "start": 38.57,
+          "end": 38.67
+        },
+        {
+          "text": "ver",
+          "start": 38.72,
+          "end": 38.895
+        },
+        {
+          "text": "al",
+          "start": 38.945,
+          "end": 39.02
+        },
+        {
+          "text": "bebé,",
+          "start": 39.07,
+          "end": 39.395
+        },
+        {
+          "text": "sintió",
+          "start": 39.495,
+          "end": 39.845
+        }
+      ]
+    },
+    {
+      "start": 39.895,
+      "end": 40.895,
+      "words": [
+        {
+          "text": "ternura",
+          "start": 39.895,
+          "end": 40.345
+        },
+        {
+          "text": "por",
+          "start": 40.395,
+          "end": 40.52
+        },
+        {
+          "text": "él.",
+          "start": 40.645,
+          "end": 40.895
+        }
+      ]
+    },
+    {
+      "start": 41.615,
+      "end": 43.615,
+      "words": [
+        {
+          "text": "Miriam",
+          "start": 41.615,
+          "end": 41.94
+        },
+        {
+          "text": "ofreció",
+          "start": 41.99,
+          "end": 42.44
+        },
+        {
+          "text": "buscar",
+          "start": 42.49,
+          "end": 42.965
+        },
+        {
+          "text": "a",
+          "start": 43.015,
+          "end": 43.04
+        },
+        {
+          "text": "una",
+          "start": 43.09,
+          "end": 43.215
+        },
+        {
+          "text": "mujer",
+          "start": 43.265,
+          "end": 43.615
+        }
+      ]
+    },
+    {
+      "start": 43.665,
+      "end": 46.065,
+      "words": [
+        {
+          "text": "hebrea",
+          "start": 43.665,
+          "end": 44.115
+        },
+        {
+          "text": "para",
+          "start": 44.165,
+          "end": 44.34
+        },
+        {
+          "text": "cuidar",
+          "start": 44.39,
+          "end": 44.74
+        },
+        {
+          "text": "al",
+          "start": 44.79,
+          "end": 44.865
+        },
+        {
+          "text": "bebé.",
+          "start": 44.915,
+          "end": 45.44
+        },
+        {
+          "text": "Así,",
+          "start": 45.665,
+          "end": 46.065
+        }
+      ]
+    },
+    {
+      "start": 46.165,
+      "end": 47.89,
+      "words": [
+        {
+          "text": "su",
+          "start": 46.165,
+          "end": 46.265
+        },
+        {
+          "text": "mamá",
+          "start": 46.315,
+          "end": 46.565
+        },
+        {
+          "text": "pudo",
+          "start": 46.64,
+          "end": 46.89
+        },
+        {
+          "text": "volver",
+          "start": 46.94,
+          "end": 47.34
+        },
+        {
+          "text": "a",
+          "start": 47.39,
+          "end": 47.44
+        },
+        {
+          "text": "tenerlo",
+          "start": 47.49,
+          "end": 47.89
+        }
+      ]
+    },
+    {
+      "start": 47.915,
+      "end": 48.64,
+      "words": [
+        {
+          "text": "en",
+          "start": 47.915,
+          "end": 47.99
+        },
+        {
+          "text": "brazos.",
+          "start": 48.04,
+          "end": 48.64
+        }
+      ]
+    },
+    {
+      "start": 49.31,
+      "end": 51.36,
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 49.31,
+          "end": 49.56
+        },
+        {
+          "text": "Moisés",
+          "start": 49.61,
+          "end": 50.035
+        },
+        {
+          "text": "creció,",
+          "start": 50.085,
+          "end": 50.685
+        },
+        {
+          "text": "fue",
+          "start": 50.835,
+          "end": 50.96
+        },
+        {
+          "text": "a",
+          "start": 51.01,
+          "end": 51.035
+        },
+        {
+          "text": "vivir",
+          "start": 51.06,
+          "end": 51.36
+        }
+      ]
+    },
+    {
+      "start": 51.385,
+      "end": 52.835,
+      "words": [
+        {
+          "text": "al",
+          "start": 51.385,
+          "end": 51.485
+        },
+        {
+          "text": "palacio",
+          "start": 51.535,
+          "end": 52.035
+        },
+        {
+          "text": "con",
+          "start": 52.085,
+          "end": 52.21
+        },
+        {
+          "text": "la",
+          "start": 52.235,
+          "end": 52.335
+        },
+        {
+          "text": "hija",
+          "start": 52.435,
+          "end": 52.66
+        },
+        {
+          "text": "del",
+          "start": 52.685,
+          "end": 52.835
+        }
+      ]
+    },
+    {
+      "start": 52.885,
+      "end": 55.435,
+      "words": [
+        {
+          "text": "faraón.",
+          "start": 52.885,
+          "end": 53.76
+        },
+        {
+          "text": "Su",
+          "start": 53.935,
+          "end": 54.035
+        },
+        {
+          "text": "historia",
+          "start": 54.085,
+          "end": 54.51
+        },
+        {
+          "text": "comenzó",
+          "start": 54.56,
+          "end": 55.06
+        },
+        {
+          "text": "con",
+          "start": 55.11,
+          "end": 55.235
+        },
+        {
+          "text": "una",
+          "start": 55.285,
+          "end": 55.435
+        }
+      ]
+    },
+    {
+      "start": 55.485,
+      "end": 57.96,
+      "words": [
+        {
+          "text": "familia",
+          "start": 55.485,
+          "end": 55.91
+        },
+        {
+          "text": "valiente",
+          "start": 55.935,
+          "end": 56.585
+        },
+        {
+          "text": "y",
+          "start": 56.66,
+          "end": 56.71
+        },
+        {
+          "text": "una",
+          "start": 56.76,
+          "end": 56.885
+        },
+        {
+          "text": "hermana",
+          "start": 56.91,
+          "end": 57.31
+        },
+        {
+          "text": "atenta.",
+          "start": 57.36,
+          "end": 57.96
+        }
+      ]
+    },
+    {
+      "start": 58.68,
+      "end": 60.33,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 58.68,
+          "end": 58.93
+        },
+        {
+          "text": "me",
+          "start": 58.98,
+          "end": 59.08
+        },
+        {
+          "text": "gusta",
+          "start": 59.13,
+          "end": 59.43
+        },
+        {
+          "text": "y",
+          "start": 59.455,
+          "end": 59.505
+        },
+        {
+          "text": "suscríbete",
+          "start": 59.555,
+          "end": 60.23
+        },
+        {
+          "text": "a",
+          "start": 60.28,
+          "end": 60.33
+        }
+      ]
+    },
+    {
+      "start": 60.38,
+      "end": 62.68,
+      "words": [
+        {
+          "text": "Caeli",
+          "start": 60.38,
+          "end": 60.73
+        },
+        {
+          "text": "Kids",
+          "start": 60.805,
+          "end": 61.18
+        },
+        {
+          "text": "para",
+          "start": 61.23,
+          "end": 61.355
+        },
+        {
+          "text": "escuchar",
+          "start": 61.405,
+          "end": 61.855
+        },
+        {
+          "text": "más",
+          "start": 61.905,
+          "end": 62.105
+        },
+        {
+          "text": "historias",
+          "start": 62.155,
+          "end": 62.68
+        }
+      ]
+    },
+    {
+      "start": 62.705,
+      "end": 64.73,
+      "words": [
+        {
+          "text": "de",
+          "start": 62.705,
+          "end": 62.755
+        },
+        {
+          "text": "la",
+          "start": 62.78,
+          "end": 62.88
+        },
+        {
+          "text": "Biblia.",
+          "start": 62.905,
+          "end": 63.605
+        },
+        {
+          "text": "¡Hasta",
+          "start": 63.805,
+          "end": 64.055
+        },
+        {
+          "text": "pronto!",
+          "start": 64.105,
+          "end": 64.73
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+pub const SCENE_STARTS: [f32; 11] = [0.000, 6.875, 13.425, 18.575, 23.450, 28.650, 33.050, 38.500, 43.600, 49.950, 57.650];
+pub const DURATION: f32 = 65.450;
+pub const SUBSCRIBE_START: f32 = 58.050;

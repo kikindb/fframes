@@ -1,0 +1,713 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 7.475,
+      "words": [
+        {
+          "text": "Long",
+          "start": 0.45,
+          "end": 0.7
+        },
+        {
+          "text": "ago,",
+          "start": 0.7,
+          "end": 1.225
+        },
+        {
+          "text": "Noah",
+          "start": 1.363,
+          "end": 1.7
+        },
+        {
+          "text": "listened",
+          "start": 1.7,
+          "end": 2.05
+        },
+        {
+          "text": "to",
+          "start": 2.05,
+          "end": 2.175
+        },
+        {
+          "text": "God",
+          "start": 2.175,
+          "end": 3.0
+        },
+        {
+          "text": "and",
+          "start": 3.0,
+          "end": 3.138
+        },
+        {
+          "text": "began",
+          "start": 3.138,
+          "end": 3.475
+        },
+        {
+          "text": "building",
+          "start": 3.475,
+          "end": 3.825
+        },
+        {
+          "text": "a",
+          "start": 3.825,
+          "end": 3.938
+        },
+        {
+          "text": "big",
+          "start": 3.938,
+          "end": 4.175
+        },
+        {
+          "text": "boat",
+          "start": 4.175,
+          "end": 4.475
+        },
+        {
+          "text": "to",
+          "start": 4.475,
+          "end": 4.6
+        },
+        {
+          "text": "keep",
+          "start": 4.6,
+          "end": 4.812
+        },
+        {
+          "text": "his",
+          "start": 4.812,
+          "end": 4.975
+        },
+        {
+          "text": "family",
+          "start": 4.975,
+          "end": 5.662
+        },
+        {
+          "text": "and",
+          "start": 5.662,
+          "end": 5.787
+        },
+        {
+          "text": "the",
+          "start": 5.787,
+          "end": 5.912
+        },
+        {
+          "text": "animals",
+          "start": 5.912,
+          "end": 6.412
+        },
+        {
+          "text": "safe.",
+          "start": 6.412,
+          "end": 7.2
+        }
+      ]
+    },
+    {
+      "start": 7.835,
+      "end": 13.435,
+      "words": [
+        {
+          "text": "Noah",
+          "start": 8.285,
+          "end": 8.635
+        },
+        {
+          "text": "and",
+          "start": 8.635,
+          "end": 8.748
+        },
+        {
+          "text": "his",
+          "start": 8.748,
+          "end": 8.91
+        },
+        {
+          "text": "family",
+          "start": 8.91,
+          "end": 9.36
+        },
+        {
+          "text": "worked",
+          "start": 9.36,
+          "end": 9.61
+        },
+        {
+          "text": "together,",
+          "start": 9.61,
+          "end": 10.31
+        },
+        {
+          "text": "laying",
+          "start": 10.473,
+          "end": 10.86
+        },
+        {
+          "text": "each",
+          "start": 10.86,
+          "end": 11.148
+        },
+        {
+          "text": "board",
+          "start": 11.148,
+          "end": 11.572
+        },
+        {
+          "text": "until",
+          "start": 11.572,
+          "end": 11.797
+        },
+        {
+          "text": "the",
+          "start": 11.797,
+          "end": 11.947
+        },
+        {
+          "text": "ark",
+          "start": 11.947,
+          "end": 12.197
+        },
+        {
+          "text": "was",
+          "start": 12.197,
+          "end": 12.36
+        },
+        {
+          "text": "ready.",
+          "start": 12.36,
+          "end": 13.16
+        }
+      ]
+    },
+    {
+      "start": 13.795,
+      "end": 19.095,
+      "words": [
+        {
+          "text": "Animals",
+          "start": 14.245,
+          "end": 14.695
+        },
+        {
+          "text": "came",
+          "start": 14.695,
+          "end": 14.907
+        },
+        {
+          "text": "in",
+          "start": 14.907,
+          "end": 15.02
+        },
+        {
+          "text": "pairs:",
+          "start": 15.02,
+          "end": 15.795
+        },
+        {
+          "text": "elephants,",
+          "start": 15.932,
+          "end": 16.495
+        },
+        {
+          "text": "giraffes,",
+          "start": 16.57,
+          "end": 17.17
+        },
+        {
+          "text": "lions,",
+          "start": 17.257,
+          "end": 17.77
+        },
+        {
+          "text": "and",
+          "start": 17.807,
+          "end": 17.92
+        },
+        {
+          "text": "birds.",
+          "start": 17.92,
+          "end": 18.795
+        }
+      ]
+    },
+    {
+      "start": 19.455,
+      "end": 25.28,
+      "words": [
+        {
+          "text": "Everyone",
+          "start": 19.855,
+          "end": 20.28
+        },
+        {
+          "text": "went",
+          "start": 20.28,
+          "end": 20.455
+        },
+        {
+          "text": "inside,",
+          "start": 20.455,
+          "end": 21.23
+        },
+        {
+          "text": "and",
+          "start": 21.33,
+          "end": 21.455
+        },
+        {
+          "text": "Noah",
+          "start": 21.455,
+          "end": 21.755
+        },
+        {
+          "text": "closed",
+          "start": 21.755,
+          "end": 22.117
+        },
+        {
+          "text": "the",
+          "start": 22.117,
+          "end": 22.205
+        },
+        {
+          "text": "door.",
+          "start": 22.205,
+          "end": 22.905
+        },
+        {
+          "text": "Then",
+          "start": 23.105,
+          "end": 23.392
+        },
+        {
+          "text": "rain",
+          "start": 23.392,
+          "end": 23.73
+        },
+        {
+          "text": "began",
+          "start": 23.73,
+          "end": 24.067
+        },
+        {
+          "text": "to",
+          "start": 24.067,
+          "end": 24.192
+        },
+        {
+          "text": "fall.",
+          "start": 24.192,
+          "end": 24.98
+        }
+      ]
+    },
+    {
+      "start": 25.64,
+      "end": 32.115,
+      "words": [
+        {
+          "text": "It",
+          "start": 26.015,
+          "end": 26.165
+        },
+        {
+          "text": "rained",
+          "start": 26.165,
+          "end": 26.49
+        },
+        {
+          "text": "for",
+          "start": 26.49,
+          "end": 26.615
+        },
+        {
+          "text": "many",
+          "start": 26.615,
+          "end": 26.865
+        },
+        {
+          "text": "days.",
+          "start": 26.865,
+          "end": 27.74
+        },
+        {
+          "text": "Inside,",
+          "start": 27.915,
+          "end": 28.64
+        },
+        {
+          "text": "the",
+          "start": 28.702,
+          "end": 28.79
+        },
+        {
+          "text": "family",
+          "start": 28.79,
+          "end": 29.227
+        },
+        {
+          "text": "shared",
+          "start": 29.227,
+          "end": 29.565
+        },
+        {
+          "text": "food",
+          "start": 29.565,
+          "end": 30.102
+        },
+        {
+          "text": "and",
+          "start": 30.102,
+          "end": 30.252
+        },
+        {
+          "text": "cared",
+          "start": 30.252,
+          "end": 30.64
+        },
+        {
+          "text": "for",
+          "start": 30.64,
+          "end": 30.752
+        },
+        {
+          "text": "the",
+          "start": 30.752,
+          "end": 30.902
+        },
+        {
+          "text": "animals.",
+          "start": 30.902,
+          "end": 31.815
+        }
+      ]
+    },
+    {
+      "start": 32.475,
+      "end": 37.775,
+      "words": [
+        {
+          "text": "When",
+          "start": 32.875,
+          "end": 32.987
+        },
+        {
+          "text": "the",
+          "start": 32.987,
+          "end": 33.087
+        },
+        {
+          "text": "waters",
+          "start": 33.087,
+          "end": 33.55
+        },
+        {
+          "text": "began",
+          "start": 33.55,
+          "end": 33.862
+        },
+        {
+          "text": "to",
+          "start": 33.862,
+          "end": 33.987
+        },
+        {
+          "text": "fall,",
+          "start": 33.987,
+          "end": 34.65
+        },
+        {
+          "text": "Noah",
+          "start": 34.787,
+          "end": 35.137
+        },
+        {
+          "text": "sent",
+          "start": 35.137,
+          "end": 35.387
+        },
+        {
+          "text": "a",
+          "start": 35.387,
+          "end": 35.487
+        },
+        {
+          "text": "dove",
+          "start": 35.487,
+          "end": 35.85
+        },
+        {
+          "text": "to",
+          "start": 35.85,
+          "end": 35.975
+        },
+        {
+          "text": "look",
+          "start": 35.975,
+          "end": 36.2
+        },
+        {
+          "text": "for",
+          "start": 36.2,
+          "end": 36.325
+        },
+        {
+          "text": "dry",
+          "start": 36.325,
+          "end": 36.65
+        },
+        {
+          "text": "land.",
+          "start": 36.65,
+          "end": 37.475
+        }
+      ]
+    },
+    {
+      "start": 38.135,
+      "end": 45.285,
+      "words": [
+        {
+          "text": "The",
+          "start": 38.535,
+          "end": 38.647
+        },
+        {
+          "text": "dove",
+          "start": 38.647,
+          "end": 38.96
+        },
+        {
+          "text": "returned",
+          "start": 38.96,
+          "end": 39.522
+        },
+        {
+          "text": "with",
+          "start": 39.522,
+          "end": 39.647
+        },
+        {
+          "text": "a",
+          "start": 39.647,
+          "end": 39.722
+        },
+        {
+          "text": "fresh",
+          "start": 39.722,
+          "end": 40.097
+        },
+        {
+          "text": "green",
+          "start": 40.097,
+          "end": 40.435
+        },
+        {
+          "text": "leaf.",
+          "start": 40.435,
+          "end": 41.21
+        },
+        {
+          "text": "Soon",
+          "start": 41.397,
+          "end": 41.722
+        },
+        {
+          "text": "the",
+          "start": 41.722,
+          "end": 41.86
+        },
+        {
+          "text": "ark",
+          "start": 41.86,
+          "end": 42.135
+        },
+        {
+          "text": "rested",
+          "start": 42.135,
+          "end": 42.497
+        },
+        {
+          "text": "on",
+          "start": 42.497,
+          "end": 42.685
+        },
+        {
+          "text": "land,",
+          "start": 42.685,
+          "end": 43.335
+        },
+        {
+          "text": "and",
+          "start": 43.435,
+          "end": 43.547
+        },
+        {
+          "text": "a",
+          "start": 43.547,
+          "end": 43.61
+        },
+        {
+          "text": "rainbow",
+          "start": 43.61,
+          "end": 44.11
+        },
+        {
+          "text": "appeared.",
+          "start": 44.11,
+          "end": 44.985
+        }
+      ]
+    },
+    {
+      "start": 45.645,
+      "end": 52.97,
+      "words": [
+        {
+          "text": "Noah",
+          "start": 46.12,
+          "end": 46.495
+        },
+        {
+          "text": "and",
+          "start": 46.495,
+          "end": 46.607
+        },
+        {
+          "text": "his",
+          "start": 46.607,
+          "end": 46.77
+        },
+        {
+          "text": "family",
+          "start": 46.77,
+          "end": 47.407
+        },
+        {
+          "text": "gave",
+          "start": 47.407,
+          "end": 47.707
+        },
+        {
+          "text": "thanks.",
+          "start": 47.707,
+          "end": 48.545
+        },
+        {
+          "text": "The",
+          "start": 48.707,
+          "end": 48.845
+        },
+        {
+          "text": "rainbow",
+          "start": 48.845,
+          "end": 49.37
+        },
+        {
+          "text": "reminded",
+          "start": 49.37,
+          "end": 49.895
+        },
+        {
+          "text": "them",
+          "start": 49.895,
+          "end": 50.12
+        },
+        {
+          "text": "of",
+          "start": 50.12,
+          "end": 50.282
+        },
+        {
+          "text": "God's",
+          "start": 50.282,
+          "end": 50.732
+        },
+        {
+          "text": "promise",
+          "start": 50.732,
+          "end": 51.17
+        },
+        {
+          "text": "to",
+          "start": 51.17,
+          "end": 51.295
+        },
+        {
+          "text": "care",
+          "start": 51.295,
+          "end": 51.57
+        },
+        {
+          "text": "for",
+          "start": 51.57,
+          "end": 51.695
+        },
+        {
+          "text": "creation.",
+          "start": 51.695,
+          "end": 52.695
+        }
+      ]
+    },
+    {
+      "start": 53.33,
+      "end": 57.28,
+      "words": [
+        {
+          "text": "Please",
+          "start": 53.655,
+          "end": 53.967
+        },
+        {
+          "text": "like",
+          "start": 53.967,
+          "end": 54.205
+        },
+        {
+          "text": "and",
+          "start": 54.205,
+          "end": 54.33
+        },
+        {
+          "text": "subscribe",
+          "start": 54.33,
+          "end": 54.98
+        },
+        {
+          "text": "to",
+          "start": 54.98,
+          "end": 55.08
+        },
+        {
+          "text": "Caeli",
+          "start": 55.08,
+          "end": 55.43
+        },
+        {
+          "text": "Kids",
+          "start": 55.43,
+          "end": 55.83
+        },
+        {
+          "text": "for",
+          "start": 55.83,
+          "end": 55.955
+        },
+        {
+          "text": "more",
+          "start": 55.955,
+          "end": 56.18
+        },
+        {
+          "text": "stories.",
+          "start": 56.18,
+          "end": 57.005
+        }
+      ]
+    }
+  ]
+}

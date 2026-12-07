@@ -1,0 +1,748 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 7.75,
+      "words": [
+        {
+          "text": "Hace",
+          "start": 0.325,
+          "end": 0.525
+        },
+        {
+          "text": "mucho",
+          "start": 0.575,
+          "end": 0.85
+        },
+        {
+          "text": "tiempo,",
+          "start": 0.9,
+          "end": 1.6
+        },
+        {
+          "text": "Noé",
+          "start": 1.75,
+          "end": 1.95
+        },
+        {
+          "text": "escuchó",
+          "start": 2.0,
+          "end": 2.475
+        },
+        {
+          "text": "a",
+          "start": 2.525,
+          "end": 2.575
+        },
+        {
+          "text": "Dios",
+          "start": 2.625,
+          "end": 3.25
+        },
+        {
+          "text": "y",
+          "start": 3.325,
+          "end": 3.375
+        },
+        {
+          "text": "decidió",
+          "start": 3.425,
+          "end": 3.925
+        },
+        {
+          "text": "construir",
+          "start": 3.975,
+          "end": 4.5
+        },
+        {
+          "text": "un",
+          "start": 4.55,
+          "end": 4.625
+        },
+        {
+          "text": "arca",
+          "start": 4.725,
+          "end": 5.0
+        },
+        {
+          "text": "para",
+          "start": 5.05,
+          "end": 5.225
+        },
+        {
+          "text": "cuidar",
+          "start": 5.275,
+          "end": 5.625
+        },
+        {
+          "text": "a",
+          "start": 5.65,
+          "end": 5.7
+        },
+        {
+          "text": "su",
+          "start": 5.75,
+          "end": 5.85
+        },
+        {
+          "text": "familia",
+          "start": 5.9,
+          "end": 6.55
+        },
+        {
+          "text": "y",
+          "start": 6.625,
+          "end": 6.675
+        },
+        {
+          "text": "a",
+          "start": 6.725,
+          "end": 6.75
+        },
+        {
+          "text": "los",
+          "start": 6.775,
+          "end": 6.9
+        },
+        {
+          "text": "animales.",
+          "start": 6.95,
+          "end": 7.625
+        }
+      ]
+    },
+    {
+      "start": 8.11,
+      "end": 14.485,
+      "words": [
+        {
+          "text": "Noé",
+          "start": 8.385,
+          "end": 8.71
+        },
+        {
+          "text": "y",
+          "start": 8.76,
+          "end": 8.81
+        },
+        {
+          "text": "su",
+          "start": 8.86,
+          "end": 8.96
+        },
+        {
+          "text": "familia",
+          "start": 9.01,
+          "end": 9.46
+        },
+        {
+          "text": "trabajaron",
+          "start": 9.51,
+          "end": 10.135
+        },
+        {
+          "text": "juntos,",
+          "start": 10.21,
+          "end": 11.01
+        },
+        {
+          "text": "colocando",
+          "start": 11.11,
+          "end": 11.66
+        },
+        {
+          "text": "madera",
+          "start": 11.71,
+          "end": 12.21
+        },
+        {
+          "text": "hasta",
+          "start": 12.285,
+          "end": 12.485
+        },
+        {
+          "text": "que",
+          "start": 12.535,
+          "end": 12.585
+        },
+        {
+          "text": "el",
+          "start": 12.61,
+          "end": 12.685
+        },
+        {
+          "text": "gran",
+          "start": 12.735,
+          "end": 13.01
+        },
+        {
+          "text": "barco",
+          "start": 13.06,
+          "end": 13.385
+        },
+        {
+          "text": "estuvo",
+          "start": 13.41,
+          "end": 13.835
+        },
+        {
+          "text": "listo.",
+          "start": 13.885,
+          "end": 14.36
+        }
+      ]
+    },
+    {
+      "start": 14.845,
+      "end": 20.22,
+      "words": [
+        {
+          "text": "De",
+          "start": 15.12,
+          "end": 15.22
+        },
+        {
+          "text": "dos",
+          "start": 15.27,
+          "end": 15.47
+        },
+        {
+          "text": "en",
+          "start": 15.52,
+          "end": 15.62
+        },
+        {
+          "text": "dos,",
+          "start": 15.67,
+          "end": 15.995
+        },
+        {
+          "text": "los",
+          "start": 16.07,
+          "end": 16.195
+        },
+        {
+          "text": "animales",
+          "start": 16.245,
+          "end": 16.72
+        },
+        {
+          "text": "llegaron:",
+          "start": 16.77,
+          "end": 17.42
+        },
+        {
+          "text": "elefantes,",
+          "start": 17.545,
+          "end": 18.245
+        },
+        {
+          "text": "jirafas,",
+          "start": 18.32,
+          "end": 18.945
+        },
+        {
+          "text": "leones",
+          "start": 19.02,
+          "end": 19.47
+        },
+        {
+          "text": "y",
+          "start": 19.545,
+          "end": 19.595
+        },
+        {
+          "text": "aves.",
+          "start": 19.72,
+          "end": 20.095
+        }
+      ]
+    },
+    {
+      "start": 20.58,
+      "end": 25.93,
+      "words": [
+        {
+          "text": "Todos",
+          "start": 20.83,
+          "end": 21.13
+        },
+        {
+          "text": "entraron",
+          "start": 21.18,
+          "end": 21.68
+        },
+        {
+          "text": "al",
+          "start": 21.73,
+          "end": 21.83
+        },
+        {
+          "text": "arca,",
+          "start": 21.93,
+          "end": 22.28
+        },
+        {
+          "text": "y",
+          "start": 22.38,
+          "end": 22.43
+        },
+        {
+          "text": "Noé",
+          "start": 22.48,
+          "end": 22.705
+        },
+        {
+          "text": "cerró",
+          "start": 22.755,
+          "end": 23.03
+        },
+        {
+          "text": "la",
+          "start": 23.08,
+          "end": 23.18
+        },
+        {
+          "text": "puerta.",
+          "start": 23.23,
+          "end": 23.88
+        },
+        {
+          "text": "Entonces",
+          "start": 24.03,
+          "end": 24.63
+        },
+        {
+          "text": "comenzó",
+          "start": 24.68,
+          "end": 25.18
+        },
+        {
+          "text": "a",
+          "start": 25.23,
+          "end": 25.28
+        },
+        {
+          "text": "llover.",
+          "start": 25.33,
+          "end": 25.805
+        }
+      ]
+    },
+    {
+      "start": 26.29,
+      "end": 33.665,
+      "words": [
+        {
+          "text": "La",
+          "start": 26.565,
+          "end": 26.665
+        },
+        {
+          "text": "lluvia",
+          "start": 26.715,
+          "end": 27.065
+        },
+        {
+          "text": "cayó",
+          "start": 27.115,
+          "end": 27.515
+        },
+        {
+          "text": "muchos",
+          "start": 27.59,
+          "end": 28.04
+        },
+        {
+          "text": "días.",
+          "start": 28.115,
+          "end": 28.865
+        },
+        {
+          "text": "Dentro",
+          "start": 29.015,
+          "end": 29.365
+        },
+        {
+          "text": "del",
+          "start": 29.39,
+          "end": 29.515
+        },
+        {
+          "text": "arca,",
+          "start": 29.615,
+          "end": 29.99
+        },
+        {
+          "text": "la",
+          "start": 30.065,
+          "end": 30.165
+        },
+        {
+          "text": "familia",
+          "start": 30.215,
+          "end": 30.665
+        },
+        {
+          "text": "compartía",
+          "start": 30.715,
+          "end": 31.34
+        },
+        {
+          "text": "la",
+          "start": 31.365,
+          "end": 31.465
+        },
+        {
+          "text": "comida",
+          "start": 31.515,
+          "end": 31.94
+        },
+        {
+          "text": "y",
+          "start": 31.99,
+          "end": 32.04
+        },
+        {
+          "text": "cuidaba",
+          "start": 32.09,
+          "end": 32.565
+        },
+        {
+          "text": "a",
+          "start": 32.615,
+          "end": 32.64
+        },
+        {
+          "text": "los",
+          "start": 32.665,
+          "end": 32.79
+        },
+        {
+          "text": "animales.",
+          "start": 32.84,
+          "end": 33.54
+        }
+      ]
+    },
+    {
+      "start": 34.025,
+      "end": 39.35,
+      "words": [
+        {
+          "text": "Cuando",
+          "start": 34.275,
+          "end": 34.5
+        },
+        {
+          "text": "las",
+          "start": 34.525,
+          "end": 34.675
+        },
+        {
+          "text": "aguas",
+          "start": 34.775,
+          "end": 35.05
+        },
+        {
+          "text": "bajaron,",
+          "start": 35.1,
+          "end": 35.95
+        },
+        {
+          "text": "Noé",
+          "start": 36.1,
+          "end": 36.4
+        },
+        {
+          "text": "soltó",
+          "start": 36.475,
+          "end": 36.85
+        },
+        {
+          "text": "una",
+          "start": 36.9,
+          "end": 37.05
+        },
+        {
+          "text": "paloma",
+          "start": 37.1,
+          "end": 37.575
+        },
+        {
+          "text": "para",
+          "start": 37.625,
+          "end": 37.775
+        },
+        {
+          "text": "buscar",
+          "start": 37.8,
+          "end": 38.25
+        },
+        {
+          "text": "tierra",
+          "start": 38.3,
+          "end": 38.625
+        },
+        {
+          "text": "firme.",
+          "start": 38.725,
+          "end": 39.225
+        }
+      ]
+    },
+    {
+      "start": 39.71,
+      "end": 46.585,
+      "words": [
+        {
+          "text": "La",
+          "start": 39.985,
+          "end": 40.085
+        },
+        {
+          "text": "paloma",
+          "start": 40.135,
+          "end": 40.51
+        },
+        {
+          "text": "regresó",
+          "start": 40.56,
+          "end": 41.06
+        },
+        {
+          "text": "con",
+          "start": 41.11,
+          "end": 41.235
+        },
+        {
+          "text": "una",
+          "start": 41.285,
+          "end": 41.435
+        },
+        {
+          "text": "hoja",
+          "start": 41.51,
+          "end": 41.76
+        },
+        {
+          "text": "verde.",
+          "start": 41.81,
+          "end": 42.485
+        },
+        {
+          "text": "Después,",
+          "start": 42.635,
+          "end": 43.335
+        },
+        {
+          "text": "el",
+          "start": 43.435,
+          "end": 43.51
+        },
+        {
+          "text": "arca",
+          "start": 43.585,
+          "end": 43.86
+        },
+        {
+          "text": "llegó",
+          "start": 43.91,
+          "end": 44.185
+        },
+        {
+          "text": "a",
+          "start": 44.235,
+          "end": 44.285
+        },
+        {
+          "text": "tierra",
+          "start": 44.335,
+          "end": 44.76
+        },
+        {
+          "text": "y",
+          "start": 44.81,
+          "end": 44.835
+        },
+        {
+          "text": "apareció",
+          "start": 44.885,
+          "end": 45.46
+        },
+        {
+          "text": "un",
+          "start": 45.51,
+          "end": 45.585
+        },
+        {
+          "text": "arcoíris.",
+          "start": 45.635,
+          "end": 46.46
+        }
+      ]
+    },
+    {
+      "start": 46.945,
+      "end": 54.195,
+      "words": [
+        {
+          "text": "Noé",
+          "start": 47.22,
+          "end": 47.595
+        },
+        {
+          "text": "y",
+          "start": 47.67,
+          "end": 47.72
+        },
+        {
+          "text": "su",
+          "start": 47.77,
+          "end": 47.87
+        },
+        {
+          "text": "familia",
+          "start": 47.92,
+          "end": 48.445
+        },
+        {
+          "text": "dieron",
+          "start": 48.495,
+          "end": 48.87
+        },
+        {
+          "text": "gracias.",
+          "start": 48.92,
+          "end": 49.82
+        },
+        {
+          "text": "El",
+          "start": 49.97,
+          "end": 50.045
+        },
+        {
+          "text": "arcoíris",
+          "start": 50.095,
+          "end": 50.72
+        },
+        {
+          "text": "les",
+          "start": 50.77,
+          "end": 50.895
+        },
+        {
+          "text": "recordó",
+          "start": 50.945,
+          "end": 51.445
+        },
+        {
+          "text": "la",
+          "start": 51.495,
+          "end": 51.595
+        },
+        {
+          "text": "promesa",
+          "start": 51.645,
+          "end": 52.12
+        },
+        {
+          "text": "de",
+          "start": 52.17,
+          "end": 52.27
+        },
+        {
+          "text": "Dios",
+          "start": 52.32,
+          "end": 52.595
+        },
+        {
+          "text": "de",
+          "start": 52.645,
+          "end": 52.72
+        },
+        {
+          "text": "cuidar",
+          "start": 52.77,
+          "end": 53.145
+        },
+        {
+          "text": "su",
+          "start": 53.195,
+          "end": 53.32
+        },
+        {
+          "text": "creación.",
+          "start": 53.37,
+          "end": 54.07
+        }
+      ]
+    },
+    {
+      "start": 54.555,
+      "end": 58.43,
+      "words": [
+        {
+          "text": "Dale",
+          "start": 54.78,
+          "end": 55.03
+        },
+        {
+          "text": "me",
+          "start": 55.08,
+          "end": 55.18
+        },
+        {
+          "text": "gusta",
+          "start": 55.23,
+          "end": 55.555
+        },
+        {
+          "text": "y",
+          "start": 55.58,
+          "end": 55.605
+        },
+        {
+          "text": "suscríbete",
+          "start": 55.655,
+          "end": 56.28
+        },
+        {
+          "text": "a",
+          "start": 56.33,
+          "end": 56.355
+        },
+        {
+          "text": "Caeli",
+          "start": 56.405,
+          "end": 56.68
+        },
+        {
+          "text": "Kids",
+          "start": 56.73,
+          "end": 57.03
+        },
+        {
+          "text": "para",
+          "start": 57.08,
+          "end": 57.23
+        },
+        {
+          "text": "ver",
+          "start": 57.255,
+          "end": 57.43
+        },
+        {
+          "text": "más",
+          "start": 57.48,
+          "end": 57.655
+        },
+        {
+          "text": "historias.",
+          "start": 57.705,
+          "end": 58.33
+        }
+      ]
+    }
+  ]
+}

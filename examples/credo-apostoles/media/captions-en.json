@@ -1,0 +1,715 @@
+{
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 5.75,
+      "words": [
+        {
+          "text": "What",
+          "start": 0.0,
+          "end": 0.366
+        },
+        {
+          "text": "do",
+          "start": 0.366,
+          "end": 0.549
+        },
+        {
+          "text": "Christians",
+          "start": 0.549,
+          "end": 1.463
+        },
+        {
+          "text": "believe?",
+          "start": 1.463,
+          "end": 2.286
+        },
+        {
+          "text": "The",
+          "start": 2.286,
+          "end": 2.561
+        },
+        {
+          "text": "Apostles'",
+          "start": 2.561,
+          "end": 3.292
+        },
+        {
+          "text": "Creed",
+          "start": 3.292,
+          "end": 3.75
+        },
+        {
+          "text": "sums",
+          "start": 3.75,
+          "end": 4.115
+        },
+        {
+          "text": "it",
+          "start": 4.115,
+          "end": 4.298
+        },
+        {
+          "text": "up",
+          "start": 4.298,
+          "end": 4.481
+        },
+        {
+          "text": "in",
+          "start": 4.481,
+          "end": 4.664
+        },
+        {
+          "text": "one",
+          "start": 4.664,
+          "end": 4.938
+        },
+        {
+          "text": "prayer.",
+          "start": 4.938,
+          "end": 5.67
+        }
+      ]
+    },
+    {
+      "start": 6.25,
+      "end": 12.8,
+      "words": [
+        {
+          "text": "We",
+          "start": 6.25,
+          "end": 6.418
+        },
+        {
+          "text": "believe",
+          "start": 6.418,
+          "end": 7.006
+        },
+        {
+          "text": "in",
+          "start": 7.006,
+          "end": 7.174
+        },
+        {
+          "text": "God,",
+          "start": 7.174,
+          "end": 7.594
+        },
+        {
+          "text": "our",
+          "start": 7.594,
+          "end": 7.846
+        },
+        {
+          "text": "Father,",
+          "start": 7.846,
+          "end": 8.519
+        },
+        {
+          "text": "who",
+          "start": 8.519,
+          "end": 8.771
+        },
+        {
+          "text": "made",
+          "start": 8.771,
+          "end": 9.107
+        },
+        {
+          "text": "the",
+          "start": 9.107,
+          "end": 9.359
+        },
+        {
+          "text": "heavens,",
+          "start": 9.359,
+          "end": 10.115
+        },
+        {
+          "text": "the",
+          "start": 10.115,
+          "end": 10.367
+        },
+        {
+          "text": "earth,",
+          "start": 10.367,
+          "end": 10.955
+        },
+        {
+          "text": "and",
+          "start": 10.955,
+          "end": 11.208
+        },
+        {
+          "text": "every",
+          "start": 11.208,
+          "end": 11.628
+        },
+        {
+          "text": "living",
+          "start": 11.628,
+          "end": 12.132
+        },
+        {
+          "text": "thing.",
+          "start": 12.132,
+          "end": 12.72
+        }
+      ]
+    },
+    {
+      "start": 13.3,
+      "end": 18.375,
+      "words": [
+        {
+          "text": "We",
+          "start": 13.3,
+          "end": 13.522
+        },
+        {
+          "text": "believe",
+          "start": 13.522,
+          "end": 14.299
+        },
+        {
+          "text": "in",
+          "start": 14.299,
+          "end": 14.521
+        },
+        {
+          "text": "Jesus,",
+          "start": 14.521,
+          "end": 15.298
+        },
+        {
+          "text": "God's",
+          "start": 15.298,
+          "end": 15.742
+        },
+        {
+          "text": "Son,",
+          "start": 15.742,
+          "end": 16.297
+        },
+        {
+          "text": "who",
+          "start": 16.297,
+          "end": 16.63
+        },
+        {
+          "text": "was",
+          "start": 16.63,
+          "end": 16.963
+        },
+        {
+          "text": "born",
+          "start": 16.963,
+          "end": 17.407
+        },
+        {
+          "text": "to",
+          "start": 17.407,
+          "end": 17.629
+        },
+        {
+          "text": "Mary.",
+          "start": 17.629,
+          "end": 18.295
+        }
+      ]
+    },
+    {
+      "start": 18.875,
+      "end": 22.75,
+      "words": [
+        {
+          "text": "Jesus",
+          "start": 18.875,
+          "end": 19.362
+        },
+        {
+          "text": "taught",
+          "start": 19.362,
+          "end": 19.945
+        },
+        {
+          "text": "us",
+          "start": 19.945,
+          "end": 20.14
+        },
+        {
+          "text": "to",
+          "start": 20.14,
+          "end": 20.335
+        },
+        {
+          "text": "love,",
+          "start": 20.335,
+          "end": 20.918
+        },
+        {
+          "text": "help,",
+          "start": 20.918,
+          "end": 21.502
+        },
+        {
+          "text": "and",
+          "start": 21.502,
+          "end": 21.794
+        },
+        {
+          "text": "forgive.",
+          "start": 21.794,
+          "end": 22.67
+        }
+      ]
+    },
+    {
+      "start": 23.25,
+      "end": 25.7,
+      "words": [
+        {
+          "text": "He",
+          "start": 23.25,
+          "end": 23.487
+        },
+        {
+          "text": "died",
+          "start": 23.487,
+          "end": 23.961
+        },
+        {
+          "text": "and",
+          "start": 23.961,
+          "end": 24.316
+        },
+        {
+          "text": "was",
+          "start": 24.316,
+          "end": 24.672
+        },
+        {
+          "text": "buried.",
+          "start": 24.672,
+          "end": 25.62
+        }
+      ]
+    },
+    {
+      "start": 26.2,
+      "end": 30.5,
+      "words": [
+        {
+          "text": "On",
+          "start": 26.2,
+          "end": 26.411
+        },
+        {
+          "text": "the",
+          "start": 26.411,
+          "end": 26.727
+        },
+        {
+          "text": "third",
+          "start": 26.727,
+          "end": 27.255
+        },
+        {
+          "text": "day,",
+          "start": 27.255,
+          "end": 27.782
+        },
+        {
+          "text": "he",
+          "start": 27.782,
+          "end": 27.993
+        },
+        {
+          "text": "rose",
+          "start": 27.993,
+          "end": 28.415
+        },
+        {
+          "text": "and",
+          "start": 28.415,
+          "end": 28.732
+        },
+        {
+          "text": "came",
+          "start": 28.732,
+          "end": 29.154
+        },
+        {
+          "text": "back",
+          "start": 29.154,
+          "end": 29.576
+        },
+        {
+          "text": "to",
+          "start": 29.576,
+          "end": 29.787
+        },
+        {
+          "text": "life.",
+          "start": 29.787,
+          "end": 30.42
+        }
+      ]
+    },
+    {
+      "start": 31.0,
+      "end": 33.45,
+      "words": [
+        {
+          "text": "Then",
+          "start": 31.0,
+          "end": 31.431
+        },
+        {
+          "text": "he",
+          "start": 31.431,
+          "end": 31.646
+        },
+        {
+          "text": "went",
+          "start": 31.646,
+          "end": 32.077
+        },
+        {
+          "text": "up",
+          "start": 32.077,
+          "end": 32.293
+        },
+        {
+          "text": "to",
+          "start": 32.293,
+          "end": 32.508
+        },
+        {
+          "text": "heaven.",
+          "start": 32.508,
+          "end": 33.37
+        }
+      ]
+    },
+    {
+      "start": 33.95,
+      "end": 40.225,
+      "words": [
+        {
+          "text": "We",
+          "start": 33.95,
+          "end": 34.132
+        },
+        {
+          "text": "believe",
+          "start": 34.132,
+          "end": 34.77
+        },
+        {
+          "text": "in",
+          "start": 34.77,
+          "end": 34.952
+        },
+        {
+          "text": "the",
+          "start": 34.952,
+          "end": 35.225
+        },
+        {
+          "text": "Holy",
+          "start": 35.225,
+          "end": 35.59
+        },
+        {
+          "text": "Spirit",
+          "start": 35.59,
+          "end": 36.136
+        },
+        {
+          "text": "and",
+          "start": 36.136,
+          "end": 36.41
+        },
+        {
+          "text": "the",
+          "start": 36.41,
+          "end": 36.683
+        },
+        {
+          "text": "Church,",
+          "start": 36.683,
+          "end": 37.412
+        },
+        {
+          "text": "the",
+          "start": 37.412,
+          "end": 37.685
+        },
+        {
+          "text": "community",
+          "start": 37.685,
+          "end": 38.505
+        },
+        {
+          "text": "that",
+          "start": 38.505,
+          "end": 38.87
+        },
+        {
+          "text": "follows",
+          "start": 38.87,
+          "end": 39.507
+        },
+        {
+          "text": "Jesus.",
+          "start": 39.507,
+          "end": 40.145
+        }
+      ]
+    },
+    {
+      "start": 40.725,
+      "end": 48.075,
+      "words": [
+        {
+          "text": "The",
+          "start": 40.725,
+          "end": 40.998
+        },
+        {
+          "text": "Creed",
+          "start": 40.998,
+          "end": 41.452
+        },
+        {
+          "text": "reminds",
+          "start": 41.452,
+          "end": 42.088
+        },
+        {
+          "text": "us",
+          "start": 42.088,
+          "end": 42.27
+        },
+        {
+          "text": "of",
+          "start": 42.27,
+          "end": 42.452
+        },
+        {
+          "text": "forgiveness,",
+          "start": 42.452,
+          "end": 43.633
+        },
+        {
+          "text": "resurrection,",
+          "start": 43.633,
+          "end": 44.905
+        },
+        {
+          "text": "and",
+          "start": 44.905,
+          "end": 45.178
+        },
+        {
+          "text": "the",
+          "start": 45.178,
+          "end": 45.45
+        },
+        {
+          "text": "hope",
+          "start": 45.45,
+          "end": 45.814
+        },
+        {
+          "text": "of",
+          "start": 45.814,
+          "end": 45.996
+        },
+        {
+          "text": "living",
+          "start": 45.996,
+          "end": 46.541
+        },
+        {
+          "text": "with",
+          "start": 46.541,
+          "end": 46.905
+        },
+        {
+          "text": "God",
+          "start": 46.905,
+          "end": 47.177
+        },
+        {
+          "text": "forever.",
+          "start": 47.177,
+          "end": 47.995
+        }
+      ]
+    },
+    {
+      "start": 48.575,
+      "end": 54.025,
+      "words": [
+        {
+          "text": "When",
+          "start": 48.575,
+          "end": 48.939
+        },
+        {
+          "text": "we",
+          "start": 48.939,
+          "end": 49.121
+        },
+        {
+          "text": "pray",
+          "start": 49.121,
+          "end": 49.485
+        },
+        {
+          "text": "it,",
+          "start": 49.485,
+          "end": 49.849
+        },
+        {
+          "text": "we",
+          "start": 49.849,
+          "end": 50.031
+        },
+        {
+          "text": "share",
+          "start": 50.031,
+          "end": 50.486
+        },
+        {
+          "text": "our",
+          "start": 50.486,
+          "end": 50.759
+        },
+        {
+          "text": "faith",
+          "start": 50.759,
+          "end": 51.214
+        },
+        {
+          "text": "and",
+          "start": 51.214,
+          "end": 51.488
+        },
+        {
+          "text": "remember",
+          "start": 51.488,
+          "end": 52.216
+        },
+        {
+          "text": "that",
+          "start": 52.216,
+          "end": 52.58
+        },
+        {
+          "text": "we",
+          "start": 52.58,
+          "end": 52.762
+        },
+        {
+          "text": "are",
+          "start": 52.762,
+          "end": 53.035
+        },
+        {
+          "text": "not",
+          "start": 53.035,
+          "end": 53.308
+        },
+        {
+          "text": "alone.",
+          "start": 53.308,
+          "end": 53.945
+        }
+      ]
+    },
+    {
+      "start": 54.525,
+      "end": 60.7,
+      "words": [
+        {
+          "text": "Like",
+          "start": 54.525,
+          "end": 54.9
+        },
+        {
+          "text": "and",
+          "start": 54.9,
+          "end": 55.181
+        },
+        {
+          "text": "subscribe",
+          "start": 55.181,
+          "end": 56.025
+        },
+        {
+          "text": "to",
+          "start": 56.025,
+          "end": 56.213
+        },
+        {
+          "text": "Caeli",
+          "start": 56.213,
+          "end": 56.682
+        },
+        {
+          "text": "Kids",
+          "start": 56.682,
+          "end": 57.057
+        },
+        {
+          "text": "to",
+          "start": 57.057,
+          "end": 57.244
+        },
+        {
+          "text": "learn",
+          "start": 57.244,
+          "end": 57.713
+        },
+        {
+          "text": "more",
+          "start": 57.713,
+          "end": 58.088
+        },
+        {
+          "text": "about",
+          "start": 58.088,
+          "end": 58.557
+        },
+        {
+          "text": "our",
+          "start": 58.557,
+          "end": 58.838
+        },
+        {
+          "text": "faith.",
+          "start": 58.838,
+          "end": 59.495
+        },
+        {
+          "text": "See",
+          "start": 59.495,
+          "end": 59.776
+        },
+        {
+          "text": "you",
+          "start": 59.776,
+          "end": 60.057
+        },
+        {
+          "text": "soon!",
+          "start": 60.057,
+          "end": 60.62
+        }
+      ]
+    }
+  ]
+}
