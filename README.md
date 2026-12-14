@@ -259,6 +259,14 @@ A renderer stress test: animal art with a lot of polygons.
   <img alt="Watch low-poly-art" src="examples/_previews/low-poly-art.jpg" width="640" />
 </a>
 
+#### [ripple](examples/ripple)
+
+Two butterfly koi circle a pond. A falling petal reveals the Bézier handles that shape the fish, and a second petal brings the color back.
+
+<a href="examples/ripple">
+  <img alt="Red and gold koi swimming among water lilies" src="e2e/snapshots/ripple/0.png" width="320" />
+</a>
+
 #### [pixel-memory](examples/pixel-memory)
 
 My dog's memorial video generator (totally randomized).
@@ -371,13 +379,14 @@ nix-shell
 <summary><b>Windows</b></summary>
 
 On Windows ffmpeg is not compiled from source. Instead fframes links a prebuilt **FFmpeg 9.0** shared build
-(for example `ffmpeg-n9.0-latest-win64-gpl-shared-9.0.zip` from [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases/tag/latest))
+(for example [`ffmpeg-n9.0.2-39-g7adfbe40dc-win64-gpl-shared-9.0.zip`](https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n9.0.2-39-g7adfbe40dc-win64-gpl-shared-9.0.zip)
+from the month-end [BtbN/FFmpeg-Builds `autobuild-2026-10-31-12-59` release](https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-10-31-12-59), the same archive Windows CI uses; the `latest` release no longer has FFmpeg 9.0 builds)
 and needs LLVM for bindgen:
 
 ```powershell
 winget install LLVM.LLVM
 # unzip the ffmpeg build somewhere, then point the build to it:
-$env:FFMPEG_DIR = "C:\ffmpeg-n9.0-latest-win64-gpl-shared-9.0"
+$env:FFMPEG_DIR = "C:\ffmpeg-n9.0.2-39-g7adfbe40dc-win64-gpl-shared-9.0"
 $env:LIBCLANG_PATH = "C:\Program Files\LLVM\bin"
 # the ffmpeg DLLs must be reachable when building (proc macros load them) and running
 $env:PATH = "$env:FFMPEG_DIR\bin;$env:PATH"
