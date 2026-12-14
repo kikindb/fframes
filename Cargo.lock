@@ -2344,6 +2344,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "moses-exodus-story"
+version = "0.1.0"
+dependencies = [
+ "fframes",
+ "fframes-dylib",
+ "fframes_native_player",
+ "fframes_skia_renderer",
+]
+
+[[package]]
 name = "mutate_once"
 version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"

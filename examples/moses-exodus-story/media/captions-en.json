@@ -1,0 +1,6181 @@
+{
+  "cues": [
+    {
+      "start": 0.425,
+      "end": 2.25,
+      "words": [
+        {
+          "text": "Long",
+          "start": 0.425,
+          "end": 0.675
+        },
+        {
+          "text": "ago,",
+          "start": 0.675,
+          "end": 0.975
+        },
+        {
+          "text": "the",
+          "start": 1.025,
+          "end": 1.175
+        },
+        {
+          "text": "Israelites",
+          "start": 1.175,
+          "end": 1.825
+        },
+        {
+          "text": "lived",
+          "start": 1.825,
+          "end": 2.1
+        },
+        {
+          "text": "in",
+          "start": 2.1,
+          "end": 2.25
+        }
+      ]
+    },
+    {
+      "start": 2.25,
+      "end": 4.438,
+      "words": [
+        {
+          "text": "Egypt.",
+          "start": 2.25,
+          "end": 3.125
+        },
+        {
+          "text": "A",
+          "start": 3.263,
+          "end": 3.388
+        },
+        {
+          "text": "new",
+          "start": 3.388,
+          "end": 3.625
+        },
+        {
+          "text": "Pharaoh",
+          "start": 3.625,
+          "end": 4.075
+        },
+        {
+          "text": "came",
+          "start": 4.075,
+          "end": 4.3
+        },
+        {
+          "text": "to",
+          "start": 4.3,
+          "end": 4.438
+        }
+      ]
+    },
+    {
+      "start": 4.438,
+      "end": 5.975,
+      "words": [
+        {
+          "text": "power",
+          "start": 4.438,
+          "end": 4.9
+        },
+        {
+          "text": "and",
+          "start": 4.9,
+          "end": 5.088
+        },
+        {
+          "text": "feared",
+          "start": 5.088,
+          "end": 5.5
+        },
+        {
+          "text": "there",
+          "start": 5.5,
+          "end": 5.612
+        },
+        {
+          "text": "were",
+          "start": 5.612,
+          "end": 5.763
+        },
+        {
+          "text": "too",
+          "start": 5.763,
+          "end": 5.975
+        }
+      ]
+    },
+    {
+      "start": 5.975,
+      "end": 7.775,
+      "words": [
+        {
+          "text": "many",
+          "start": 5.975,
+          "end": 6.263
+        },
+        {
+          "text": "of",
+          "start": 6.263,
+          "end": 6.35
+        },
+        {
+          "text": "them.",
+          "start": 6.35,
+          "end": 6.975
+        },
+        {
+          "text": "He",
+          "start": 7.1,
+          "end": 7.263
+        },
+        {
+          "text": "forced",
+          "start": 7.263,
+          "end": 7.588
+        },
+        {
+          "text": "them",
+          "start": 7.588,
+          "end": 7.775
+        }
+      ]
+    },
+    {
+      "start": 7.775,
+      "end": 9.9,
+      "words": [
+        {
+          "text": "to",
+          "start": 7.775,
+          "end": 7.875
+        },
+        {
+          "text": "make",
+          "start": 7.875,
+          "end": 8.113
+        },
+        {
+          "text": "bricks",
+          "start": 8.113,
+          "end": 8.525
+        },
+        {
+          "text": "and",
+          "start": 8.525,
+          "end": 8.65
+        },
+        {
+          "text": "build",
+          "start": 8.65,
+          "end": 8.988
+        },
+        {
+          "text": "cities.",
+          "start": 8.988,
+          "end": 9.9
+        }
+      ]
+    },
+    {
+      "start": 10.037,
+      "end": 13.062,
+      "words": [
+        {
+          "text": "Even",
+          "start": 10.037,
+          "end": 10.387
+        },
+        {
+          "text": "so,",
+          "start": 10.387,
+          "end": 10.85
+        },
+        {
+          "text": "families",
+          "start": 10.988,
+          "end": 11.55
+        },
+        {
+          "text": "kept",
+          "start": 11.55,
+          "end": 11.863
+        },
+        {
+          "text": "growing,",
+          "start": 11.863,
+          "end": 12.55
+        },
+        {
+          "text": "sharing",
+          "start": 12.7,
+          "end": 13.062
+        }
+      ]
+    },
+    {
+      "start": 13.062,
+      "end": 14.725,
+      "words": [
+        {
+          "text": "what",
+          "start": 13.062,
+          "end": 13.2
+        },
+        {
+          "text": "they",
+          "start": 13.2,
+          "end": 13.363
+        },
+        {
+          "text": "had,",
+          "start": 13.363,
+          "end": 13.925
+        },
+        {
+          "text": "and",
+          "start": 14.025,
+          "end": 14.2
+        },
+        {
+          "text": "caring",
+          "start": 14.2,
+          "end": 14.6
+        },
+        {
+          "text": "for",
+          "start": 14.6,
+          "end": 14.725
+        }
+      ]
+    },
+    {
+      "start": 14.725,
+      "end": 15.675,
+      "words": [
+        {
+          "text": "one",
+          "start": 14.725,
+          "end": 14.875
+        },
+        {
+          "text": "another.",
+          "start": 14.875,
+          "end": 15.675
+        }
+      ]
+    },
+    {
+      "start": 16.625,
+      "end": 18.575,
+      "words": [
+        {
+          "text": "Pharaoh",
+          "start": 16.625,
+          "end": 17.025
+        },
+        {
+          "text": "feared",
+          "start": 17.025,
+          "end": 17.288
+        },
+        {
+          "text": "the",
+          "start": 17.288,
+          "end": 17.4
+        },
+        {
+          "text": "Israelites",
+          "start": 17.4,
+          "end": 18.087
+        },
+        {
+          "text": "would",
+          "start": 18.087,
+          "end": 18.188
+        },
+        {
+          "text": "become",
+          "start": 18.188,
+          "end": 18.575
+        }
+      ]
+    },
+    {
+      "start": 18.575,
+      "end": 20.462,
+      "words": [
+        {
+          "text": "stronger,",
+          "start": 18.575,
+          "end": 19.4
+        },
+        {
+          "text": "so",
+          "start": 19.5,
+          "end": 19.637
+        },
+        {
+          "text": "he",
+          "start": 19.637,
+          "end": 19.725
+        },
+        {
+          "text": "gave",
+          "start": 19.725,
+          "end": 19.913
+        },
+        {
+          "text": "a",
+          "start": 19.913,
+          "end": 20.025
+        },
+        {
+          "text": "cruel",
+          "start": 20.025,
+          "end": 20.462
+        }
+      ]
+    },
+    {
+      "start": 20.462,
+      "end": 23.15,
+      "words": [
+        {
+          "text": "order",
+          "start": 20.462,
+          "end": 20.85
+        },
+        {
+          "text": "against",
+          "start": 20.85,
+          "end": 21.238
+        },
+        {
+          "text": "Hebrew",
+          "start": 21.238,
+          "end": 21.65
+        },
+        {
+          "text": "baby",
+          "start": 21.65,
+          "end": 22.0
+        },
+        {
+          "text": "boys.",
+          "start": 22.0,
+          "end": 22.875
+        },
+        {
+          "text": "The",
+          "start": 23.012,
+          "end": 23.15
+        }
+      ]
+    },
+    {
+      "start": 23.15,
+      "end": 25.05,
+      "words": [
+        {
+          "text": "midwives",
+          "start": 23.15,
+          "end": 23.725
+        },
+        {
+          "text": "refused",
+          "start": 23.725,
+          "end": 24.3
+        },
+        {
+          "text": "to",
+          "start": 24.3,
+          "end": 24.425
+        },
+        {
+          "text": "hurt",
+          "start": 24.425,
+          "end": 24.675
+        },
+        {
+          "text": "them",
+          "start": 24.675,
+          "end": 24.925
+        },
+        {
+          "text": "and",
+          "start": 24.925,
+          "end": 25.05
+        }
+      ]
+    },
+    {
+      "start": 25.05,
+      "end": 27.75,
+      "words": [
+        {
+          "text": "protected",
+          "start": 25.05,
+          "end": 25.562
+        },
+        {
+          "text": "the",
+          "start": 25.562,
+          "end": 25.663
+        },
+        {
+          "text": "families.",
+          "start": 25.663,
+          "end": 26.75
+        },
+        {
+          "text": "When",
+          "start": 26.887,
+          "end": 27.05
+        },
+        {
+          "text": "another",
+          "start": 27.05,
+          "end": 27.4
+        },
+        {
+          "text": "baby",
+          "start": 27.4,
+          "end": 27.75
+        }
+      ]
+    },
+    {
+      "start": 27.75,
+      "end": 29.85,
+      "words": [
+        {
+          "text": "was",
+          "start": 27.75,
+          "end": 27.938
+        },
+        {
+          "text": "born,",
+          "start": 27.938,
+          "end": 28.6
+        },
+        {
+          "text": "his",
+          "start": 28.7,
+          "end": 28.887
+        },
+        {
+          "text": "parents",
+          "start": 28.887,
+          "end": 29.337
+        },
+        {
+          "text": "searched",
+          "start": 29.337,
+          "end": 29.725
+        },
+        {
+          "text": "for",
+          "start": 29.725,
+          "end": 29.85
+        }
+      ]
+    },
+    {
+      "start": 29.85,
+      "end": 31.375,
+      "words": [
+        {
+          "text": "a",
+          "start": 29.85,
+          "end": 29.925
+        },
+        {
+          "text": "way",
+          "start": 29.925,
+          "end": 30.125
+        },
+        {
+          "text": "to",
+          "start": 30.125,
+          "end": 30.225
+        },
+        {
+          "text": "keep",
+          "start": 30.225,
+          "end": 30.438
+        },
+        {
+          "text": "him",
+          "start": 30.438,
+          "end": 30.637
+        },
+        {
+          "text": "safe.",
+          "start": 30.637,
+          "end": 31.375
+        }
+      ]
+    },
+    {
+      "start": 32.3,
+      "end": 33.525,
+      "words": [
+        {
+          "text": "His",
+          "start": 32.3,
+          "end": 32.475
+        },
+        {
+          "text": "mother",
+          "start": 32.475,
+          "end": 32.8
+        },
+        {
+          "text": "hid",
+          "start": 32.8,
+          "end": 32.987
+        },
+        {
+          "text": "the",
+          "start": 32.987,
+          "end": 33.075
+        },
+        {
+          "text": "baby",
+          "start": 33.075,
+          "end": 33.425
+        },
+        {
+          "text": "at",
+          "start": 33.425,
+          "end": 33.525
+        }
+      ]
+    },
+    {
+      "start": 33.525,
+      "end": 35.425,
+      "words": [
+        {
+          "text": "home",
+          "start": 33.525,
+          "end": 33.825
+        },
+        {
+          "text": "for",
+          "start": 33.825,
+          "end": 33.95
+        },
+        {
+          "text": "a",
+          "start": 33.95,
+          "end": 34.05
+        },
+        {
+          "text": "while.",
+          "start": 34.05,
+          "end": 34.8
+        },
+        {
+          "text": "She",
+          "start": 34.95,
+          "end": 35.125
+        },
+        {
+          "text": "cared",
+          "start": 35.125,
+          "end": 35.425
+        }
+      ]
+    },
+    {
+      "start": 35.425,
+      "end": 37.375,
+      "words": [
+        {
+          "text": "for",
+          "start": 35.425,
+          "end": 35.538
+        },
+        {
+          "text": "him",
+          "start": 35.538,
+          "end": 35.737
+        },
+        {
+          "text": "tenderly,",
+          "start": 35.737,
+          "end": 36.525
+        },
+        {
+          "text": "while",
+          "start": 36.625,
+          "end": 36.812
+        },
+        {
+          "text": "his",
+          "start": 36.812,
+          "end": 36.987
+        },
+        {
+          "text": "sister",
+          "start": 36.987,
+          "end": 37.375
+        }
+      ]
+    },
+    {
+      "start": 37.375,
+      "end": 40.425,
+      "words": [
+        {
+          "text": "Miriam",
+          "start": 37.375,
+          "end": 37.85
+        },
+        {
+          "text": "helped",
+          "start": 37.85,
+          "end": 38.188
+        },
+        {
+          "text": "quietly",
+          "start": 38.188,
+          "end": 38.85
+        },
+        {
+          "text": "and",
+          "start": 38.85,
+          "end": 38.975
+        },
+        {
+          "text": "listened",
+          "start": 38.975,
+          "end": 39.413
+        },
+        {
+          "text": "carefully.",
+          "start": 39.413,
+          "end": 40.425
+        }
+      ]
+    },
+    {
+      "start": 40.587,
+      "end": 42.625,
+      "words": [
+        {
+          "text": "As",
+          "start": 40.587,
+          "end": 40.8
+        },
+        {
+          "text": "the",
+          "start": 40.8,
+          "end": 40.925
+        },
+        {
+          "text": "child",
+          "start": 40.925,
+          "end": 41.337
+        },
+        {
+          "text": "grew,",
+          "start": 41.337,
+          "end": 41.875
+        },
+        {
+          "text": "hiding",
+          "start": 42.038,
+          "end": 42.4
+        },
+        {
+          "text": "him",
+          "start": 42.4,
+          "end": 42.625
+        }
+      ]
+    },
+    {
+      "start": 42.625,
+      "end": 45.25,
+      "words": [
+        {
+          "text": "became",
+          "start": 42.625,
+          "end": 43.075
+        },
+        {
+          "text": "harder",
+          "start": 43.075,
+          "end": 43.575
+        },
+        {
+          "text": "and",
+          "start": 43.575,
+          "end": 43.712
+        },
+        {
+          "text": "harder.",
+          "start": 43.712,
+          "end": 44.5
+        },
+        {
+          "text": "His",
+          "start": 44.625,
+          "end": 44.825
+        },
+        {
+          "text": "family",
+          "start": 44.825,
+          "end": 45.25
+        }
+      ]
+    },
+    {
+      "start": 45.25,
+      "end": 47.075,
+      "words": [
+        {
+          "text": "needed",
+          "start": 45.25,
+          "end": 45.538
+        },
+        {
+          "text": "a",
+          "start": 45.538,
+          "end": 45.6
+        },
+        {
+          "text": "plan",
+          "start": 45.6,
+          "end": 46.0
+        },
+        {
+          "text": "to",
+          "start": 46.0,
+          "end": 46.1
+        },
+        {
+          "text": "protect",
+          "start": 46.1,
+          "end": 46.487
+        },
+        {
+          "text": "him.",
+          "start": 46.487,
+          "end": 47.075
+        }
+      ]
+    },
+    {
+      "start": 48.025,
+      "end": 49.525,
+      "words": [
+        {
+          "text": "So",
+          "start": 48.025,
+          "end": 48.2
+        },
+        {
+          "text": "his",
+          "start": 48.2,
+          "end": 48.375
+        },
+        {
+          "text": "mother",
+          "start": 48.375,
+          "end": 48.7
+        },
+        {
+          "text": "made",
+          "start": 48.7,
+          "end": 48.888
+        },
+        {
+          "text": "a",
+          "start": 48.888,
+          "end": 48.962
+        },
+        {
+          "text": "basket",
+          "start": 48.962,
+          "end": 49.525
+        }
+      ]
+    },
+    {
+      "start": 49.525,
+      "end": 51.575,
+      "words": [
+        {
+          "text": "from",
+          "start": 49.525,
+          "end": 49.725
+        },
+        {
+          "text": "reeds",
+          "start": 49.725,
+          "end": 50.413
+        },
+        {
+          "text": "and",
+          "start": 50.413,
+          "end": 50.562
+        },
+        {
+          "text": "carefully",
+          "start": 50.562,
+          "end": 51.1
+        },
+        {
+          "text": "sealed",
+          "start": 51.1,
+          "end": 51.45
+        },
+        {
+          "text": "it",
+          "start": 51.45,
+          "end": 51.575
+        }
+      ]
+    },
+    {
+      "start": 51.575,
+      "end": 53.425,
+      "words": [
+        {
+          "text": "to",
+          "start": 51.575,
+          "end": 51.675
+        },
+        {
+          "text": "keep",
+          "start": 51.675,
+          "end": 51.913
+        },
+        {
+          "text": "out",
+          "start": 51.913,
+          "end": 52.1
+        },
+        {
+          "text": "the",
+          "start": 52.1,
+          "end": 52.2
+        },
+        {
+          "text": "water.",
+          "start": 52.2,
+          "end": 53.05
+        },
+        {
+          "text": "She",
+          "start": 53.25,
+          "end": 53.425
+        }
+      ]
+    },
+    {
+      "start": 53.425,
+      "end": 55.663,
+      "words": [
+        {
+          "text": "placed",
+          "start": 53.425,
+          "end": 53.737
+        },
+        {
+          "text": "the",
+          "start": 53.737,
+          "end": 53.825
+        },
+        {
+          "text": "baby",
+          "start": 53.825,
+          "end": 54.237
+        },
+        {
+          "text": "inside,",
+          "start": 54.237,
+          "end": 55.05
+        },
+        {
+          "text": "covered",
+          "start": 55.15,
+          "end": 55.462
+        },
+        {
+          "text": "him",
+          "start": 55.462,
+          "end": 55.663
+        }
+      ]
+    },
+    {
+      "start": 55.663,
+      "end": 57.612,
+      "words": [
+        {
+          "text": "gently,",
+          "start": 55.663,
+          "end": 56.325
+        },
+        {
+          "text": "and",
+          "start": 56.425,
+          "end": 56.562
+        },
+        {
+          "text": "carried",
+          "start": 56.562,
+          "end": 56.913
+        },
+        {
+          "text": "the",
+          "start": 56.913,
+          "end": 57.0
+        },
+        {
+          "text": "basket",
+          "start": 57.0,
+          "end": 57.525
+        },
+        {
+          "text": "to",
+          "start": 57.525,
+          "end": 57.612
+        }
+      ]
+    },
+    {
+      "start": 57.612,
+      "end": 60.775,
+      "words": [
+        {
+          "text": "the",
+          "start": 57.612,
+          "end": 57.725
+        },
+        {
+          "text": "Nile",
+          "start": 57.725,
+          "end": 58.025
+        },
+        {
+          "text": "River.",
+          "start": 58.025,
+          "end": 58.825
+        },
+        {
+          "text": "Miriam",
+          "start": 59.05,
+          "end": 59.587
+        },
+        {
+          "text": "followed,",
+          "start": 59.587,
+          "end": 60.2
+        },
+        {
+          "text": "worried",
+          "start": 60.312,
+          "end": 60.775
+        }
+      ]
+    },
+    {
+      "start": 60.775,
+      "end": 61.8,
+      "words": [
+        {
+          "text": "but",
+          "start": 60.775,
+          "end": 60.925
+        },
+        {
+          "text": "brave.",
+          "start": 60.925,
+          "end": 61.8
+        }
+      ]
+    },
+    {
+      "start": 62.75,
+      "end": 64.362,
+      "words": [
+        {
+          "text": "His",
+          "start": 62.75,
+          "end": 62.925
+        },
+        {
+          "text": "mother",
+          "start": 62.925,
+          "end": 63.263
+        },
+        {
+          "text": "set",
+          "start": 63.263,
+          "end": 63.487
+        },
+        {
+          "text": "the",
+          "start": 63.487,
+          "end": 63.575
+        },
+        {
+          "text": "basket",
+          "start": 63.575,
+          "end": 64.1
+        },
+        {
+          "text": "among",
+          "start": 64.1,
+          "end": 64.362
+        }
+      ]
+    },
+    {
+      "start": 64.362,
+      "end": 66.062,
+      "words": [
+        {
+          "text": "the",
+          "start": 64.362,
+          "end": 64.463
+        },
+        {
+          "text": "reeds,",
+          "start": 64.463,
+          "end": 65.125
+        },
+        {
+          "text": "where",
+          "start": 65.2,
+          "end": 65.35
+        },
+        {
+          "text": "the",
+          "start": 65.35,
+          "end": 65.487
+        },
+        {
+          "text": "water",
+          "start": 65.487,
+          "end": 65.875
+        },
+        {
+          "text": "was",
+          "start": 65.875,
+          "end": 66.062
+        }
+      ]
+    },
+    {
+      "start": 66.062,
+      "end": 68.775,
+      "words": [
+        {
+          "text": "calm.",
+          "start": 66.062,
+          "end": 66.925
+        },
+        {
+          "text": "Miriam",
+          "start": 67.1,
+          "end": 67.588
+        },
+        {
+          "text": "stayed",
+          "start": 67.588,
+          "end": 67.975
+        },
+        {
+          "text": "nearby",
+          "start": 67.975,
+          "end": 68.475
+        },
+        {
+          "text": "to",
+          "start": 68.475,
+          "end": 68.6
+        },
+        {
+          "text": "see",
+          "start": 68.6,
+          "end": 68.775
+        }
+      ]
+    },
+    {
+      "start": 68.775,
+      "end": 71.15,
+      "words": [
+        {
+          "text": "what",
+          "start": 68.775,
+          "end": 68.912
+        },
+        {
+          "text": "would",
+          "start": 68.912,
+          "end": 69.025
+        },
+        {
+          "text": "happen.",
+          "start": 69.025,
+          "end": 69.825
+        },
+        {
+          "text": "Pharaoh's",
+          "start": 70.025,
+          "end": 70.5
+        },
+        {
+          "text": "daughter",
+          "start": 70.5,
+          "end": 70.875
+        },
+        {
+          "text": "came",
+          "start": 70.875,
+          "end": 71.15
+        }
+      ]
+    },
+    {
+      "start": 71.15,
+      "end": 72.975,
+      "words": [
+        {
+          "text": "to",
+          "start": 71.15,
+          "end": 71.237
+        },
+        {
+          "text": "the",
+          "start": 71.237,
+          "end": 71.35
+        },
+        {
+          "text": "river",
+          "start": 71.35,
+          "end": 71.675
+        },
+        {
+          "text": "with",
+          "start": 71.675,
+          "end": 71.812
+        },
+        {
+          "text": "her",
+          "start": 71.812,
+          "end": 71.95
+        },
+        {
+          "text": "attendants.",
+          "start": 71.95,
+          "end": 72.975
+        }
+      ]
+    },
+    {
+      "start": 73.125,
+      "end": 74.537,
+      "words": [
+        {
+          "text": "She",
+          "start": 73.125,
+          "end": 73.275
+        },
+        {
+          "text": "found",
+          "start": 73.275,
+          "end": 73.513
+        },
+        {
+          "text": "the",
+          "start": 73.513,
+          "end": 73.6
+        },
+        {
+          "text": "baby",
+          "start": 73.6,
+          "end": 74.037
+        },
+        {
+          "text": "crying",
+          "start": 74.037,
+          "end": 74.463
+        },
+        {
+          "text": "in",
+          "start": 74.463,
+          "end": 74.537
+        }
+      ]
+    },
+    {
+      "start": 74.537,
+      "end": 77.35,
+      "words": [
+        {
+          "text": "the",
+          "start": 74.537,
+          "end": 74.625
+        },
+        {
+          "text": "basket,",
+          "start": 74.625,
+          "end": 75.4
+        },
+        {
+          "text": "felt",
+          "start": 75.513,
+          "end": 75.8
+        },
+        {
+          "text": "compassion,",
+          "start": 75.8,
+          "end": 76.725
+        },
+        {
+          "text": "and",
+          "start": 76.825,
+          "end": 76.963
+        },
+        {
+          "text": "chose",
+          "start": 76.963,
+          "end": 77.35
+        }
+      ]
+    },
+    {
+      "start": 77.35,
+      "end": 78.5,
+      "words": [
+        {
+          "text": "to",
+          "start": 77.35,
+          "end": 77.475
+        },
+        {
+          "text": "care",
+          "start": 77.475,
+          "end": 77.725
+        },
+        {
+          "text": "for",
+          "start": 77.725,
+          "end": 77.875
+        },
+        {
+          "text": "him.",
+          "start": 77.875,
+          "end": 78.5
+        }
+      ]
+    },
+    {
+      "start": 79.5,
+      "end": 81.475,
+      "words": [
+        {
+          "text": "Miriam",
+          "start": 79.5,
+          "end": 79.925
+        },
+        {
+          "text": "came",
+          "start": 79.925,
+          "end": 80.25
+        },
+        {
+          "text": "forward",
+          "start": 80.25,
+          "end": 80.938
+        },
+        {
+          "text": "and",
+          "start": 80.938,
+          "end": 81.075
+        },
+        {
+          "text": "offered",
+          "start": 81.075,
+          "end": 81.375
+        },
+        {
+          "text": "to",
+          "start": 81.375,
+          "end": 81.475
+        }
+      ]
+    },
+    {
+      "start": 81.475,
+      "end": 83.225,
+      "words": [
+        {
+          "text": "find",
+          "start": 81.475,
+          "end": 81.737
+        },
+        {
+          "text": "a",
+          "start": 81.737,
+          "end": 81.85
+        },
+        {
+          "text": "Hebrew",
+          "start": 81.85,
+          "end": 82.413
+        },
+        {
+          "text": "woman",
+          "start": 82.413,
+          "end": 82.775
+        },
+        {
+          "text": "to",
+          "start": 82.775,
+          "end": 82.9
+        },
+        {
+          "text": "nurse",
+          "start": 82.9,
+          "end": 83.225
+        }
+      ]
+    },
+    {
+      "start": 83.225,
+      "end": 86.088,
+      "words": [
+        {
+          "text": "the",
+          "start": 83.225,
+          "end": 83.362
+        },
+        {
+          "text": "child.",
+          "start": 83.362,
+          "end": 84.3
+        },
+        {
+          "text": "The",
+          "start": 84.463,
+          "end": 84.575
+        },
+        {
+          "text": "princess",
+          "start": 84.575,
+          "end": 85.075
+        },
+        {
+          "text": "agreed,",
+          "start": 85.075,
+          "end": 85.85
+        },
+        {
+          "text": "and",
+          "start": 85.95,
+          "end": 86.088
+        }
+      ]
+    },
+    {
+      "start": 86.088,
+      "end": 88.45,
+      "words": [
+        {
+          "text": "Miriam",
+          "start": 86.088,
+          "end": 86.55
+        },
+        {
+          "text": "brought",
+          "start": 86.55,
+          "end": 86.812
+        },
+        {
+          "text": "her",
+          "start": 86.812,
+          "end": 86.95
+        },
+        {
+          "text": "mother.",
+          "start": 86.95,
+          "end": 87.675
+        },
+        {
+          "text": "So",
+          "start": 87.85,
+          "end": 88.05
+        },
+        {
+          "text": "Moses'",
+          "start": 88.05,
+          "end": 88.45
+        }
+      ]
+    },
+    {
+      "start": 88.45,
+      "end": 89.875,
+      "words": [
+        {
+          "text": "mother",
+          "start": 88.45,
+          "end": 88.775
+        },
+        {
+          "text": "could",
+          "start": 88.775,
+          "end": 88.963
+        },
+        {
+          "text": "care",
+          "start": 88.963,
+          "end": 89.275
+        },
+        {
+          "text": "for",
+          "start": 89.275,
+          "end": 89.388
+        },
+        {
+          "text": "her",
+          "start": 89.388,
+          "end": 89.55
+        },
+        {
+          "text": "own",
+          "start": 89.55,
+          "end": 89.875
+        }
+      ]
+    },
+    {
+      "start": 89.875,
+      "end": 92.0,
+      "words": [
+        {
+          "text": "son",
+          "start": 89.875,
+          "end": 90.25
+        },
+        {
+          "text": "until",
+          "start": 90.25,
+          "end": 90.55
+        },
+        {
+          "text": "he",
+          "start": 90.55,
+          "end": 90.7
+        },
+        {
+          "text": "was",
+          "start": 90.7,
+          "end": 90.875
+        },
+        {
+          "text": "older.",
+          "start": 90.875,
+          "end": 91.725
+        },
+        {
+          "text": "The",
+          "start": 91.888,
+          "end": 92.0
+        }
+      ]
+    },
+    {
+      "start": 92.0,
+      "end": 94.138,
+      "words": [
+        {
+          "text": "princess",
+          "start": 92.0,
+          "end": 92.5
+        },
+        {
+          "text": "named",
+          "start": 92.5,
+          "end": 92.763
+        },
+        {
+          "text": "him",
+          "start": 92.763,
+          "end": 92.963
+        },
+        {
+          "text": "Moses",
+          "start": 92.963,
+          "end": 93.7
+        },
+        {
+          "text": "because",
+          "start": 93.7,
+          "end": 93.987
+        },
+        {
+          "text": "she",
+          "start": 93.987,
+          "end": 94.138
+        }
+      ]
+    },
+    {
+      "start": 94.138,
+      "end": 95.113,
+      "words": [
+        {
+          "text": "had",
+          "start": 94.138,
+          "end": 94.263
+        },
+        {
+          "text": "drawn",
+          "start": 94.263,
+          "end": 94.588
+        },
+        {
+          "text": "him",
+          "start": 94.588,
+          "end": 94.775
+        },
+        {
+          "text": "out",
+          "start": 94.775,
+          "end": 94.938
+        },
+        {
+          "text": "of",
+          "start": 94.938,
+          "end": 95.013
+        },
+        {
+          "text": "the",
+          "start": 95.013,
+          "end": 95.113
+        }
+      ]
+    },
+    {
+      "start": 95.113,
+      "end": 95.9,
+      "words": [
+        {
+          "text": "water.",
+          "start": 95.113,
+          "end": 95.9
+        }
+      ]
+    },
+    {
+      "start": 96.925,
+      "end": 98.963,
+      "words": [
+        {
+          "text": "Later,",
+          "start": 96.925,
+          "end": 97.35
+        },
+        {
+          "text": "Moses",
+          "start": 97.438,
+          "end": 97.963
+        },
+        {
+          "text": "lived",
+          "start": 97.963,
+          "end": 98.263
+        },
+        {
+          "text": "in",
+          "start": 98.263,
+          "end": 98.338
+        },
+        {
+          "text": "the",
+          "start": 98.338,
+          "end": 98.438
+        },
+        {
+          "text": "palace",
+          "start": 98.438,
+          "end": 98.963
+        }
+      ]
+    },
+    {
+      "start": 98.963,
+      "end": 101.675,
+      "words": [
+        {
+          "text": "as",
+          "start": 98.963,
+          "end": 99.163
+        },
+        {
+          "text": "Pharaoh's",
+          "start": 99.163,
+          "end": 99.65
+        },
+        {
+          "text": "daughter's",
+          "start": 99.65,
+          "end": 100.063
+        },
+        {
+          "text": "son.",
+          "start": 100.063,
+          "end": 100.825
+        },
+        {
+          "text": "He",
+          "start": 100.988,
+          "end": 101.188
+        },
+        {
+          "text": "learned",
+          "start": 101.188,
+          "end": 101.675
+        }
+      ]
+    },
+    {
+      "start": 101.675,
+      "end": 103.6,
+      "words": [
+        {
+          "text": "and",
+          "start": 101.675,
+          "end": 101.813
+        },
+        {
+          "text": "grew",
+          "start": 101.813,
+          "end": 102.175
+        },
+        {
+          "text": "among",
+          "start": 102.175,
+          "end": 102.488
+        },
+        {
+          "text": "gardens",
+          "start": 102.488,
+          "end": 103.1
+        },
+        {
+          "text": "and",
+          "start": 103.1,
+          "end": 103.225
+        },
+        {
+          "text": "grand",
+          "start": 103.225,
+          "end": 103.6
+        }
+      ]
+    },
+    {
+      "start": 103.6,
+      "end": 105.625,
+      "words": [
+        {
+          "text": "halls.",
+          "start": 103.6,
+          "end": 104.5
+        },
+        {
+          "text": "But",
+          "start": 104.6,
+          "end": 104.738
+        },
+        {
+          "text": "he",
+          "start": 104.738,
+          "end": 104.85
+        },
+        {
+          "text": "also",
+          "start": 104.85,
+          "end": 105.238
+        },
+        {
+          "text": "saw",
+          "start": 105.238,
+          "end": 105.475
+        },
+        {
+          "text": "the",
+          "start": 105.475,
+          "end": 105.625
+        }
+      ]
+    },
+    {
+      "start": 105.625,
+      "end": 108.175,
+      "words": [
+        {
+          "text": "suffering",
+          "start": 105.625,
+          "end": 106.088
+        },
+        {
+          "text": "of",
+          "start": 106.088,
+          "end": 106.163
+        },
+        {
+          "text": "the",
+          "start": 106.163,
+          "end": 106.275
+        },
+        {
+          "text": "Israelites,",
+          "start": 106.275,
+          "end": 107.2
+        },
+        {
+          "text": "his",
+          "start": 107.3,
+          "end": 107.5
+        },
+        {
+          "text": "people,",
+          "start": 107.5,
+          "end": 108.175
+        }
+      ]
+    },
+    {
+      "start": 108.275,
+      "end": 109.663,
+      "words": [
+        {
+          "text": "who",
+          "start": 108.275,
+          "end": 108.388
+        },
+        {
+          "text": "were",
+          "start": 108.388,
+          "end": 108.5
+        },
+        {
+          "text": "still",
+          "start": 108.5,
+          "end": 108.838
+        },
+        {
+          "text": "forced",
+          "start": 108.838,
+          "end": 109.25
+        },
+        {
+          "text": "to",
+          "start": 109.25,
+          "end": 109.375
+        },
+        {
+          "text": "work",
+          "start": 109.375,
+          "end": 109.663
+        }
+      ]
+    },
+    {
+      "start": 109.663,
+      "end": 111.175,
+      "words": [
+        {
+          "text": "under",
+          "start": 109.663,
+          "end": 109.938
+        },
+        {
+          "text": "harsh",
+          "start": 109.938,
+          "end": 110.25
+        },
+        {
+          "text": "oppression.",
+          "start": 110.25,
+          "end": 111.175
+        }
+      ]
+    },
+    {
+      "start": 112.125,
+      "end": 113.95,
+      "words": [
+        {
+          "text": "As",
+          "start": 112.125,
+          "end": 112.287
+        },
+        {
+          "text": "an",
+          "start": 112.287,
+          "end": 112.375
+        },
+        {
+          "text": "adult,",
+          "start": 112.375,
+          "end": 113.0
+        },
+        {
+          "text": "Moses",
+          "start": 113.112,
+          "end": 113.612
+        },
+        {
+          "text": "saw",
+          "start": 113.612,
+          "end": 113.85
+        },
+        {
+          "text": "an",
+          "start": 113.85,
+          "end": 113.95
+        }
+      ]
+    },
+    {
+      "start": 113.95,
+      "end": 116.162,
+      "words": [
+        {
+          "text": "Egyptian",
+          "start": 113.95,
+          "end": 114.5
+        },
+        {
+          "text": "mistreating",
+          "start": 114.5,
+          "end": 115.025
+        },
+        {
+          "text": "a",
+          "start": 115.025,
+          "end": 115.138
+        },
+        {
+          "text": "Hebrew",
+          "start": 115.138,
+          "end": 115.675
+        },
+        {
+          "text": "and",
+          "start": 115.675,
+          "end": 115.812
+        },
+        {
+          "text": "stepped",
+          "start": 115.812,
+          "end": 116.162
+        }
+      ]
+    },
+    {
+      "start": 116.162,
+      "end": 118.575,
+      "words": [
+        {
+          "text": "in.",
+          "start": 116.162,
+          "end": 116.9
+        },
+        {
+          "text": "The",
+          "start": 117.088,
+          "end": 117.237
+        },
+        {
+          "text": "conflict",
+          "start": 117.237,
+          "end": 117.912
+        },
+        {
+          "text": "ended",
+          "start": 117.912,
+          "end": 118.3
+        },
+        {
+          "text": "with",
+          "start": 118.3,
+          "end": 118.438
+        },
+        {
+          "text": "the",
+          "start": 118.438,
+          "end": 118.575
+        }
+      ]
+    },
+    {
+      "start": 118.575,
+      "end": 121.55,
+      "words": [
+        {
+          "text": "Egyptian's",
+          "start": 118.575,
+          "end": 119.237
+        },
+        {
+          "text": "death.",
+          "start": 119.237,
+          "end": 120.025
+        },
+        {
+          "text": "When",
+          "start": 120.162,
+          "end": 120.325
+        },
+        {
+          "text": "Moses",
+          "start": 120.325,
+          "end": 120.763
+        },
+        {
+          "text": "learned",
+          "start": 120.763,
+          "end": 121.112
+        },
+        {
+          "text": "Pharaoh",
+          "start": 121.112,
+          "end": 121.55
+        }
+      ]
+    },
+    {
+      "start": 121.55,
+      "end": 123.213,
+      "words": [
+        {
+          "text": "wanted",
+          "start": 121.55,
+          "end": 121.812
+        },
+        {
+          "text": "to",
+          "start": 121.812,
+          "end": 121.9
+        },
+        {
+          "text": "punish",
+          "start": 121.9,
+          "end": 122.3
+        },
+        {
+          "text": "him,",
+          "start": 122.3,
+          "end": 122.8
+        },
+        {
+          "text": "he",
+          "start": 122.9,
+          "end": 123.05
+        },
+        {
+          "text": "had",
+          "start": 123.05,
+          "end": 123.213
+        }
+      ]
+    },
+    {
+      "start": 123.213,
+      "end": 125.225,
+      "words": [
+        {
+          "text": "to",
+          "start": 123.213,
+          "end": 123.338
+        },
+        {
+          "text": "flee",
+          "start": 123.338,
+          "end": 123.65
+        },
+        {
+          "text": "far",
+          "start": 123.65,
+          "end": 123.95
+        },
+        {
+          "text": "away,",
+          "start": 123.95,
+          "end": 124.55
+        },
+        {
+          "text": "across",
+          "start": 124.688,
+          "end": 125.1
+        },
+        {
+          "text": "the",
+          "start": 125.1,
+          "end": 125.225
+        }
+      ]
+    },
+    {
+      "start": 125.225,
+      "end": 127.3,
+      "words": [
+        {
+          "text": "wilderness",
+          "start": 125.225,
+          "end": 125.8
+        },
+        {
+          "text": "to",
+          "start": 125.8,
+          "end": 125.888
+        },
+        {
+          "text": "the",
+          "start": 125.888,
+          "end": 126.0
+        },
+        {
+          "text": "land",
+          "start": 126.0,
+          "end": 126.362
+        },
+        {
+          "text": "of",
+          "start": 126.362,
+          "end": 126.475
+        },
+        {
+          "text": "Midian.",
+          "start": 126.475,
+          "end": 127.3
+        }
+      ]
+    },
+    {
+      "start": 128.3,
+      "end": 130.475,
+      "words": [
+        {
+          "text": "In",
+          "start": 128.3,
+          "end": 128.4
+        },
+        {
+          "text": "Midian,",
+          "start": 128.4,
+          "end": 128.9
+        },
+        {
+          "text": "Moses",
+          "start": 128.988,
+          "end": 129.475
+        },
+        {
+          "text": "helped",
+          "start": 129.475,
+          "end": 129.75
+        },
+        {
+          "text": "some",
+          "start": 129.75,
+          "end": 129.963
+        },
+        {
+          "text": "sisters",
+          "start": 129.963,
+          "end": 130.475
+        }
+      ]
+    },
+    {
+      "start": 130.475,
+      "end": 131.688,
+      "words": [
+        {
+          "text": "whose",
+          "start": 130.475,
+          "end": 130.725
+        },
+        {
+          "text": "sheep",
+          "start": 130.725,
+          "end": 131.05
+        },
+        {
+          "text": "could",
+          "start": 131.05,
+          "end": 131.2
+        },
+        {
+          "text": "not",
+          "start": 131.2,
+          "end": 131.425
+        },
+        {
+          "text": "get",
+          "start": 131.425,
+          "end": 131.6
+        },
+        {
+          "text": "to",
+          "start": 131.6,
+          "end": 131.688
+        }
+      ]
+    },
+    {
+      "start": 131.688,
+      "end": 133.537,
+      "words": [
+        {
+          "text": "the",
+          "start": 131.688,
+          "end": 131.787
+        },
+        {
+          "text": "water.",
+          "start": 131.787,
+          "end": 132.625
+        },
+        {
+          "text": "He",
+          "start": 132.787,
+          "end": 132.95
+        },
+        {
+          "text": "helped",
+          "start": 132.95,
+          "end": 133.188
+        },
+        {
+          "text": "them",
+          "start": 133.188,
+          "end": 133.375
+        },
+        {
+          "text": "give",
+          "start": 133.375,
+          "end": 133.537
+        }
+      ]
+    },
+    {
+      "start": 133.537,
+      "end": 135.338,
+      "words": [
+        {
+          "text": "the",
+          "start": 133.537,
+          "end": 133.688
+        },
+        {
+          "text": "animals",
+          "start": 133.688,
+          "end": 134.175
+        },
+        {
+          "text": "a",
+          "start": 134.175,
+          "end": 134.287
+        },
+        {
+          "text": "drink,",
+          "start": 134.287,
+          "end": 134.95
+        },
+        {
+          "text": "and",
+          "start": 135.05,
+          "end": 135.162
+        },
+        {
+          "text": "their",
+          "start": 135.162,
+          "end": 135.338
+        }
+      ]
+    },
+    {
+      "start": 135.338,
+      "end": 138.125,
+      "words": [
+        {
+          "text": "father",
+          "start": 135.338,
+          "end": 135.725
+        },
+        {
+          "text": "invited",
+          "start": 135.725,
+          "end": 136.213
+        },
+        {
+          "text": "him",
+          "start": 136.213,
+          "end": 136.4
+        },
+        {
+          "text": "to",
+          "start": 136.4,
+          "end": 136.537
+        },
+        {
+          "text": "stay.",
+          "start": 136.537,
+          "end": 137.375
+        },
+        {
+          "text": "Moses",
+          "start": 137.625,
+          "end": 138.125
+        }
+      ]
+    },
+    {
+      "start": 138.125,
+      "end": 139.7,
+      "words": [
+        {
+          "text": "made",
+          "start": 138.125,
+          "end": 138.312
+        },
+        {
+          "text": "a",
+          "start": 138.312,
+          "end": 138.375
+        },
+        {
+          "text": "home",
+          "start": 138.375,
+          "end": 138.637
+        },
+        {
+          "text": "with",
+          "start": 138.637,
+          "end": 138.812
+        },
+        {
+          "text": "Zipporah,",
+          "start": 138.812,
+          "end": 139.45
+        },
+        {
+          "text": "they",
+          "start": 139.55,
+          "end": 139.7
+        }
+      ]
+    },
+    {
+      "start": 139.7,
+      "end": 141.25,
+      "words": [
+        {
+          "text": "had",
+          "start": 139.7,
+          "end": 139.863
+        },
+        {
+          "text": "a",
+          "start": 139.863,
+          "end": 139.963
+        },
+        {
+          "text": "son,",
+          "start": 139.963,
+          "end": 140.575
+        },
+        {
+          "text": "and",
+          "start": 140.675,
+          "end": 140.787
+        },
+        {
+          "text": "he",
+          "start": 140.787,
+          "end": 140.912
+        },
+        {
+          "text": "cared",
+          "start": 140.912,
+          "end": 141.25
+        }
+      ]
+    },
+    {
+      "start": 141.25,
+      "end": 142.875,
+      "words": [
+        {
+          "text": "for",
+          "start": 141.25,
+          "end": 141.412
+        },
+        {
+          "text": "flocks",
+          "start": 141.412,
+          "end": 141.825
+        },
+        {
+          "text": "for",
+          "start": 141.825,
+          "end": 141.988
+        },
+        {
+          "text": "years.",
+          "start": 141.988,
+          "end": 142.875
+        }
+      ]
+    },
+    {
+      "start": 143.875,
+      "end": 146.188,
+      "words": [
+        {
+          "text": "One",
+          "start": 143.875,
+          "end": 144.1
+        },
+        {
+          "text": "day,",
+          "start": 144.1,
+          "end": 144.45
+        },
+        {
+          "text": "near",
+          "start": 144.5,
+          "end": 144.7
+        },
+        {
+          "text": "Mount",
+          "start": 144.7,
+          "end": 144.925
+        },
+        {
+          "text": "Horeb,",
+          "start": 144.925,
+          "end": 145.6
+        },
+        {
+          "text": "Moses",
+          "start": 145.738,
+          "end": 146.188
+        }
+      ]
+    },
+    {
+      "start": 146.188,
+      "end": 147.65,
+      "words": [
+        {
+          "text": "saw",
+          "start": 146.188,
+          "end": 146.425
+        },
+        {
+          "text": "a",
+          "start": 146.425,
+          "end": 146.538
+        },
+        {
+          "text": "bush",
+          "start": 146.538,
+          "end": 146.9
+        },
+        {
+          "text": "that",
+          "start": 146.9,
+          "end": 147.038
+        },
+        {
+          "text": "was",
+          "start": 147.038,
+          "end": 147.213
+        },
+        {
+          "text": "burning",
+          "start": 147.213,
+          "end": 147.65
+        }
+      ]
+    },
+    {
+      "start": 147.65,
+      "end": 149.663,
+      "words": [
+        {
+          "text": "but",
+          "start": 147.65,
+          "end": 147.8
+        },
+        {
+          "text": "did",
+          "start": 147.8,
+          "end": 147.95
+        },
+        {
+          "text": "not",
+          "start": 147.95,
+          "end": 148.175
+        },
+        {
+          "text": "burn",
+          "start": 148.175,
+          "end": 148.425
+        },
+        {
+          "text": "up.",
+          "start": 148.425,
+          "end": 149.1
+        },
+        {
+          "text": "God",
+          "start": 149.275,
+          "end": 149.663
+        }
+      ]
+    },
+    {
+      "start": 149.663,
+      "end": 151.375,
+      "words": [
+        {
+          "text": "called",
+          "start": 149.663,
+          "end": 150.0
+        },
+        {
+          "text": "to",
+          "start": 150.0,
+          "end": 150.1
+        },
+        {
+          "text": "him",
+          "start": 150.1,
+          "end": 150.325
+        },
+        {
+          "text": "from",
+          "start": 150.325,
+          "end": 150.463
+        },
+        {
+          "text": "the",
+          "start": 150.463,
+          "end": 150.55
+        },
+        {
+          "text": "bush.",
+          "start": 150.55,
+          "end": 151.375
+        }
+      ]
+    },
+    {
+      "start": 151.55,
+      "end": 152.725,
+      "words": [
+        {
+          "text": "God",
+          "start": 151.55,
+          "end": 151.9
+        },
+        {
+          "text": "said",
+          "start": 151.9,
+          "end": 152.088
+        },
+        {
+          "text": "he",
+          "start": 152.088,
+          "end": 152.163
+        },
+        {
+          "text": "had",
+          "start": 152.163,
+          "end": 152.338
+        },
+        {
+          "text": "seen",
+          "start": 152.338,
+          "end": 152.563
+        },
+        {
+          "text": "his",
+          "start": 152.563,
+          "end": 152.725
+        }
+      ]
+    },
+    {
+      "start": 152.725,
+      "end": 155.45,
+      "words": [
+        {
+          "text": "people's",
+          "start": 152.725,
+          "end": 153.188
+        },
+        {
+          "text": "suffering,",
+          "start": 153.188,
+          "end": 153.9
+        },
+        {
+          "text": "heard",
+          "start": 154.013,
+          "end": 154.275
+        },
+        {
+          "text": "their",
+          "start": 154.275,
+          "end": 154.463
+        },
+        {
+          "text": "cries,",
+          "start": 154.463,
+          "end": 155.225
+        },
+        {
+          "text": "and",
+          "start": 155.325,
+          "end": 155.45
+        }
+      ]
+    },
+    {
+      "start": 155.45,
+      "end": 157.075,
+      "words": [
+        {
+          "text": "wanted",
+          "start": 155.45,
+          "end": 155.688
+        },
+        {
+          "text": "to",
+          "start": 155.688,
+          "end": 155.813
+        },
+        {
+          "text": "free",
+          "start": 155.813,
+          "end": 156.038
+        },
+        {
+          "text": "them",
+          "start": 156.038,
+          "end": 156.225
+        },
+        {
+          "text": "from",
+          "start": 156.225,
+          "end": 156.463
+        },
+        {
+          "text": "slavery",
+          "start": 156.463,
+          "end": 157.075
+        }
+      ]
+    },
+    {
+      "start": 157.075,
+      "end": 158.05,
+      "words": [
+        {
+          "text": "in",
+          "start": 157.075,
+          "end": 157.238
+        },
+        {
+          "text": "Egypt.",
+          "start": 157.238,
+          "end": 158.05
+        }
+      ]
+    },
+    {
+      "start": 159.075,
+      "end": 160.625,
+      "words": [
+        {
+          "text": "Moses",
+          "start": 159.075,
+          "end": 159.538
+        },
+        {
+          "text": "wondered",
+          "start": 159.538,
+          "end": 159.95
+        },
+        {
+          "text": "if",
+          "start": 159.95,
+          "end": 160.063
+        },
+        {
+          "text": "he",
+          "start": 160.063,
+          "end": 160.175
+        },
+        {
+          "text": "could",
+          "start": 160.175,
+          "end": 160.35
+        },
+        {
+          "text": "speak",
+          "start": 160.35,
+          "end": 160.625
+        }
+      ]
+    },
+    {
+      "start": 160.625,
+      "end": 162.638,
+      "words": [
+        {
+          "text": "to",
+          "start": 160.625,
+          "end": 160.763
+        },
+        {
+          "text": "Pharaoh,",
+          "start": 160.763,
+          "end": 161.475
+        },
+        {
+          "text": "but",
+          "start": 161.575,
+          "end": 161.738
+        },
+        {
+          "text": "God",
+          "start": 161.738,
+          "end": 162.138
+        },
+        {
+          "text": "promised",
+          "start": 162.138,
+          "end": 162.563
+        },
+        {
+          "text": "to",
+          "start": 162.563,
+          "end": 162.638
+        }
+      ]
+    },
+    {
+      "start": 162.638,
+      "end": 163.8,
+      "words": [
+        {
+          "text": "be",
+          "start": 162.638,
+          "end": 162.8
+        },
+        {
+          "text": "with",
+          "start": 162.8,
+          "end": 162.988
+        },
+        {
+          "text": "him",
+          "start": 162.988,
+          "end": 163.225
+        },
+        {
+          "text": "and",
+          "start": 163.225,
+          "end": 163.35
+        },
+        {
+          "text": "gave",
+          "start": 163.35,
+          "end": 163.588
+        },
+        {
+          "text": "him",
+          "start": 163.588,
+          "end": 163.8
+        }
+      ]
+    },
+    {
+      "start": 163.8,
+      "end": 166.375,
+      "words": [
+        {
+          "text": "signs",
+          "start": 163.8,
+          "end": 164.275
+        },
+        {
+          "text": "to",
+          "start": 164.275,
+          "end": 164.413
+        },
+        {
+          "text": "show",
+          "start": 164.413,
+          "end": 164.675
+        },
+        {
+          "text": "his",
+          "start": 164.675,
+          "end": 164.85
+        },
+        {
+          "text": "message.",
+          "start": 164.85,
+          "end": 165.775
+        },
+        {
+          "text": "God",
+          "start": 166.0,
+          "end": 166.375
+        }
+      ]
+    },
+    {
+      "start": 166.375,
+      "end": 168.725,
+      "words": [
+        {
+          "text": "also",
+          "start": 166.375,
+          "end": 166.788
+        },
+        {
+          "text": "said",
+          "start": 166.788,
+          "end": 167.05
+        },
+        {
+          "text": "Aaron,",
+          "start": 167.05,
+          "end": 167.6
+        },
+        {
+          "text": "Moses'",
+          "start": 167.738,
+          "end": 168.188
+        },
+        {
+          "text": "brother,",
+          "start": 168.188,
+          "end": 168.575
+        },
+        {
+          "text": "would",
+          "start": 168.613,
+          "end": 168.725
+        }
+      ]
+    },
+    {
+      "start": 168.725,
+      "end": 171.213,
+      "words": [
+        {
+          "text": "help",
+          "start": 168.725,
+          "end": 168.963
+        },
+        {
+          "text": "him.",
+          "start": 168.963,
+          "end": 169.6
+        },
+        {
+          "text": "Together,",
+          "start": 169.738,
+          "end": 170.4
+        },
+        {
+          "text": "they",
+          "start": 170.5,
+          "end": 170.65
+        },
+        {
+          "text": "returned",
+          "start": 170.65,
+          "end": 171.075
+        },
+        {
+          "text": "to",
+          "start": 171.075,
+          "end": 171.213
+        }
+      ]
+    },
+    {
+      "start": 171.213,
+      "end": 173.3,
+      "words": [
+        {
+          "text": "Egypt",
+          "start": 171.213,
+          "end": 171.55
+        },
+        {
+          "text": "to",
+          "start": 171.55,
+          "end": 171.675
+        },
+        {
+          "text": "meet",
+          "start": 171.675,
+          "end": 171.938
+        },
+        {
+          "text": "with",
+          "start": 171.938,
+          "end": 172.063
+        },
+        {
+          "text": "the",
+          "start": 172.063,
+          "end": 172.2
+        },
+        {
+          "text": "Israelites.",
+          "start": 172.2,
+          "end": 173.3
+        }
+      ]
+    },
+    {
+      "start": 174.3,
+      "end": 176.35,
+      "words": [
+        {
+          "text": "Moses",
+          "start": 174.3,
+          "end": 174.8
+        },
+        {
+          "text": "and",
+          "start": 174.8,
+          "end": 174.938
+        },
+        {
+          "text": "Aaron",
+          "start": 174.938,
+          "end": 175.413
+        },
+        {
+          "text": "asked",
+          "start": 175.413,
+          "end": 175.788
+        },
+        {
+          "text": "Pharaoh",
+          "start": 175.788,
+          "end": 176.225
+        },
+        {
+          "text": "to",
+          "start": 176.225,
+          "end": 176.35
+        }
+      ]
+    },
+    {
+      "start": 176.35,
+      "end": 177.925,
+      "words": [
+        {
+          "text": "let",
+          "start": 176.35,
+          "end": 176.538
+        },
+        {
+          "text": "the",
+          "start": 176.538,
+          "end": 176.625
+        },
+        {
+          "text": "people",
+          "start": 176.625,
+          "end": 177.013
+        },
+        {
+          "text": "go",
+          "start": 177.013,
+          "end": 177.375
+        },
+        {
+          "text": "and",
+          "start": 177.375,
+          "end": 177.5
+        },
+        {
+          "text": "worship",
+          "start": 177.5,
+          "end": 177.925
+        }
+      ]
+    },
+    {
+      "start": 177.925,
+      "end": 180.675,
+      "words": [
+        {
+          "text": "God.",
+          "start": 177.925,
+          "end": 178.725
+        },
+        {
+          "text": "Pharaoh",
+          "start": 178.925,
+          "end": 179.3
+        },
+        {
+          "text": "refused",
+          "start": 179.3,
+          "end": 180.225
+        },
+        {
+          "text": "and",
+          "start": 180.225,
+          "end": 180.375
+        },
+        {
+          "text": "made",
+          "start": 180.375,
+          "end": 180.563
+        },
+        {
+          "text": "the",
+          "start": 180.563,
+          "end": 180.675
+        }
+      ]
+    },
+    {
+      "start": 180.675,
+      "end": 182.613,
+      "words": [
+        {
+          "text": "Israelites",
+          "start": 180.675,
+          "end": 181.375
+        },
+        {
+          "text": "produce",
+          "start": 181.375,
+          "end": 181.75
+        },
+        {
+          "text": "the",
+          "start": 181.75,
+          "end": 181.9
+        },
+        {
+          "text": "same",
+          "start": 181.9,
+          "end": 182.25
+        },
+        {
+          "text": "number",
+          "start": 182.25,
+          "end": 182.488
+        },
+        {
+          "text": "of",
+          "start": 182.488,
+          "end": 182.613
+        }
+      ]
+    },
+    {
+      "start": 182.613,
+      "end": 185.2,
+      "words": [
+        {
+          "text": "bricks",
+          "start": 182.613,
+          "end": 183.025
+        },
+        {
+          "text": "without",
+          "start": 183.025,
+          "end": 183.375
+        },
+        {
+          "text": "giving",
+          "start": 183.375,
+          "end": 183.638
+        },
+        {
+          "text": "them",
+          "start": 183.638,
+          "end": 183.85
+        },
+        {
+          "text": "straw.",
+          "start": 183.85,
+          "end": 184.75
+        },
+        {
+          "text": "Their",
+          "start": 184.963,
+          "end": 185.2
+        }
+      ]
+    },
+    {
+      "start": 185.2,
+      "end": 187.125,
+      "words": [
+        {
+          "text": "work",
+          "start": 185.2,
+          "end": 185.488
+        },
+        {
+          "text": "grew",
+          "start": 185.488,
+          "end": 185.813
+        },
+        {
+          "text": "harder,",
+          "start": 185.813,
+          "end": 186.5
+        },
+        {
+          "text": "and",
+          "start": 186.6,
+          "end": 186.713
+        },
+        {
+          "text": "the",
+          "start": 186.713,
+          "end": 186.8
+        },
+        {
+          "text": "people",
+          "start": 186.8,
+          "end": 187.125
+        }
+      ]
+    },
+    {
+      "start": 187.125,
+      "end": 188.6,
+      "words": [
+        {
+          "text": "became",
+          "start": 187.125,
+          "end": 187.525
+        },
+        {
+          "text": "discouraged.",
+          "start": 187.525,
+          "end": 188.6
+        }
+      ]
+    },
+    {
+      "start": 189.6,
+      "end": 191.813,
+      "words": [
+        {
+          "text": "Moses",
+          "start": 189.6,
+          "end": 190.013
+        },
+        {
+          "text": "spoke",
+          "start": 190.013,
+          "end": 190.325
+        },
+        {
+          "text": "to",
+          "start": 190.325,
+          "end": 190.45
+        },
+        {
+          "text": "Pharaoh",
+          "start": 190.45,
+          "end": 190.775
+        },
+        {
+          "text": "again.",
+          "start": 190.775,
+          "end": 191.5
+        },
+        {
+          "text": "As",
+          "start": 191.625,
+          "end": 191.813
+        }
+      ]
+    },
+    {
+      "start": 191.813,
+      "end": 193.825,
+      "words": [
+        {
+          "text": "the",
+          "start": 191.813,
+          "end": 191.913
+        },
+        {
+          "text": "first",
+          "start": 191.913,
+          "end": 192.238
+        },
+        {
+          "text": "sign,",
+          "start": 192.238,
+          "end": 192.8
+        },
+        {
+          "text": "the",
+          "start": 192.9,
+          "end": 193.025
+        },
+        {
+          "text": "Nile's",
+          "start": 193.025,
+          "end": 193.438
+        },
+        {
+          "text": "water",
+          "start": 193.438,
+          "end": 193.825
+        }
+      ]
+    },
+    {
+      "start": 193.825,
+      "end": 195.438,
+      "words": [
+        {
+          "text": "turned",
+          "start": 193.825,
+          "end": 194.125
+        },
+        {
+          "text": "to",
+          "start": 194.125,
+          "end": 194.225
+        },
+        {
+          "text": "blood,",
+          "start": 194.225,
+          "end": 194.75
+        },
+        {
+          "text": "and",
+          "start": 194.825,
+          "end": 194.938
+        },
+        {
+          "text": "its",
+          "start": 194.938,
+          "end": 195.125
+        },
+        {
+          "text": "fish",
+          "start": 195.125,
+          "end": 195.438
+        }
+      ]
+    },
+    {
+      "start": 195.438,
+      "end": 197.65,
+      "words": [
+        {
+          "text": "died.",
+          "start": 195.438,
+          "end": 196.225
+        },
+        {
+          "text": "Pharaoh",
+          "start": 196.425,
+          "end": 196.825
+        },
+        {
+          "text": "did",
+          "start": 196.825,
+          "end": 196.963
+        },
+        {
+          "text": "not",
+          "start": 196.963,
+          "end": 197.188
+        },
+        {
+          "text": "change",
+          "start": 197.188,
+          "end": 197.488
+        },
+        {
+          "text": "his",
+          "start": 197.488,
+          "end": 197.65
+        }
+      ]
+    },
+    {
+      "start": 197.65,
+      "end": 198.45,
+      "words": [
+        {
+          "text": "mind.",
+          "start": 197.65,
+          "end": 198.45
+        }
+      ]
+    },
+    {
+      "start": 199.4,
+      "end": 201.425,
+      "words": [
+        {
+          "text": "Then",
+          "start": 199.4,
+          "end": 199.625
+        },
+        {
+          "text": "frogs",
+          "start": 199.625,
+          "end": 200.113
+        },
+        {
+          "text": "spread",
+          "start": 200.113,
+          "end": 200.475
+        },
+        {
+          "text": "through",
+          "start": 200.475,
+          "end": 200.675
+        },
+        {
+          "text": "the",
+          "start": 200.675,
+          "end": 200.8
+        },
+        {
+          "text": "land,",
+          "start": 200.8,
+          "end": 201.425
+        }
+      ]
+    },
+    {
+      "start": 201.525,
+      "end": 204.438,
+      "words": [
+        {
+          "text": "even",
+          "start": 201.525,
+          "end": 201.825
+        },
+        {
+          "text": "inside",
+          "start": 201.825,
+          "end": 202.35
+        },
+        {
+          "text": "homes.",
+          "start": 202.35,
+          "end": 203.3
+        },
+        {
+          "text": "Pharaoh",
+          "start": 203.513,
+          "end": 203.988
+        },
+        {
+          "text": "asked",
+          "start": 203.988,
+          "end": 204.325
+        },
+        {
+          "text": "for",
+          "start": 204.325,
+          "end": 204.438
+        }
+      ]
+    },
+    {
+      "start": 204.438,
+      "end": 206.013,
+      "words": [
+        {
+          "text": "the",
+          "start": 204.438,
+          "end": 204.525
+        },
+        {
+          "text": "plague",
+          "start": 204.525,
+          "end": 204.875
+        },
+        {
+          "text": "to",
+          "start": 204.875,
+          "end": 205.0
+        },
+        {
+          "text": "end,",
+          "start": 205.0,
+          "end": 205.65
+        },
+        {
+          "text": "but",
+          "start": 205.75,
+          "end": 205.888
+        },
+        {
+          "text": "when",
+          "start": 205.888,
+          "end": 206.013
+        }
+      ]
+    },
+    {
+      "start": 206.013,
+      "end": 208.575,
+      "words": [
+        {
+          "text": "the",
+          "start": 206.013,
+          "end": 206.1
+        },
+        {
+          "text": "trouble",
+          "start": 206.1,
+          "end": 206.488
+        },
+        {
+          "text": "passed,",
+          "start": 206.488,
+          "end": 207.05
+        },
+        {
+          "text": "he",
+          "start": 207.1,
+          "end": 207.25
+        },
+        {
+          "text": "refused",
+          "start": 207.25,
+          "end": 207.825
+        },
+        {
+          "text": "again.",
+          "start": 207.825,
+          "end": 208.575
+        }
+      ]
+    },
+    {
+      "start": 208.738,
+      "end": 210.9,
+      "words": [
+        {
+          "text": "The",
+          "start": 208.738,
+          "end": 208.9
+        },
+        {
+          "text": "Israelite",
+          "start": 208.9,
+          "end": 209.475
+        },
+        {
+          "text": "families",
+          "start": 209.475,
+          "end": 210.025
+        },
+        {
+          "text": "were",
+          "start": 210.025,
+          "end": 210.163
+        },
+        {
+          "text": "still",
+          "start": 210.163,
+          "end": 210.463
+        },
+        {
+          "text": "waiting",
+          "start": 210.463,
+          "end": 210.9
+        }
+      ]
+    },
+    {
+      "start": 210.9,
+      "end": 211.95,
+      "words": [
+        {
+          "text": "to",
+          "start": 210.9,
+          "end": 210.988
+        },
+        {
+          "text": "be",
+          "start": 210.988,
+          "end": 211.175
+        },
+        {
+          "text": "free.",
+          "start": 211.175,
+          "end": 211.95
+        }
+      ]
+    },
+    {
+      "start": 212.925,
+      "end": 214.663,
+      "words": [
+        {
+          "text": "Then",
+          "start": 212.925,
+          "end": 213.125
+        },
+        {
+          "text": "came",
+          "start": 213.125,
+          "end": 213.438
+        },
+        {
+          "text": "gnats",
+          "start": 213.438,
+          "end": 213.9
+        },
+        {
+          "text": "and",
+          "start": 213.9,
+          "end": 214.05
+        },
+        {
+          "text": "swarms",
+          "start": 214.05,
+          "end": 214.563
+        },
+        {
+          "text": "of",
+          "start": 214.563,
+          "end": 214.663
+        }
+      ]
+    },
+    {
+      "start": 214.663,
+      "end": 217.325,
+      "words": [
+        {
+          "text": "flies.",
+          "start": 214.663,
+          "end": 215.6
+        },
+        {
+          "text": "The",
+          "start": 215.738,
+          "end": 215.863
+        },
+        {
+          "text": "plagues",
+          "start": 215.863,
+          "end": 216.35
+        },
+        {
+          "text": "showed",
+          "start": 216.35,
+          "end": 216.725
+        },
+        {
+          "text": "that",
+          "start": 216.725,
+          "end": 216.913
+        },
+        {
+          "text": "Pharaoh",
+          "start": 216.913,
+          "end": 217.325
+        }
+      ]
+    },
+    {
+      "start": 217.325,
+      "end": 218.538,
+      "words": [
+        {
+          "text": "did",
+          "start": 217.325,
+          "end": 217.475
+        },
+        {
+          "text": "not",
+          "start": 217.475,
+          "end": 217.7
+        },
+        {
+          "text": "have",
+          "start": 217.7,
+          "end": 217.938
+        },
+        {
+          "text": "the",
+          "start": 217.938,
+          "end": 218.038
+        },
+        {
+          "text": "power",
+          "start": 218.038,
+          "end": 218.413
+        },
+        {
+          "text": "he",
+          "start": 218.413,
+          "end": 218.538
+        }
+      ]
+    },
+    {
+      "start": 218.538,
+      "end": 221.1,
+      "words": [
+        {
+          "text": "claimed.",
+          "start": 218.538,
+          "end": 219.475
+        },
+        {
+          "text": "Each",
+          "start": 219.663,
+          "end": 219.963
+        },
+        {
+          "text": "time,",
+          "start": 219.963,
+          "end": 220.4
+        },
+        {
+          "text": "he",
+          "start": 220.475,
+          "end": 220.638
+        },
+        {
+          "text": "asked",
+          "start": 220.638,
+          "end": 220.975
+        },
+        {
+          "text": "for",
+          "start": 220.975,
+          "end": 221.1
+        }
+      ]
+    },
+    {
+      "start": 221.1,
+      "end": 223.4,
+      "words": [
+        {
+          "text": "relief,",
+          "start": 221.1,
+          "end": 221.9
+        },
+        {
+          "text": "but",
+          "start": 221.975,
+          "end": 222.113
+        },
+        {
+          "text": "when",
+          "start": 222.113,
+          "end": 222.238
+        },
+        {
+          "text": "the",
+          "start": 222.238,
+          "end": 222.325
+        },
+        {
+          "text": "trouble",
+          "start": 222.325,
+          "end": 222.713
+        },
+        {
+          "text": "passed,",
+          "start": 222.713,
+          "end": 223.4
+        }
+      ]
+    },
+    {
+      "start": 223.5,
+      "end": 224.938,
+      "words": [
+        {
+          "text": "he",
+          "start": 223.5,
+          "end": 223.663
+        },
+        {
+          "text": "hardened",
+          "start": 223.663,
+          "end": 224.063
+        },
+        {
+          "text": "his",
+          "start": 224.063,
+          "end": 224.225
+        },
+        {
+          "text": "heart",
+          "start": 224.225,
+          "end": 224.575
+        },
+        {
+          "text": "and",
+          "start": 224.575,
+          "end": 224.7
+        },
+        {
+          "text": "broke",
+          "start": 224.7,
+          "end": 224.938
+        }
+      ]
+    },
+    {
+      "start": 224.938,
+      "end": 226.35,
+      "words": [
+        {
+          "text": "his",
+          "start": 224.938,
+          "end": 225.1
+        },
+        {
+          "text": "promise",
+          "start": 225.1,
+          "end": 225.575
+        },
+        {
+          "text": "to",
+          "start": 225.575,
+          "end": 225.7
+        },
+        {
+          "text": "let",
+          "start": 225.7,
+          "end": 225.888
+        },
+        {
+          "text": "the",
+          "start": 225.888,
+          "end": 225.975
+        },
+        {
+          "text": "people",
+          "start": 225.975,
+          "end": 226.35
+        }
+      ]
+    },
+    {
+      "start": 226.35,
+      "end": 227.1,
+      "words": [
+        {
+          "text": "leave.",
+          "start": 226.35,
+          "end": 227.1
+        }
+      ]
+    },
+    {
+      "start": 228.075,
+      "end": 230.738,
+      "words": [
+        {
+          "text": "A",
+          "start": 228.075,
+          "end": 228.15
+        },
+        {
+          "text": "disease",
+          "start": 228.15,
+          "end": 228.725
+        },
+        {
+          "text": "struck",
+          "start": 228.725,
+          "end": 229.138
+        },
+        {
+          "text": "Egypt's",
+          "start": 229.138,
+          "end": 229.55
+        },
+        {
+          "text": "livestock,",
+          "start": 229.55,
+          "end": 230.5
+        },
+        {
+          "text": "and",
+          "start": 230.6,
+          "end": 230.738
+        }
+      ]
+    },
+    {
+      "start": 230.738,
+      "end": 233.588,
+      "words": [
+        {
+          "text": "painful",
+          "start": 230.738,
+          "end": 231.225
+        },
+        {
+          "text": "sores",
+          "start": 231.225,
+          "end": 231.65
+        },
+        {
+          "text": "appeared",
+          "start": 231.65,
+          "end": 231.988
+        },
+        {
+          "text": "on",
+          "start": 231.988,
+          "end": 232.15
+        },
+        {
+          "text": "people.",
+          "start": 232.15,
+          "end": 232.95
+        },
+        {
+          "text": "Pharaoh",
+          "start": 233.175,
+          "end": 233.588
+        }
+      ]
+    },
+    {
+      "start": 233.588,
+      "end": 235.125,
+      "words": [
+        {
+          "text": "still",
+          "start": 233.588,
+          "end": 233.9
+        },
+        {
+          "text": "would",
+          "start": 233.9,
+          "end": 234.025
+        },
+        {
+          "text": "not",
+          "start": 234.025,
+          "end": 234.25
+        },
+        {
+          "text": "let",
+          "start": 234.25,
+          "end": 234.388
+        },
+        {
+          "text": "the",
+          "start": 234.388,
+          "end": 234.5
+        },
+        {
+          "text": "Israelites",
+          "start": 234.5,
+          "end": 235.125
+        }
+      ]
+    },
+    {
+      "start": 235.125,
+      "end": 235.875,
+      "words": [
+        {
+          "text": "leave.",
+          "start": 235.125,
+          "end": 235.875
+        }
+      ]
+    },
+    {
+      "start": 236.825,
+      "end": 238.163,
+      "words": [
+        {
+          "text": "Then",
+          "start": 236.825,
+          "end": 236.938
+        },
+        {
+          "text": "a",
+          "start": 236.938,
+          "end": 237.05
+        },
+        {
+          "text": "fierce",
+          "start": 237.05,
+          "end": 237.45
+        },
+        {
+          "text": "storm",
+          "start": 237.45,
+          "end": 237.763
+        },
+        {
+          "text": "of",
+          "start": 237.763,
+          "end": 237.85
+        },
+        {
+          "text": "hail",
+          "start": 237.85,
+          "end": 238.163
+        }
+      ]
+    },
+    {
+      "start": 238.163,
+      "end": 241.038,
+      "words": [
+        {
+          "text": "came,",
+          "start": 238.163,
+          "end": 238.8
+        },
+        {
+          "text": "with",
+          "start": 238.9,
+          "end": 239.113
+        },
+        {
+          "text": "thunder",
+          "start": 239.113,
+          "end": 239.55
+        },
+        {
+          "text": "and",
+          "start": 239.55,
+          "end": 239.688
+        },
+        {
+          "text": "fire.",
+          "start": 239.688,
+          "end": 240.55
+        },
+        {
+          "text": "Those",
+          "start": 240.75,
+          "end": 241.038
+        }
+      ]
+    },
+    {
+      "start": 241.038,
+      "end": 242.6,
+      "words": [
+        {
+          "text": "who",
+          "start": 241.038,
+          "end": 241.15
+        },
+        {
+          "text": "listened",
+          "start": 241.15,
+          "end": 241.5
+        },
+        {
+          "text": "to",
+          "start": 241.5,
+          "end": 241.588
+        },
+        {
+          "text": "the",
+          "start": 241.588,
+          "end": 241.713
+        },
+        {
+          "text": "warning",
+          "start": 241.713,
+          "end": 242.163
+        },
+        {
+          "text": "found",
+          "start": 242.163,
+          "end": 242.6
+        }
+      ]
+    },
+    {
+      "start": 242.6,
+      "end": 244.85,
+      "words": [
+        {
+          "text": "shelter;",
+          "start": 242.6,
+          "end": 243.3
+        },
+        {
+          "text": "many",
+          "start": 243.438,
+          "end": 243.738
+        },
+        {
+          "text": "plants",
+          "start": 243.738,
+          "end": 244.213
+        },
+        {
+          "text": "and",
+          "start": 244.213,
+          "end": 244.325
+        },
+        {
+          "text": "crops",
+          "start": 244.325,
+          "end": 244.738
+        },
+        {
+          "text": "were",
+          "start": 244.738,
+          "end": 244.85
+        }
+      ]
+    },
+    {
+      "start": 244.85,
+      "end": 245.775,
+      "words": [
+        {
+          "text": "destroyed.",
+          "start": 244.85,
+          "end": 245.775
+        }
+      ]
+    },
+    {
+      "start": 246.825,
+      "end": 248.875,
+      "words": [
+        {
+          "text": "Next,",
+          "start": 246.825,
+          "end": 247.3
+        },
+        {
+          "text": "locusts",
+          "start": 247.413,
+          "end": 247.925
+        },
+        {
+          "text": "covered",
+          "start": 247.925,
+          "end": 248.213
+        },
+        {
+          "text": "the",
+          "start": 248.213,
+          "end": 248.313
+        },
+        {
+          "text": "fields",
+          "start": 248.313,
+          "end": 248.775
+        },
+        {
+          "text": "the",
+          "start": 248.775,
+          "end": 248.875
+        }
+      ]
+    },
+    {
+      "start": 248.875,
+      "end": 251.1,
+      "words": [
+        {
+          "text": "hail",
+          "start": 248.875,
+          "end": 249.113
+        },
+        {
+          "text": "had",
+          "start": 249.113,
+          "end": 249.275
+        },
+        {
+          "text": "left",
+          "start": 249.275,
+          "end": 249.525
+        },
+        {
+          "text": "behind.",
+          "start": 249.525,
+          "end": 250.525
+        },
+        {
+          "text": "They",
+          "start": 250.688,
+          "end": 250.875
+        },
+        {
+          "text": "ate",
+          "start": 250.875,
+          "end": 251.1
+        }
+      ]
+    },
+    {
+      "start": 251.1,
+      "end": 252.788,
+      "words": [
+        {
+          "text": "what",
+          "start": 251.1,
+          "end": 251.25
+        },
+        {
+          "text": "remained",
+          "start": 251.25,
+          "end": 251.688
+        },
+        {
+          "text": "of",
+          "start": 251.688,
+          "end": 251.763
+        },
+        {
+          "text": "the",
+          "start": 251.763,
+          "end": 251.85
+        },
+        {
+          "text": "crops,",
+          "start": 251.85,
+          "end": 252.525
+        },
+        {
+          "text": "but",
+          "start": 252.6,
+          "end": 252.788
+        }
+      ]
+    },
+    {
+      "start": 252.788,
+      "end": 254.525,
+      "words": [
+        {
+          "text": "Pharaoh",
+          "start": 252.788,
+          "end": 253.225
+        },
+        {
+          "text": "still",
+          "start": 253.225,
+          "end": 253.525
+        },
+        {
+          "text": "refused.",
+          "start": 253.525,
+          "end": 254.525
+        }
+      ]
+    },
+    {
+      "start": 255.475,
+      "end": 257.725,
+      "words": [
+        {
+          "text": "Thick",
+          "start": 255.475,
+          "end": 255.738
+        },
+        {
+          "text": "darkness",
+          "start": 255.738,
+          "end": 256.338
+        },
+        {
+          "text": "covered",
+          "start": 256.338,
+          "end": 256.763
+        },
+        {
+          "text": "Egypt",
+          "start": 256.763,
+          "end": 257.175
+        },
+        {
+          "text": "for",
+          "start": 257.175,
+          "end": 257.338
+        },
+        {
+          "text": "several",
+          "start": 257.338,
+          "end": 257.725
+        }
+      ]
+    },
+    {
+      "start": 257.725,
+      "end": 261.163,
+      "words": [
+        {
+          "text": "days.",
+          "start": 257.725,
+          "end": 258.6
+        },
+        {
+          "text": "Moses",
+          "start": 258.775,
+          "end": 259.325
+        },
+        {
+          "text": "told",
+          "start": 259.325,
+          "end": 259.538
+        },
+        {
+          "text": "the",
+          "start": 259.538,
+          "end": 259.663
+        },
+        {
+          "text": "Israelite",
+          "start": 259.663,
+          "end": 260.275
+        },
+        {
+          "text": "families",
+          "start": 260.275,
+          "end": 261.163
+        }
+      ]
+    },
+    {
+      "start": 261.163,
+      "end": 262.475,
+      "words": [
+        {
+          "text": "what",
+          "start": 261.163,
+          "end": 261.325
+        },
+        {
+          "text": "they",
+          "start": 261.325,
+          "end": 261.488
+        },
+        {
+          "text": "should",
+          "start": 261.488,
+          "end": 261.7
+        },
+        {
+          "text": "do",
+          "start": 261.7,
+          "end": 261.9
+        },
+        {
+          "text": "to",
+          "start": 261.9,
+          "end": 262.0
+        },
+        {
+          "text": "prepare",
+          "start": 262.0,
+          "end": 262.475
+        }
+      ]
+    },
+    {
+      "start": 262.475,
+      "end": 263.9,
+      "words": [
+        {
+          "text": "for",
+          "start": 262.475,
+          "end": 262.588
+        },
+        {
+          "text": "the",
+          "start": 262.588,
+          "end": 262.688
+        },
+        {
+          "text": "final",
+          "start": 262.688,
+          "end": 263.075
+        },
+        {
+          "text": "plague.",
+          "start": 263.075,
+          "end": 263.9
+        }
+      ]
+    },
+    {
+      "start": 264.9,
+      "end": 267.225,
+      "words": [
+        {
+          "text": "Each",
+          "start": 264.9,
+          "end": 265.188
+        },
+        {
+          "text": "Israelite",
+          "start": 265.188,
+          "end": 265.838
+        },
+        {
+          "text": "family",
+          "start": 265.838,
+          "end": 266.3
+        },
+        {
+          "text": "prepared",
+          "start": 266.3,
+          "end": 266.713
+        },
+        {
+          "text": "a",
+          "start": 266.713,
+          "end": 266.788
+        },
+        {
+          "text": "special",
+          "start": 266.788,
+          "end": 267.225
+        }
+      ]
+    },
+    {
+      "start": 267.225,
+      "end": 268.825,
+      "words": [
+        {
+          "text": "meal",
+          "start": 267.225,
+          "end": 267.713
+        },
+        {
+          "text": "and",
+          "start": 267.713,
+          "end": 267.85
+        },
+        {
+          "text": "marked",
+          "start": 267.85,
+          "end": 268.138
+        },
+        {
+          "text": "the",
+          "start": 268.138,
+          "end": 268.25
+        },
+        {
+          "text": "entrance",
+          "start": 268.25,
+          "end": 268.675
+        },
+        {
+          "text": "to",
+          "start": 268.675,
+          "end": 268.825
+        }
+      ]
+    },
+    {
+      "start": 268.825,
+      "end": 271.513,
+      "words": [
+        {
+          "text": "its",
+          "start": 268.825,
+          "end": 269.0
+        },
+        {
+          "text": "home",
+          "start": 269.0,
+          "end": 269.325
+        },
+        {
+          "text": "as",
+          "start": 269.325,
+          "end": 269.488
+        },
+        {
+          "text": "God",
+          "start": 269.488,
+          "end": 269.9
+        },
+        {
+          "text": "instructed.",
+          "start": 269.9,
+          "end": 271.05
+        },
+        {
+          "text": "During",
+          "start": 271.25,
+          "end": 271.513
+        }
+      ]
+    },
+    {
+      "start": 271.513,
+      "end": 273.65,
+      "words": [
+        {
+          "text": "the",
+          "start": 271.513,
+          "end": 271.6
+        },
+        {
+          "text": "night,",
+          "start": 271.6,
+          "end": 272.0
+        },
+        {
+          "text": "the",
+          "start": 272.075,
+          "end": 272.213
+        },
+        {
+          "text": "final",
+          "start": 272.213,
+          "end": 272.625
+        },
+        {
+          "text": "plague",
+          "start": 272.625,
+          "end": 273.013
+        },
+        {
+          "text": "came:",
+          "start": 273.013,
+          "end": 273.65
+        }
+      ]
+    },
+    {
+      "start": 273.75,
+      "end": 276.175,
+      "words": [
+        {
+          "text": "the",
+          "start": 273.75,
+          "end": 273.888
+        },
+        {
+          "text": "firstborn",
+          "start": 273.888,
+          "end": 274.588
+        },
+        {
+          "text": "sons",
+          "start": 274.588,
+          "end": 274.938
+        },
+        {
+          "text": "of",
+          "start": 274.938,
+          "end": 275.063
+        },
+        {
+          "text": "Egypt",
+          "start": 275.063,
+          "end": 275.488
+        },
+        {
+          "text": "died,",
+          "start": 275.488,
+          "end": 276.175
+        }
+      ]
+    },
+    {
+      "start": 276.275,
+      "end": 278.225,
+      "words": [
+        {
+          "text": "and",
+          "start": 276.275,
+          "end": 276.388
+        },
+        {
+          "text": "there",
+          "start": 276.388,
+          "end": 276.525
+        },
+        {
+          "text": "was",
+          "start": 276.525,
+          "end": 276.713
+        },
+        {
+          "text": "great",
+          "start": 276.713,
+          "end": 277.075
+        },
+        {
+          "text": "sorrow.",
+          "start": 277.075,
+          "end": 277.875
+        },
+        {
+          "text": "The",
+          "start": 278.063,
+          "end": 278.225
+        }
+      ]
+    },
+    {
+      "start": 278.225,
+      "end": 280.888,
+      "words": [
+        {
+          "text": "Israelites",
+          "start": 278.225,
+          "end": 278.863
+        },
+        {
+          "text": "were",
+          "start": 278.863,
+          "end": 278.975
+        },
+        {
+          "text": "kept",
+          "start": 278.975,
+          "end": 279.263
+        },
+        {
+          "text": "safe.",
+          "start": 279.263,
+          "end": 280.05
+        },
+        {
+          "text": "Pharaoh",
+          "start": 280.2,
+          "end": 280.6
+        },
+        {
+          "text": "called",
+          "start": 280.6,
+          "end": 280.888
+        }
+      ]
+    },
+    {
+      "start": 280.888,
+      "end": 282.788,
+      "words": [
+        {
+          "text": "Moses",
+          "start": 280.888,
+          "end": 281.425
+        },
+        {
+          "text": "and",
+          "start": 281.425,
+          "end": 281.588
+        },
+        {
+          "text": "Aaron",
+          "start": 281.588,
+          "end": 282.0
+        },
+        {
+          "text": "and",
+          "start": 282.0,
+          "end": 282.175
+        },
+        {
+          "text": "finally",
+          "start": 282.175,
+          "end": 282.625
+        },
+        {
+          "text": "let",
+          "start": 282.625,
+          "end": 282.788
+        }
+      ]
+    },
+    {
+      "start": 282.788,
+      "end": 283.675,
+      "words": [
+        {
+          "text": "them",
+          "start": 282.788,
+          "end": 282.975
+        },
+        {
+          "text": "go.",
+          "start": 282.975,
+          "end": 283.675
+        }
+      ]
+    },
+    {
+      "start": 284.65,
+      "end": 286.4,
+      "words": [
+        {
+          "text": "The",
+          "start": 284.65,
+          "end": 284.775
+        },
+        {
+          "text": "Israelites",
+          "start": 284.775,
+          "end": 285.413
+        },
+        {
+          "text": "set",
+          "start": 285.413,
+          "end": 285.613
+        },
+        {
+          "text": "out",
+          "start": 285.613,
+          "end": 285.8
+        },
+        {
+          "text": "together",
+          "start": 285.8,
+          "end": 286.25
+        },
+        {
+          "text": "with",
+          "start": 286.25,
+          "end": 286.4
+        }
+      ]
+    },
+    {
+      "start": 286.4,
+      "end": 289.8,
+      "words": [
+        {
+          "text": "their",
+          "start": 286.4,
+          "end": 286.575
+        },
+        {
+          "text": "belongings,",
+          "start": 286.575,
+          "end": 287.425
+        },
+        {
+          "text": "food,",
+          "start": 287.55,
+          "end": 288.1
+        },
+        {
+          "text": "and",
+          "start": 288.175,
+          "end": 288.325
+        },
+        {
+          "text": "flocks.",
+          "start": 288.325,
+          "end": 289.275
+        },
+        {
+          "text": "After",
+          "start": 289.438,
+          "end": 289.8
+        }
+      ]
+    },
+    {
+      "start": 289.8,
+      "end": 291.675,
+      "words": [
+        {
+          "text": "so",
+          "start": 289.8,
+          "end": 290.025
+        },
+        {
+          "text": "many",
+          "start": 290.025,
+          "end": 290.25
+        },
+        {
+          "text": "years",
+          "start": 290.25,
+          "end": 290.563
+        },
+        {
+          "text": "of",
+          "start": 290.563,
+          "end": 290.688
+        },
+        {
+          "text": "forced",
+          "start": 290.688,
+          "end": 291.05
+        },
+        {
+          "text": "labor,",
+          "start": 291.05,
+          "end": 291.675
+        }
+      ]
+    },
+    {
+      "start": 291.775,
+      "end": 293.063,
+      "words": [
+        {
+          "text": "they",
+          "start": 291.775,
+          "end": 291.925
+        },
+        {
+          "text": "could",
+          "start": 291.925,
+          "end": 292.1
+        },
+        {
+          "text": "leave",
+          "start": 292.1,
+          "end": 292.388
+        },
+        {
+          "text": "Egypt",
+          "start": 292.388,
+          "end": 292.85
+        },
+        {
+          "text": "as",
+          "start": 292.85,
+          "end": 292.963
+        },
+        {
+          "text": "a",
+          "start": 292.963,
+          "end": 293.063
+        }
+      ]
+    },
+    {
+      "start": 293.063,
+      "end": 296.325,
+      "words": [
+        {
+          "text": "free",
+          "start": 293.063,
+          "end": 293.3
+        },
+        {
+          "text": "people.",
+          "start": 293.3,
+          "end": 294.125
+        },
+        {
+          "text": "Families",
+          "start": 294.325,
+          "end": 294.938
+        },
+        {
+          "text": "moved",
+          "start": 294.938,
+          "end": 295.288
+        },
+        {
+          "text": "forward",
+          "start": 295.288,
+          "end": 295.675
+        },
+        {
+          "text": "together,",
+          "start": 295.675,
+          "end": 296.325
+        }
+      ]
+    },
+    {
+      "start": 296.425,
+      "end": 298.188,
+      "words": [
+        {
+          "text": "not",
+          "start": 296.425,
+          "end": 296.65
+        },
+        {
+          "text": "knowing",
+          "start": 296.65,
+          "end": 296.988
+        },
+        {
+          "text": "everything",
+          "start": 296.988,
+          "end": 297.5
+        },
+        {
+          "text": "they",
+          "start": 297.5,
+          "end": 297.65
+        },
+        {
+          "text": "would",
+          "start": 297.65,
+          "end": 297.838
+        },
+        {
+          "text": "face",
+          "start": 297.838,
+          "end": 298.188
+        }
+      ]
+    },
+    {
+      "start": 298.188,
+      "end": 299.225,
+      "words": [
+        {
+          "text": "on",
+          "start": 298.188,
+          "end": 298.288
+        },
+        {
+          "text": "the",
+          "start": 298.288,
+          "end": 298.388
+        },
+        {
+          "text": "journey.",
+          "start": 298.388,
+          "end": 299.225
+        }
+      ]
+    },
+    {
+      "start": 300.2,
+      "end": 302.5,
+      "words": [
+        {
+          "text": "God",
+          "start": 300.2,
+          "end": 300.538
+        },
+        {
+          "text": "guided",
+          "start": 300.538,
+          "end": 300.9
+        },
+        {
+          "text": "them",
+          "start": 300.9,
+          "end": 301.113
+        },
+        {
+          "text": "through",
+          "start": 301.113,
+          "end": 301.325
+        },
+        {
+          "text": "the",
+          "start": 301.325,
+          "end": 301.463
+        },
+        {
+          "text": "wilderness:",
+          "start": 301.463,
+          "end": 302.5
+        }
+      ]
+    },
+    {
+      "start": 302.638,
+      "end": 304.125,
+      "words": [
+        {
+          "text": "a",
+          "start": 302.638,
+          "end": 302.763
+        },
+        {
+          "text": "pillar",
+          "start": 302.763,
+          "end": 303.088
+        },
+        {
+          "text": "of",
+          "start": 303.088,
+          "end": 303.213
+        },
+        {
+          "text": "cloud",
+          "start": 303.213,
+          "end": 303.7
+        },
+        {
+          "text": "went",
+          "start": 303.7,
+          "end": 303.863
+        },
+        {
+          "text": "ahead",
+          "start": 303.863,
+          "end": 304.125
+        }
+      ]
+    },
+    {
+      "start": 304.125,
+      "end": 305.713,
+      "words": [
+        {
+          "text": "by",
+          "start": 304.125,
+          "end": 304.338
+        },
+        {
+          "text": "day,",
+          "start": 304.338,
+          "end": 304.925
+        },
+        {
+          "text": "and",
+          "start": 305.05,
+          "end": 305.163
+        },
+        {
+          "text": "a",
+          "start": 305.163,
+          "end": 305.238
+        },
+        {
+          "text": "pillar",
+          "start": 305.238,
+          "end": 305.588
+        },
+        {
+          "text": "of",
+          "start": 305.588,
+          "end": 305.713
+        }
+      ]
+    },
+    {
+      "start": 305.713,
+      "end": 307.775,
+      "words": [
+        {
+          "text": "fire",
+          "start": 305.713,
+          "end": 306.125
+        },
+        {
+          "text": "gave",
+          "start": 306.125,
+          "end": 306.363
+        },
+        {
+          "text": "them",
+          "start": 306.363,
+          "end": 306.563
+        },
+        {
+          "text": "light",
+          "start": 306.563,
+          "end": 306.875
+        },
+        {
+          "text": "at",
+          "start": 306.875,
+          "end": 307.0
+        },
+        {
+          "text": "night.",
+          "start": 307.0,
+          "end": 307.775
+        }
+      ]
+    },
+    {
+      "start": 307.913,
+      "end": 310.113,
+      "words": [
+        {
+          "text": "They",
+          "start": 307.913,
+          "end": 308.1
+        },
+        {
+          "text": "could",
+          "start": 308.1,
+          "end": 308.288
+        },
+        {
+          "text": "travel",
+          "start": 308.288,
+          "end": 308.825
+        },
+        {
+          "text": "and",
+          "start": 308.825,
+          "end": 308.95
+        },
+        {
+          "text": "rest.",
+          "start": 308.95,
+          "end": 309.775
+        },
+        {
+          "text": "But",
+          "start": 309.913,
+          "end": 310.113
+        }
+      ]
+    },
+    {
+      "start": 310.113,
+      "end": 312.0,
+      "words": [
+        {
+          "text": "Pharaoh",
+          "start": 310.113,
+          "end": 310.5
+        },
+        {
+          "text": "changed",
+          "start": 310.5,
+          "end": 310.888
+        },
+        {
+          "text": "his",
+          "start": 310.888,
+          "end": 311.05
+        },
+        {
+          "text": "mind",
+          "start": 311.05,
+          "end": 311.525
+        },
+        {
+          "text": "and",
+          "start": 311.525,
+          "end": 311.663
+        },
+        {
+          "text": "sent",
+          "start": 311.663,
+          "end": 312.0
+        }
+      ]
+    },
+    {
+      "start": 312.0,
+      "end": 314.25,
+      "words": [
+        {
+          "text": "chariots",
+          "start": 312.0,
+          "end": 312.55
+        },
+        {
+          "text": "and",
+          "start": 312.55,
+          "end": 312.725
+        },
+        {
+          "text": "soldiers",
+          "start": 312.725,
+          "end": 313.288
+        },
+        {
+          "text": "after",
+          "start": 313.288,
+          "end": 313.625
+        },
+        {
+          "text": "them.",
+          "start": 313.625,
+          "end": 314.25
+        }
+      ]
+    },
+    {
+      "start": 315.2,
+      "end": 316.163,
+      "words": [
+        {
+          "text": "The",
+          "start": 315.2,
+          "end": 315.325
+        },
+        {
+          "text": "sea",
+          "start": 315.325,
+          "end": 315.6
+        },
+        {
+          "text": "was",
+          "start": 315.6,
+          "end": 315.75
+        },
+        {
+          "text": "in",
+          "start": 315.75,
+          "end": 315.9
+        },
+        {
+          "text": "front",
+          "start": 315.9,
+          "end": 316.088
+        },
+        {
+          "text": "of",
+          "start": 316.088,
+          "end": 316.163
+        }
+      ]
+    },
+    {
+      "start": 316.163,
+      "end": 318.5,
+      "words": [
+        {
+          "text": "the",
+          "start": 316.163,
+          "end": 316.275
+        },
+        {
+          "text": "Israelites,",
+          "start": 316.275,
+          "end": 317.225
+        },
+        {
+          "text": "and",
+          "start": 317.325,
+          "end": 317.463
+        },
+        {
+          "text": "Pharaoh's",
+          "start": 317.463,
+          "end": 317.913
+        },
+        {
+          "text": "army",
+          "start": 317.913,
+          "end": 318.325
+        },
+        {
+          "text": "was",
+          "start": 318.325,
+          "end": 318.5
+        }
+      ]
+    },
+    {
+      "start": 318.5,
+      "end": 320.875,
+      "words": [
+        {
+          "text": "coming",
+          "start": 318.5,
+          "end": 318.8
+        },
+        {
+          "text": "behind.",
+          "start": 318.8,
+          "end": 319.775
+        },
+        {
+          "text": "The",
+          "start": 319.938,
+          "end": 320.05
+        },
+        {
+          "text": "people",
+          "start": 320.05,
+          "end": 320.413
+        },
+        {
+          "text": "were",
+          "start": 320.413,
+          "end": 320.563
+        },
+        {
+          "text": "very",
+          "start": 320.563,
+          "end": 320.875
+        }
+      ]
+    },
+    {
+      "start": 320.875,
+      "end": 322.3,
+      "words": [
+        {
+          "text": "afraid",
+          "start": 320.875,
+          "end": 321.45
+        },
+        {
+          "text": "and",
+          "start": 321.45,
+          "end": 321.588
+        },
+        {
+          "text": "thought",
+          "start": 321.588,
+          "end": 321.825
+        },
+        {
+          "text": "there",
+          "start": 321.825,
+          "end": 321.938
+        },
+        {
+          "text": "was",
+          "start": 321.938,
+          "end": 322.1
+        },
+        {
+          "text": "no",
+          "start": 322.1,
+          "end": 322.3
+        }
+      ]
+    },
+    {
+      "start": 322.3,
+      "end": 324.475,
+      "words": [
+        {
+          "text": "way",
+          "start": 322.3,
+          "end": 322.525
+        },
+        {
+          "text": "out.",
+          "start": 322.525,
+          "end": 323.15
+        },
+        {
+          "text": "Moses",
+          "start": 323.3,
+          "end": 323.8
+        },
+        {
+          "text": "told",
+          "start": 323.8,
+          "end": 324.063
+        },
+        {
+          "text": "them",
+          "start": 324.063,
+          "end": 324.25
+        },
+        {
+          "text": "not",
+          "start": 324.25,
+          "end": 324.475
+        }
+      ]
+    },
+    {
+      "start": 324.475,
+      "end": 326.7,
+      "words": [
+        {
+          "text": "to",
+          "start": 324.475,
+          "end": 324.613
+        },
+        {
+          "text": "fear.",
+          "start": 324.613,
+          "end": 325.4
+        },
+        {
+          "text": "Then",
+          "start": 325.563,
+          "end": 325.838
+        },
+        {
+          "text": "God",
+          "start": 325.838,
+          "end": 326.25
+        },
+        {
+          "text": "told",
+          "start": 326.25,
+          "end": 326.513
+        },
+        {
+          "text": "him",
+          "start": 326.513,
+          "end": 326.7
+        }
+      ]
+    },
+    {
+      "start": 326.7,
+      "end": 328.175,
+      "words": [
+        {
+          "text": "to",
+          "start": 326.7,
+          "end": 326.825
+        },
+        {
+          "text": "raise",
+          "start": 326.825,
+          "end": 327.188
+        },
+        {
+          "text": "his",
+          "start": 327.188,
+          "end": 327.325
+        },
+        {
+          "text": "staff",
+          "start": 327.325,
+          "end": 327.763
+        },
+        {
+          "text": "toward",
+          "start": 327.763,
+          "end": 328.038
+        },
+        {
+          "text": "the",
+          "start": 328.038,
+          "end": 328.175
+        }
+      ]
+    },
+    {
+      "start": 328.175,
+      "end": 328.925,
+      "words": [
+        {
+          "text": "sea.",
+          "start": 328.175,
+          "end": 328.925
+        }
+      ]
+    },
+    {
+      "start": 329.9,
+      "end": 331.5,
+      "words": [
+        {
+          "text": "A",
+          "start": 329.9,
+          "end": 329.988
+        },
+        {
+          "text": "strong",
+          "start": 329.988,
+          "end": 330.488
+        },
+        {
+          "text": "wind",
+          "start": 330.488,
+          "end": 330.888
+        },
+        {
+          "text": "blew",
+          "start": 330.888,
+          "end": 331.188
+        },
+        {
+          "text": "through",
+          "start": 331.188,
+          "end": 331.4
+        },
+        {
+          "text": "the",
+          "start": 331.4,
+          "end": 331.5
+        }
+      ]
+    },
+    {
+      "start": 331.5,
+      "end": 334.175,
+      "words": [
+        {
+          "text": "night,",
+          "start": 331.5,
+          "end": 332.075
+        },
+        {
+          "text": "and",
+          "start": 332.175,
+          "end": 332.288
+        },
+        {
+          "text": "the",
+          "start": 332.288,
+          "end": 332.388
+        },
+        {
+          "text": "waters",
+          "start": 332.388,
+          "end": 332.938
+        },
+        {
+          "text": "moved",
+          "start": 332.938,
+          "end": 333.25
+        },
+        {
+          "text": "apart.",
+          "start": 333.25,
+          "end": 334.175
+        }
+      ]
+    },
+    {
+      "start": 334.35,
+      "end": 336.225,
+      "words": [
+        {
+          "text": "A",
+          "start": 334.35,
+          "end": 334.488
+        },
+        {
+          "text": "path",
+          "start": 334.488,
+          "end": 334.863
+        },
+        {
+          "text": "of",
+          "start": 334.863,
+          "end": 334.988
+        },
+        {
+          "text": "dry",
+          "start": 334.988,
+          "end": 335.388
+        },
+        {
+          "text": "ground",
+          "start": 335.388,
+          "end": 335.825
+        },
+        {
+          "text": "appeared",
+          "start": 335.825,
+          "end": 336.225
+        }
+      ]
+    },
+    {
+      "start": 336.225,
+      "end": 338.063,
+      "words": [
+        {
+          "text": "through",
+          "start": 336.225,
+          "end": 336.425
+        },
+        {
+          "text": "the",
+          "start": 336.425,
+          "end": 336.575
+        },
+        {
+          "text": "sea,",
+          "start": 336.575,
+          "end": 337.125
+        },
+        {
+          "text": "with",
+          "start": 337.25,
+          "end": 337.438
+        },
+        {
+          "text": "water",
+          "start": 337.438,
+          "end": 337.85
+        },
+        {
+          "text": "on",
+          "start": 337.85,
+          "end": 338.063
+        }
+      ]
+    },
+    {
+      "start": 338.063,
+      "end": 340.3,
+      "words": [
+        {
+          "text": "both",
+          "start": 338.063,
+          "end": 338.363
+        },
+        {
+          "text": "sides.",
+          "start": 338.363,
+          "end": 339.275
+        },
+        {
+          "text": "The",
+          "start": 339.438,
+          "end": 339.55
+        },
+        {
+          "text": "people",
+          "start": 339.55,
+          "end": 339.938
+        },
+        {
+          "text": "saw",
+          "start": 339.938,
+          "end": 340.175
+        },
+        {
+          "text": "a",
+          "start": 340.175,
+          "end": 340.3
+        }
+      ]
+    },
+    {
+      "start": 340.3,
+      "end": 342.25,
+      "words": [
+        {
+          "text": "safe",
+          "start": 340.3,
+          "end": 340.663
+        },
+        {
+          "text": "way",
+          "start": 340.663,
+          "end": 341.025
+        },
+        {
+          "text": "and",
+          "start": 341.025,
+          "end": 341.138
+        },
+        {
+          "text": "began",
+          "start": 341.138,
+          "end": 341.45
+        },
+        {
+          "text": "to",
+          "start": 341.45,
+          "end": 341.575
+        },
+        {
+          "text": "cross,",
+          "start": 341.575,
+          "end": 342.25
+        }
+      ]
+    },
+    {
+      "start": 342.35,
+      "end": 344.625,
+      "words": [
+        {
+          "text": "while",
+          "start": 342.35,
+          "end": 342.538
+        },
+        {
+          "text": "the",
+          "start": 342.538,
+          "end": 342.638
+        },
+        {
+          "text": "cloud",
+          "start": 342.638,
+          "end": 343.075
+        },
+        {
+          "text": "protected",
+          "start": 343.075,
+          "end": 343.563
+        },
+        {
+          "text": "the",
+          "start": 343.563,
+          "end": 343.65
+        },
+        {
+          "text": "families.",
+          "start": 343.65,
+          "end": 344.625
+        }
+      ]
+    },
+    {
+      "start": 345.575,
+      "end": 347.8,
+      "words": [
+        {
+          "text": "The",
+          "start": 345.575,
+          "end": 345.7
+        },
+        {
+          "text": "Israelite",
+          "start": 345.7,
+          "end": 346.338
+        },
+        {
+          "text": "families",
+          "start": 346.338,
+          "end": 346.938
+        },
+        {
+          "text": "crossed",
+          "start": 346.938,
+          "end": 347.325
+        },
+        {
+          "text": "the",
+          "start": 347.325,
+          "end": 347.475
+        },
+        {
+          "text": "sea",
+          "start": 347.475,
+          "end": 347.8
+        }
+      ]
+    },
+    {
+      "start": 347.8,
+      "end": 349.913,
+      "words": [
+        {
+          "text": "on",
+          "start": 347.8,
+          "end": 348.0
+        },
+        {
+          "text": "dry",
+          "start": 348.0,
+          "end": 348.325
+        },
+        {
+          "text": "ground,",
+          "start": 348.325,
+          "end": 349.075
+        },
+        {
+          "text": "with",
+          "start": 349.175,
+          "end": 349.363
+        },
+        {
+          "text": "walls",
+          "start": 349.363,
+          "end": 349.788
+        },
+        {
+          "text": "of",
+          "start": 349.788,
+          "end": 349.913
+        }
+      ]
+    },
+    {
+      "start": 349.913,
+      "end": 352.4,
+      "words": [
+        {
+          "text": "water",
+          "start": 349.913,
+          "end": 350.3
+        },
+        {
+          "text": "on",
+          "start": 350.3,
+          "end": 350.5
+        },
+        {
+          "text": "both",
+          "start": 350.5,
+          "end": 350.788
+        },
+        {
+          "text": "sides.",
+          "start": 350.788,
+          "end": 351.725
+        },
+        {
+          "text": "They",
+          "start": 351.888,
+          "end": 352.088
+        },
+        {
+          "text": "walked",
+          "start": 352.088,
+          "end": 352.4
+        }
+      ]
+    },
+    {
+      "start": 352.4,
+      "end": 354.538,
+      "words": [
+        {
+          "text": "together",
+          "start": 352.4,
+          "end": 352.825
+        },
+        {
+          "text": "through",
+          "start": 352.825,
+          "end": 353.013
+        },
+        {
+          "text": "the",
+          "start": 353.013,
+          "end": 353.1
+        },
+        {
+          "text": "passage",
+          "start": 353.1,
+          "end": 353.825
+        },
+        {
+          "text": "as",
+          "start": 353.825,
+          "end": 354.0
+        },
+        {
+          "text": "Egyptian",
+          "start": 354.0,
+          "end": 354.538
+        }
+      ]
+    },
+    {
+      "start": 354.538,
+      "end": 356.2,
+      "words": [
+        {
+          "text": "chariots",
+          "start": 354.538,
+          "end": 355.05
+        },
+        {
+          "text": "tried",
+          "start": 355.05,
+          "end": 355.313
+        },
+        {
+          "text": "to",
+          "start": 355.313,
+          "end": 355.4
+        },
+        {
+          "text": "follow.",
+          "start": 355.4,
+          "end": 356.2
+        }
+      ]
+    },
+    {
+      "start": 357.175,
+      "end": 358.775,
+      "words": [
+        {
+          "text": "Little",
+          "start": 357.175,
+          "end": 357.425
+        },
+        {
+          "text": "by",
+          "start": 357.425,
+          "end": 357.625
+        },
+        {
+          "text": "little,",
+          "start": 357.625,
+          "end": 358.0
+        },
+        {
+          "text": "all",
+          "start": 358.075,
+          "end": 358.313
+        },
+        {
+          "text": "the",
+          "start": 358.313,
+          "end": 358.4
+        },
+        {
+          "text": "people",
+          "start": 358.4,
+          "end": 358.775
+        }
+      ]
+    },
+    {
+      "start": 358.775,
+      "end": 360.663,
+      "words": [
+        {
+          "text": "reached",
+          "start": 358.775,
+          "end": 359.075
+        },
+        {
+          "text": "the",
+          "start": 359.075,
+          "end": 359.163
+        },
+        {
+          "text": "other",
+          "start": 359.163,
+          "end": 359.463
+        },
+        {
+          "text": "shore.",
+          "start": 359.463,
+          "end": 360.275
+        },
+        {
+          "text": "When",
+          "start": 360.425,
+          "end": 360.563
+        },
+        {
+          "text": "the",
+          "start": 360.563,
+          "end": 360.663
+        }
+      ]
+    },
+    {
+      "start": 360.663,
+      "end": 363.375,
+      "words": [
+        {
+          "text": "families",
+          "start": 360.663,
+          "end": 361.225
+        },
+        {
+          "text": "were",
+          "start": 361.225,
+          "end": 361.4
+        },
+        {
+          "text": "safe,",
+          "start": 361.4,
+          "end": 362.0
+        },
+        {
+          "text": "the",
+          "start": 362.1,
+          "end": 362.238
+        },
+        {
+          "text": "waters",
+          "start": 362.238,
+          "end": 362.7
+        },
+        {
+          "text": "returned",
+          "start": 362.7,
+          "end": 363.375
+        }
+      ]
+    },
+    {
+      "start": 363.375,
+      "end": 364.738,
+      "words": [
+        {
+          "text": "and",
+          "start": 363.375,
+          "end": 363.513
+        },
+        {
+          "text": "covered",
+          "start": 363.513,
+          "end": 363.838
+        },
+        {
+          "text": "the",
+          "start": 363.838,
+          "end": 363.938
+        },
+        {
+          "text": "chariots",
+          "start": 363.938,
+          "end": 364.5
+        },
+        {
+          "text": "that",
+          "start": 364.5,
+          "end": 364.613
+        },
+        {
+          "text": "were",
+          "start": 364.613,
+          "end": 364.738
+        }
+      ]
+    },
+    {
+      "start": 364.738,
+      "end": 367.163,
+      "words": [
+        {
+          "text": "chasing",
+          "start": 364.738,
+          "end": 365.175
+        },
+        {
+          "text": "them.",
+          "start": 365.175,
+          "end": 365.9
+        },
+        {
+          "text": "After",
+          "start": 366.088,
+          "end": 366.4
+        },
+        {
+          "text": "a",
+          "start": 366.4,
+          "end": 366.513
+        },
+        {
+          "text": "long",
+          "start": 366.513,
+          "end": 366.9
+        },
+        {
+          "text": "time",
+          "start": 366.9,
+          "end": 367.163
+        }
+      ]
+    },
+    {
+      "start": 367.163,
+      "end": 369.575,
+      "words": [
+        {
+          "text": "of",
+          "start": 367.163,
+          "end": 367.238
+        },
+        {
+          "text": "oppression,",
+          "start": 367.238,
+          "end": 367.85
+        },
+        {
+          "text": "the",
+          "start": 367.925,
+          "end": 368.088
+        },
+        {
+          "text": "Israelites",
+          "start": 368.088,
+          "end": 368.775
+        },
+        {
+          "text": "were",
+          "start": 368.775,
+          "end": 368.95
+        },
+        {
+          "text": "free,",
+          "start": 368.95,
+          "end": 369.575
+        }
+      ]
+    },
+    {
+      "start": 369.7,
+      "end": 371.325,
+      "words": [
+        {
+          "text": "and",
+          "start": 369.7,
+          "end": 369.813
+        },
+        {
+          "text": "a",
+          "start": 369.813,
+          "end": 369.913
+        },
+        {
+          "text": "new",
+          "start": 369.913,
+          "end": 370.163
+        },
+        {
+          "text": "road",
+          "start": 370.163,
+          "end": 370.575
+        },
+        {
+          "text": "opened",
+          "start": 370.575,
+          "end": 370.925
+        },
+        {
+          "text": "before",
+          "start": 370.925,
+          "end": 371.325
+        }
+      ]
+    },
+    {
+      "start": 371.325,
+      "end": 373.2,
+      "words": [
+        {
+          "text": "them,",
+          "start": 371.325,
+          "end": 371.7
+        },
+        {
+          "text": "far",
+          "start": 371.813,
+          "end": 372.15
+        },
+        {
+          "text": "from",
+          "start": 372.15,
+          "end": 372.363
+        },
+        {
+          "text": "Egypt.",
+          "start": 372.363,
+          "end": 373.2
+        }
+      ]
+    },
+    {
+      "start": 374.125,
+      "end": 375.5,
+      "words": [
+        {
+          "text": "If",
+          "start": 374.125,
+          "end": 374.275
+        },
+        {
+          "text": "you",
+          "start": 374.275,
+          "end": 374.425
+        },
+        {
+          "text": "enjoyed",
+          "start": 374.425,
+          "end": 374.9
+        },
+        {
+          "text": "this",
+          "start": 374.9,
+          "end": 375.075
+        },
+        {
+          "text": "story",
+          "start": 375.075,
+          "end": 375.413
+        },
+        {
+          "text": "of",
+          "start": 375.413,
+          "end": 375.5
+        }
+      ]
+    },
+    {
+      "start": 375.5,
+      "end": 377.475,
+      "words": [
+        {
+          "text": "Moses,",
+          "start": 375.5,
+          "end": 376.15
+        },
+        {
+          "text": "please",
+          "start": 376.263,
+          "end": 376.613
+        },
+        {
+          "text": "like",
+          "start": 376.613,
+          "end": 376.813
+        },
+        {
+          "text": "the",
+          "start": 376.813,
+          "end": 376.9
+        },
+        {
+          "text": "video",
+          "start": 376.9,
+          "end": 377.35
+        },
+        {
+          "text": "and",
+          "start": 377.35,
+          "end": 377.475
+        }
+      ]
+    },
+    {
+      "start": 377.475,
+      "end": 379.45,
+      "words": [
+        {
+          "text": "subscribe",
+          "start": 377.475,
+          "end": 378.1
+        },
+        {
+          "text": "to",
+          "start": 378.1,
+          "end": 378.238
+        },
+        {
+          "text": "Caeli",
+          "start": 378.238,
+          "end": 378.663
+        },
+        {
+          "text": "Kids",
+          "start": 378.663,
+          "end": 379.1
+        },
+        {
+          "text": "for",
+          "start": 379.1,
+          "end": 379.225
+        },
+        {
+          "text": "more",
+          "start": 379.225,
+          "end": 379.45
+        }
+      ]
+    },
+    {
+      "start": 379.45,
+      "end": 382.35,
+      "words": [
+        {
+          "text": "Bible",
+          "start": 379.45,
+          "end": 379.85
+        },
+        {
+          "text": "stories.",
+          "start": 379.85,
+          "end": 380.825
+        },
+        {
+          "text": "Thanks",
+          "start": 381.0,
+          "end": 381.3
+        },
+        {
+          "text": "for",
+          "start": 381.3,
+          "end": 381.438
+        },
+        {
+          "text": "joining",
+          "start": 381.438,
+          "end": 381.8
+        },
+        {
+          "text": "us.",
+          "start": 381.8,
+          "end": 382.35
+        }
+      ]
+    },
+    {
+      "start": 382.5,
+      "end": 383.875,
+      "words": [
+        {
+          "text": "See",
+          "start": 382.5,
+          "end": 382.725
+        },
+        {
+          "text": "you",
+          "start": 382.725,
+          "end": 382.85
+        },
+        {
+          "text": "next",
+          "start": 382.85,
+          "end": 383.15
+        },
+        {
+          "text": "time!",
+          "start": 383.15,
+          "end": 383.875
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 target/
 node_modules/
+.venv/
+.model-cache/
 bin/out
 .DS_Store
 out*.mp4

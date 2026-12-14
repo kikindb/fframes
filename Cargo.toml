@@ -78,6 +78,7 @@ members = [
     "examples/david-y-goliath-en",
     "examples/baby-moses-story",
     "examples/baby-moses-story-tiktok",
+    "examples/moses-exodus-story",
 ]
 
 [workspace.lints.rust]
