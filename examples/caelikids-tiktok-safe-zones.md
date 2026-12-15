@@ -7,7 +7,11 @@ Use these layout bounds for Caeli Kids organic TikTok videos in a 1080 × 1920, 
 - **Opening hook and scene titles:** keep below the top navigation, roughly `y=350..650`. Place the opening hook in available negative space and away from faces. For the David story, its right-side sky area is clear, so the hook uses `x=430..1040`, `y=350..620`.
 - **Karaoke captions:** use a compact, centered panel around `x=42..902`, `y=1140..1390`. This avoids the right action rail and leaves room above the username, description, and audio information near the bottom.
 - **Other important text:** keep within the central safe area (`x=42..902`, `y=350..1390`) and inspect the full-screen preview. Do not place key text at the extreme top, bottom, or right edge.
-- **End cards:** keep their message and buttons within the central safe area, clear of faces and any captions. End shortly after the localized spoken invitation.
+- **Ending:** keep the emotional payoff and any text within the central safe area, clear of faces and captions. End shortly after the narration. Avoid engagement requests.
+
+## Persistent brand layer
+
+For Las Posadas, the requested circular logo is a separate layer at 80% opacity, centered at the bottom (x=455..625, y=1700..1870). Its exterior is transparent. This placement falls outside the calibrated central safe area and may be covered by TikTok's interface. Check the on-device preview. Keep cover branding within the centered 4:3 profile crop.
 
 ## Caption checks
 

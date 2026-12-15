@@ -1,0 +1,1155 @@
+{
+  "cues": [
+    {
+      "start": 0.275,
+      "end": 2.125,
+      "words": [
+        {
+          "text": "¿Por",
+          "start": 0.275,
+          "end": 0.425
+        },
+        {
+          "text": "qué",
+          "start": 0.45,
+          "end": 0.6
+        },
+        {
+          "text": "María",
+          "start": 0.675,
+          "end": 1.05
+        },
+        {
+          "text": "y",
+          "start": 1.1,
+          "end": 1.15
+        },
+        {
+          "text": "José",
+          "start": 1.225,
+          "end": 1.625
+        },
+        {
+          "text": "tocaban",
+          "start": 1.675,
+          "end": 2.125
+        }
+      ]
+    },
+    {
+      "start": 2.175,
+      "end": 3.25,
+      "words": [
+        {
+          "text": "tantas",
+          "start": 2.175,
+          "end": 2.575
+        },
+        {
+          "text": "puertas?",
+          "start": 2.625,
+          "end": 3.25
+        }
+      ]
+    },
+    {
+      "start": 3.845,
+      "end": 5.67,
+      "words": [
+        {
+          "text": "Viajaban",
+          "start": 3.845,
+          "end": 4.32
+        },
+        {
+          "text": "a",
+          "start": 4.37,
+          "end": 4.395
+        },
+        {
+          "text": "Belén,",
+          "start": 4.42,
+          "end": 4.92
+        },
+        {
+          "text": "bajo",
+          "start": 5.02,
+          "end": 5.195
+        },
+        {
+          "text": "un",
+          "start": 5.245,
+          "end": 5.345
+        },
+        {
+          "text": "cielo",
+          "start": 5.395,
+          "end": 5.67
+        }
+      ]
+    },
+    {
+      "start": 5.72,
+      "end": 6.745,
+      "words": [
+        {
+          "text": "lleno",
+          "start": 5.72,
+          "end": 5.97
+        },
+        {
+          "text": "de",
+          "start": 5.995,
+          "end": 6.045
+        },
+        {
+          "text": "estrellas.",
+          "start": 6.07,
+          "end": 6.745
+        }
+      ]
+    },
+    {
+      "start": 7.415,
+      "end": 9.84,
+      "words": [
+        {
+          "text": "María",
+          "start": 7.415,
+          "end": 7.715
+        },
+        {
+          "text": "esperaba",
+          "start": 7.765,
+          "end": 8.24
+        },
+        {
+          "text": "a",
+          "start": 8.29,
+          "end": 8.315
+        },
+        {
+          "text": "Jesús",
+          "start": 8.365,
+          "end": 9.065
+        },
+        {
+          "text": "y",
+          "start": 9.14,
+          "end": 9.165
+        },
+        {
+          "text": "necesitaba",
+          "start": 9.19,
+          "end": 9.84
+        }
+      ]
+    },
+    {
+      "start": 9.89,
+      "end": 11.315,
+      "words": [
+        {
+          "text": "un",
+          "start": 9.89,
+          "end": 9.965
+        },
+        {
+          "text": "lugar",
+          "start": 9.99,
+          "end": 10.34
+        },
+        {
+          "text": "para",
+          "start": 10.39,
+          "end": 10.54
+        },
+        {
+          "text": "descansar.",
+          "start": 10.565,
+          "end": 11.315
+        }
+      ]
+    },
+    {
+      "start": 11.985,
+      "end": 13.785,
+      "words": [
+        {
+          "text": "La",
+          "start": 11.985,
+          "end": 12.06
+        },
+        {
+          "text": "Biblia",
+          "start": 12.085,
+          "end": 12.41
+        },
+        {
+          "text": "cuenta",
+          "start": 12.46,
+          "end": 12.81
+        },
+        {
+          "text": "que",
+          "start": 12.86,
+          "end": 12.96
+        },
+        {
+          "text": "Jesús",
+          "start": 13.01,
+          "end": 13.385
+        },
+        {
+          "text": "nació",
+          "start": 13.435,
+          "end": 13.785
+        }
+      ]
+    },
+    {
+      "start": 13.835,
+      "end": 15.91,
+      "words": [
+        {
+          "text": "en",
+          "start": 13.835,
+          "end": 13.91
+        },
+        {
+          "text": "Belén.",
+          "start": 13.96,
+          "end": 14.635
+        },
+        {
+          "text": "Las",
+          "start": 14.785,
+          "end": 14.935
+        },
+        {
+          "text": "Posadas",
+          "start": 14.985,
+          "end": 15.535
+        },
+        {
+          "text": "es",
+          "start": 15.61,
+          "end": 15.71
+        },
+        {
+          "text": "una",
+          "start": 15.76,
+          "end": 15.91
+        }
+      ]
+    },
+    {
+      "start": 15.935,
+      "end": 18.56,
+      "words": [
+        {
+          "text": "tradición",
+          "start": 15.935,
+          "end": 16.485
+        },
+        {
+          "text": "posterior",
+          "start": 16.535,
+          "end": 17.185
+        },
+        {
+          "text": "que",
+          "start": 17.235,
+          "end": 17.335
+        },
+        {
+          "text": "recuerda",
+          "start": 17.385,
+          "end": 17.835
+        },
+        {
+          "text": "ese",
+          "start": 17.885,
+          "end": 18.06
+        },
+        {
+          "text": "viaje.",
+          "start": 18.11,
+          "end": 18.56
+        }
+      ]
+    },
+    {
+      "start": 19.255,
+      "end": 21.455,
+      "words": [
+        {
+          "text": "En",
+          "start": 19.255,
+          "end": 19.33
+        },
+        {
+          "text": "México,",
+          "start": 19.38,
+          "end": 19.855
+        },
+        {
+          "text": "del",
+          "start": 19.905,
+          "end": 20.03
+        },
+        {
+          "text": "dieciséis",
+          "start": 20.055,
+          "end": 20.655
+        },
+        {
+          "text": "al",
+          "start": 20.705,
+          "end": 20.78
+        },
+        {
+          "text": "veinticuatro",
+          "start": 20.805,
+          "end": 21.455
+        }
+      ]
+    },
+    {
+      "start": 21.48,
+      "end": 24.155,
+      "words": [
+        {
+          "text": "de",
+          "start": 21.48,
+          "end": 21.53
+        },
+        {
+          "text": "diciembre,",
+          "start": 21.555,
+          "end": 22.355
+        },
+        {
+          "text": "las",
+          "start": 22.48,
+          "end": 22.63
+        },
+        {
+          "text": "familias",
+          "start": 22.68,
+          "end": 23.155
+        },
+        {
+          "text": "caminan",
+          "start": 23.205,
+          "end": 23.63
+        },
+        {
+          "text": "juntas",
+          "start": 23.705,
+          "end": 24.155
+        }
+      ]
+    },
+    {
+      "start": 24.205,
+      "end": 25.13,
+      "words": [
+        {
+          "text": "con",
+          "start": 24.205,
+          "end": 24.355
+        },
+        {
+          "text": "farolitos.",
+          "start": 24.405,
+          "end": 25.13
+        }
+      ]
+    },
+    {
+      "start": 25.8,
+      "end": 27.675,
+      "words": [
+        {
+          "text": "Son",
+          "start": 25.8,
+          "end": 25.975
+        },
+        {
+          "text": "nueve",
+          "start": 26.025,
+          "end": 26.325
+        },
+        {
+          "text": "noches",
+          "start": 26.375,
+          "end": 26.675
+        },
+        {
+          "text": "de",
+          "start": 26.7,
+          "end": 26.75
+        },
+        {
+          "text": "preparación",
+          "start": 26.8,
+          "end": 27.475
+        },
+        {
+          "text": "para",
+          "start": 27.525,
+          "end": 27.675
+        }
+      ]
+    },
+    {
+      "start": 27.7,
+      "end": 30.2,
+      "words": [
+        {
+          "text": "Navidad.",
+          "start": 27.7,
+          "end": 28.4
+        },
+        {
+          "text": "Cada",
+          "start": 28.55,
+          "end": 28.825
+        },
+        {
+          "text": "luz",
+          "start": 28.875,
+          "end": 29.15
+        },
+        {
+          "text": "recuerda",
+          "start": 29.2,
+          "end": 29.65
+        },
+        {
+          "text": "el",
+          "start": 29.675,
+          "end": 29.75
+        },
+        {
+          "text": "camino",
+          "start": 29.8,
+          "end": 30.2
+        }
+      ]
+    },
+    {
+      "start": 30.225,
+      "end": 31.35,
+      "words": [
+        {
+          "text": "de",
+          "start": 30.225,
+          "end": 30.3
+        },
+        {
+          "text": "María",
+          "start": 30.35,
+          "end": 30.75
+        },
+        {
+          "text": "y",
+          "start": 30.8,
+          "end": 30.85
+        },
+        {
+          "text": "José.",
+          "start": 30.9,
+          "end": 31.35
+        }
+      ]
+    },
+    {
+      "start": 32.045,
+      "end": 33.895,
+      "words": [
+        {
+          "text": "Afuera",
+          "start": 32.045,
+          "end": 32.37
+        },
+        {
+          "text": "de",
+          "start": 32.395,
+          "end": 32.445
+        },
+        {
+          "text": "una",
+          "start": 32.495,
+          "end": 32.62
+        },
+        {
+          "text": "casa,",
+          "start": 32.67,
+          "end": 33.145
+        },
+        {
+          "text": "cantan",
+          "start": 33.245,
+          "end": 33.67
+        },
+        {
+          "text": "para",
+          "start": 33.72,
+          "end": 33.895
+        }
+      ]
+    },
+    {
+      "start": 33.945,
+      "end": 36.295,
+      "words": [
+        {
+          "text": "pedir",
+          "start": 33.945,
+          "end": 34.245
+        },
+        {
+          "text": "posada,",
+          "start": 34.295,
+          "end": 34.82
+        },
+        {
+          "text": "un",
+          "start": 34.945,
+          "end": 35.02
+        },
+        {
+          "text": "lugar",
+          "start": 35.045,
+          "end": 35.37
+        },
+        {
+          "text": "donde",
+          "start": 35.395,
+          "end": 35.645
+        },
+        {
+          "text": "quedarse.",
+          "start": 35.695,
+          "end": 36.295
+        }
+      ]
+    },
+    {
+      "start": 36.965,
+      "end": 39.89,
+      "words": [
+        {
+          "text": "Desde",
+          "start": 36.965,
+          "end": 37.19
+        },
+        {
+          "text": "adentro,",
+          "start": 37.24,
+          "end": 37.715
+        },
+        {
+          "text": "otra",
+          "start": 37.84,
+          "end": 38.04
+        },
+        {
+          "text": "familia",
+          "start": 38.09,
+          "end": 38.49
+        },
+        {
+          "text": "responde",
+          "start": 38.54,
+          "end": 39.04
+        },
+        {
+          "text": "cantando.",
+          "start": 39.09,
+          "end": 39.89
+        }
+      ]
+    },
+    {
+      "start": 40.04,
+      "end": 41.59,
+      "words": [
+        {
+          "text": "Así",
+          "start": 40.04,
+          "end": 40.29
+        },
+        {
+          "text": "se",
+          "start": 40.34,
+          "end": 40.44
+        },
+        {
+          "text": "turnan",
+          "start": 40.49,
+          "end": 40.84
+        },
+        {
+          "text": "las",
+          "start": 40.865,
+          "end": 41.015
+        },
+        {
+          "text": "voces.",
+          "start": 41.065,
+          "end": 41.59
+        }
+      ]
+    },
+    {
+      "start": 42.31,
+      "end": 43.335,
+      "words": [
+        {
+          "text": "¡Y",
+          "start": 42.31,
+          "end": 42.36
+        },
+        {
+          "text": "por",
+          "start": 42.41,
+          "end": 42.585
+        },
+        {
+          "text": "fin",
+          "start": 42.635,
+          "end": 42.885
+        },
+        {
+          "text": "se",
+          "start": 42.935,
+          "end": 42.985
+        },
+        {
+          "text": "abre",
+          "start": 43.06,
+          "end": 43.185
+        },
+        {
+          "text": "la",
+          "start": 43.235,
+          "end": 43.335
+        }
+      ]
+    },
+    {
+      "start": 43.385,
+      "end": 45.76,
+      "words": [
+        {
+          "text": "puerta!",
+          "start": 43.385,
+          "end": 43.985
+        },
+        {
+          "text": "Una",
+          "start": 44.135,
+          "end": 44.285
+        },
+        {
+          "text": "luz",
+          "start": 44.31,
+          "end": 44.585
+        },
+        {
+          "text": "cálida",
+          "start": 44.635,
+          "end": 44.935
+        },
+        {
+          "text": "los",
+          "start": 44.985,
+          "end": 45.11
+        },
+        {
+          "text": "recibe.",
+          "start": 45.16,
+          "end": 45.76
+        }
+      ]
+    },
+    {
+      "start": 46.33,
+      "end": 48.805,
+      "words": [
+        {
+          "text": "Todos",
+          "start": 46.33,
+          "end": 46.63
+        },
+        {
+          "text": "comparten",
+          "start": 46.68,
+          "end": 47.28
+        },
+        {
+          "text": "ponche",
+          "start": 47.355,
+          "end": 47.78
+        },
+        {
+          "text": "y",
+          "start": 47.83,
+          "end": 47.88
+        },
+        {
+          "text": "fruta",
+          "start": 47.955,
+          "end": 48.405
+        },
+        {
+          "text": "junto",
+          "start": 48.505,
+          "end": 48.805
+        }
+      ]
+    },
+    {
+      "start": 48.83,
+      "end": 50.155,
+      "words": [
+        {
+          "text": "a",
+          "start": 48.83,
+          "end": 48.855
+        },
+        {
+          "text": "una",
+          "start": 48.905,
+          "end": 49.03
+        },
+        {
+          "text": "piñata",
+          "start": 49.08,
+          "end": 49.505
+        },
+        {
+          "text": "de",
+          "start": 49.53,
+          "end": 49.58
+        },
+        {
+          "text": "estrella",
+          "start": 49.605,
+          "end": 50.055
+        },
+        {
+          "text": "de",
+          "start": 50.08,
+          "end": 50.155
+        }
+      ]
+    },
+    {
+      "start": 50.205,
+      "end": 51.055,
+      "words": [
+        {
+          "text": "siete",
+          "start": 50.205,
+          "end": 50.505
+        },
+        {
+          "text": "picos.",
+          "start": 50.58,
+          "end": 51.055
+        }
+      ]
+    },
+    {
+      "start": 51.725,
+      "end": 53.825,
+      "words": [
+        {
+          "text": "Un",
+          "start": 51.725,
+          "end": 51.8
+        },
+        {
+          "text": "adulto",
+          "start": 51.85,
+          "end": 52.25
+        },
+        {
+          "text": "sirve",
+          "start": 52.3,
+          "end": 52.6
+        },
+        {
+          "text": "el",
+          "start": 52.625,
+          "end": 52.725
+        },
+        {
+          "text": "ponche",
+          "start": 52.775,
+          "end": 53.125
+        },
+        {
+          "text": "caliente",
+          "start": 53.175,
+          "end": 53.825
+        }
+      ]
+    },
+    {
+      "start": 53.9,
+      "end": 55.05,
+      "words": [
+        {
+          "text": "en",
+          "start": 53.9,
+          "end": 53.975
+        },
+        {
+          "text": "una",
+          "start": 54.025,
+          "end": 54.175
+        },
+        {
+          "text": "taza",
+          "start": 54.225,
+          "end": 54.525
+        },
+        {
+          "text": "de",
+          "start": 54.55,
+          "end": 54.625
+        },
+        {
+          "text": "barro.",
+          "start": 54.65,
+          "end": 55.05
+        }
+      ]
+    },
+    {
+      "start": 55.745,
+      "end": 57.245,
+      "words": [
+        {
+          "text": "Un",
+          "start": 55.745,
+          "end": 55.82
+        },
+        {
+          "text": "niño",
+          "start": 55.87,
+          "end": 56.145
+        },
+        {
+          "text": "ve",
+          "start": 56.195,
+          "end": 56.345
+        },
+        {
+          "text": "a",
+          "start": 56.395,
+          "end": 56.42
+        },
+        {
+          "text": "alguien",
+          "start": 56.495,
+          "end": 56.77
+        },
+        {
+          "text": "afuera",
+          "start": 56.82,
+          "end": 57.245
+        }
+      ]
+    },
+    {
+      "start": 57.295,
+      "end": 58.82,
+      "words": [
+        {
+          "text": "y",
+          "start": 57.295,
+          "end": 57.32
+        },
+        {
+          "text": "le",
+          "start": 57.345,
+          "end": 57.445
+        },
+        {
+          "text": "sonríe.",
+          "start": 57.495,
+          "end": 58.22
+        },
+        {
+          "text": "Le",
+          "start": 58.37,
+          "end": 58.47
+        },
+        {
+          "text": "hace",
+          "start": 58.545,
+          "end": 58.72
+        },
+        {
+          "text": "un",
+          "start": 58.77,
+          "end": 58.82
+        }
+      ]
+    },
+    {
+      "start": 58.845,
+      "end": 59.87,
+      "words": [
+        {
+          "text": "lugar",
+          "start": 58.845,
+          "end": 59.17
+        },
+        {
+          "text": "a",
+          "start": 59.22,
+          "end": 59.27
+        },
+        {
+          "text": "su",
+          "start": 59.32,
+          "end": 59.445
+        },
+        {
+          "text": "lado.",
+          "start": 59.495,
+          "end": 59.87
+        }
+      ]
+    },
+    {
+      "start": 60.565,
+      "end": 62.815,
+      "words": [
+        {
+          "text": "Así",
+          "start": 60.565,
+          "end": 60.89
+        },
+        {
+          "text": "nos",
+          "start": 60.94,
+          "end": 61.09
+        },
+        {
+          "text": "preparamos",
+          "start": 61.14,
+          "end": 61.79
+        },
+        {
+          "text": "con",
+          "start": 61.84,
+          "end": 61.965
+        },
+        {
+          "text": "alegría",
+          "start": 62.015,
+          "end": 62.59
+        },
+        {
+          "text": "para",
+          "start": 62.64,
+          "end": 62.815
+        }
+      ]
+    },
+    {
+      "start": 62.865,
+      "end": 64.715,
+      "words": [
+        {
+          "text": "celebrar",
+          "start": 62.865,
+          "end": 63.34
+        },
+        {
+          "text": "el",
+          "start": 63.39,
+          "end": 63.465
+        },
+        {
+          "text": "nacimiento",
+          "start": 63.515,
+          "end": 64.065
+        },
+        {
+          "text": "de",
+          "start": 64.09,
+          "end": 64.165
+        },
+        {
+          "text": "Jesús.",
+          "start": 64.215,
+          "end": 64.715
+        }
+      ]
+    },
+    {
+      "start": 65.36,
+      "end": 67.635,
+      "words": [
+        {
+          "text": "En",
+          "start": 65.36,
+          "end": 65.435
+        },
+        {
+          "text": "muchas",
+          "start": 65.485,
+          "end": 65.81
+        },
+        {
+          "text": "casas,",
+          "start": 65.86,
+          "end": 66.46
+        },
+        {
+          "text": "las",
+          "start": 66.56,
+          "end": 66.71
+        },
+        {
+          "text": "familias",
+          "start": 66.76,
+          "end": 67.21
+        },
+        {
+          "text": "rezan",
+          "start": 67.285,
+          "end": 67.635
+        }
+      ]
+    },
+    {
+      "start": 67.71,
+      "end": 69.41,
+      "words": [
+        {
+          "text": "juntas",
+          "start": 67.71,
+          "end": 68.135
+        },
+        {
+          "text": "junto",
+          "start": 68.21,
+          "end": 68.535
+        },
+        {
+          "text": "al",
+          "start": 68.56,
+          "end": 68.635
+        },
+        {
+          "text": "nacimiento.",
+          "start": 68.66,
+          "end": 69.41
+        }
+      ]
+    },
+    {
+      "start": 70.08,
+      "end": 72.03,
+      "words": [
+        {
+          "text": "Porque",
+          "start": 70.08,
+          "end": 70.355
+        },
+        {
+          "text": "cuando",
+          "start": 70.405,
+          "end": 70.655
+        },
+        {
+          "text": "abrimos",
+          "start": 70.705,
+          "end": 71.105
+        },
+        {
+          "text": "nuestro",
+          "start": 71.155,
+          "end": 71.48
+        },
+        {
+          "text": "corazón",
+          "start": 71.53,
+          "end": 71.98
+        },
+        {
+          "text": "a",
+          "start": 72.005,
+          "end": 72.03
+        }
+      ]
+    },
+    {
+      "start": 72.055,
+      "end": 74.03,
+      "words": [
+        {
+          "text": "los",
+          "start": 72.055,
+          "end": 72.18
+        },
+        {
+          "text": "demás,",
+          "start": 72.205,
+          "end": 72.805
+        },
+        {
+          "text": "también",
+          "start": 72.93,
+          "end": 73.28
+        },
+        {
+          "text": "le",
+          "start": 73.305,
+          "end": 73.355
+        },
+        {
+          "text": "hacemos",
+          "start": 73.405,
+          "end": 73.88
+        },
+        {
+          "text": "un",
+          "start": 73.955,
+          "end": 74.03
+        }
+      ]
+    },
+    {
+      "start": 74.08,
+      "end": 75.13,
+      "words": [
+        {
+          "text": "lugar",
+          "start": 74.08,
+          "end": 74.43
+        },
+        {
+          "text": "a",
+          "start": 74.48,
+          "end": 74.53
+        },
+        {
+          "text": "Jesús.",
+          "start": 74.58,
+          "end": 75.13
+        }
+      ]
+    }
+  ]
+}

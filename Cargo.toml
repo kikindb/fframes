@@ -61,6 +61,7 @@ members = [
     "examples/reyes-magos-story",
     "examples/reyes-magos-story-en",
     "examples/nacimiento-jesus",
+    "examples/las-posadas",
     "examples/nacimiento-jesus-en",
     "examples/angelito-de-mi-guarda",
     "examples/guardian-angel-prayer",

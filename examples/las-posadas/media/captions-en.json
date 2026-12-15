@@ -1,0 +1,1094 @@
+{
+  "cues": [
+    {
+      "start": 0.425,
+      "end": 2.013,
+      "words": [
+        {
+          "text": "Why",
+          "start": 0.425,
+          "end": 0.588
+        },
+        {
+          "text": "were",
+          "start": 0.588,
+          "end": 0.7
+        },
+        {
+          "text": "Mary",
+          "start": 0.7,
+          "end": 1.075
+        },
+        {
+          "text": "and",
+          "start": 1.075,
+          "end": 1.2
+        },
+        {
+          "text": "Joseph",
+          "start": 1.2,
+          "end": 1.65
+        },
+        {
+          "text": "knocking",
+          "start": 1.65,
+          "end": 2.013
+        }
+      ]
+    },
+    {
+      "start": 2.013,
+      "end": 3.025,
+      "words": [
+        {
+          "text": "on",
+          "start": 2.013,
+          "end": 2.175
+        },
+        {
+          "text": "doors?",
+          "start": 2.175,
+          "end": 3.025
+        }
+      ]
+    },
+    {
+      "start": 4.02,
+      "end": 5.857,
+      "words": [
+        {
+          "text": "They",
+          "start": 4.02,
+          "end": 4.17
+        },
+        {
+          "text": "traveled",
+          "start": 4.17,
+          "end": 4.62
+        },
+        {
+          "text": "toward",
+          "start": 4.62,
+          "end": 4.945
+        },
+        {
+          "text": "Bethlehem",
+          "start": 4.945,
+          "end": 5.595
+        },
+        {
+          "text": "under",
+          "start": 5.595,
+          "end": 5.783
+        },
+        {
+          "text": "a",
+          "start": 5.783,
+          "end": 5.857
+        }
+      ]
+    },
+    {
+      "start": 5.857,
+      "end": 7.495,
+      "words": [
+        {
+          "text": "sky",
+          "start": 5.857,
+          "end": 6.308
+        },
+        {
+          "text": "full",
+          "start": 6.308,
+          "end": 6.482
+        },
+        {
+          "text": "of",
+          "start": 6.482,
+          "end": 6.57
+        },
+        {
+          "text": "stars.",
+          "start": 6.57,
+          "end": 7.495
+        }
+      ]
+    },
+    {
+      "start": 8.54,
+      "end": 10.828,
+      "words": [
+        {
+          "text": "Mary",
+          "start": 8.54,
+          "end": 8.865
+        },
+        {
+          "text": "was",
+          "start": 8.865,
+          "end": 9.015
+        },
+        {
+          "text": "expecting",
+          "start": 9.015,
+          "end": 9.627
+        },
+        {
+          "text": "Jesus",
+          "start": 9.627,
+          "end": 10.415
+        },
+        {
+          "text": "and",
+          "start": 10.415,
+          "end": 10.565
+        },
+        {
+          "text": "needed",
+          "start": 10.565,
+          "end": 10.828
+        }
+      ]
+    },
+    {
+      "start": 10.828,
+      "end": 12.09,
+      "words": [
+        {
+          "text": "a",
+          "start": 10.828,
+          "end": 10.89
+        },
+        {
+          "text": "place",
+          "start": 10.89,
+          "end": 11.215
+        },
+        {
+          "text": "to",
+          "start": 11.215,
+          "end": 11.34
+        },
+        {
+          "text": "rest.",
+          "start": 11.34,
+          "end": 12.09
+        }
+      ]
+    },
+    {
+      "start": 13.085,
+      "end": 14.923,
+      "words": [
+        {
+          "text": "The",
+          "start": 13.085,
+          "end": 13.16
+        },
+        {
+          "text": "Bible",
+          "start": 13.16,
+          "end": 13.56
+        },
+        {
+          "text": "tells",
+          "start": 13.56,
+          "end": 13.873
+        },
+        {
+          "text": "us",
+          "start": 13.873,
+          "end": 14.235
+        },
+        {
+          "text": "Jesus",
+          "start": 14.235,
+          "end": 14.735
+        },
+        {
+          "text": "was",
+          "start": 14.735,
+          "end": 14.923
+        }
+      ]
+    },
+    {
+      "start": 14.923,
+      "end": 18.21,
+      "words": [
+        {
+          "text": "born",
+          "start": 14.923,
+          "end": 15.36
+        },
+        {
+          "text": "in",
+          "start": 15.36,
+          "end": 15.51
+        },
+        {
+          "text": "Bethlehem.",
+          "start": 15.51,
+          "end": 16.585
+        },
+        {
+          "text": "Las",
+          "start": 16.785,
+          "end": 17.11
+        },
+        {
+          "text": "Posadas",
+          "start": 17.11,
+          "end": 18.06
+        },
+        {
+          "text": "is",
+          "start": 18.06,
+          "end": 18.21
+        }
+      ]
+    },
+    {
+      "start": 18.21,
+      "end": 20.297,
+      "words": [
+        {
+          "text": "a",
+          "start": 18.21,
+          "end": 18.323
+        },
+        {
+          "text": "later",
+          "start": 18.323,
+          "end": 18.71
+        },
+        {
+          "text": "tradition",
+          "start": 18.71,
+          "end": 19.285
+        },
+        {
+          "text": "that",
+          "start": 19.285,
+          "end": 19.435
+        },
+        {
+          "text": "remembers",
+          "start": 19.435,
+          "end": 20.035
+        },
+        {
+          "text": "that",
+          "start": 20.035,
+          "end": 20.297
+        }
+      ]
+    },
+    {
+      "start": 20.297,
+      "end": 21.085,
+      "words": [
+        {
+          "text": "journey.",
+          "start": 20.297,
+          "end": 21.085
+        }
+      ]
+    },
+    {
+      "start": 22.08,
+      "end": 24.905,
+      "words": [
+        {
+          "text": "In",
+          "start": 22.08,
+          "end": 22.205
+        },
+        {
+          "text": "Mexico,",
+          "start": 22.205,
+          "end": 23.055
+        },
+        {
+          "text": "families",
+          "start": 23.242,
+          "end": 23.78
+        },
+        {
+          "text": "carry",
+          "start": 23.78,
+          "end": 24.105
+        },
+        {
+          "text": "little",
+          "start": 24.105,
+          "end": 24.355
+        },
+        {
+          "text": "lanterns",
+          "start": 24.355,
+          "end": 24.905
+        }
+      ]
+    },
+    {
+      "start": 24.905,
+      "end": 27.48,
+      "words": [
+        {
+          "text": "together",
+          "start": 24.905,
+          "end": 25.33
+        },
+        {
+          "text": "from",
+          "start": 25.33,
+          "end": 25.505
+        },
+        {
+          "text": "December",
+          "start": 25.505,
+          "end": 26.017
+        },
+        {
+          "text": "sixteenth",
+          "start": 26.017,
+          "end": 26.742
+        },
+        {
+          "text": "through",
+          "start": 26.742,
+          "end": 26.968
+        },
+        {
+          "text": "Christmas",
+          "start": 26.968,
+          "end": 27.48
+        }
+      ]
+    },
+    {
+      "start": 27.48,
+      "end": 28.18,
+      "words": [
+        {
+          "text": "Eve.",
+          "start": 27.48,
+          "end": 28.18
+        }
+      ]
+    },
+    {
+      "start": 29.175,
+      "end": 31.15,
+      "words": [
+        {
+          "text": "The",
+          "start": 29.175,
+          "end": 29.275
+        },
+        {
+          "text": "nine",
+          "start": 29.275,
+          "end": 29.575
+        },
+        {
+          "text": "nights",
+          "start": 29.575,
+          "end": 29.975
+        },
+        {
+          "text": "help",
+          "start": 29.975,
+          "end": 30.225
+        },
+        {
+          "text": "families",
+          "start": 30.225,
+          "end": 30.75
+        },
+        {
+          "text": "prepare",
+          "start": 30.75,
+          "end": 31.15
+        }
+      ]
+    },
+    {
+      "start": 31.15,
+      "end": 33.538,
+      "words": [
+        {
+          "text": "for",
+          "start": 31.15,
+          "end": 31.275
+        },
+        {
+          "text": "Christmas.",
+          "start": 31.275,
+          "end": 32.15
+        },
+        {
+          "text": "Each",
+          "start": 32.312,
+          "end": 32.625
+        },
+        {
+          "text": "light",
+          "start": 32.625,
+          "end": 32.925
+        },
+        {
+          "text": "recalls",
+          "start": 32.925,
+          "end": 33.425
+        },
+        {
+          "text": "the",
+          "start": 33.425,
+          "end": 33.538
+        }
+      ]
+    },
+    {
+      "start": 33.538,
+      "end": 34.325,
+      "words": [
+        {
+          "text": "journey.",
+          "start": 33.538,
+          "end": 34.325
+        }
+      ]
+    },
+    {
+      "start": 35.295,
+      "end": 36.97,
+      "words": [
+        {
+          "text": "Outside",
+          "start": 35.295,
+          "end": 35.683
+        },
+        {
+          "text": "a",
+          "start": 35.683,
+          "end": 35.745
+        },
+        {
+          "text": "home,",
+          "start": 35.745,
+          "end": 36.345
+        },
+        {
+          "text": "they",
+          "start": 36.445,
+          "end": 36.608
+        },
+        {
+          "text": "sing",
+          "start": 36.608,
+          "end": 36.845
+        },
+        {
+          "text": "to",
+          "start": 36.845,
+          "end": 36.97
+        }
+      ]
+    },
+    {
+      "start": 36.97,
+      "end": 38.545,
+      "words": [
+        {
+          "text": "ask",
+          "start": 36.97,
+          "end": 37.245
+        },
+        {
+          "text": "for",
+          "start": 37.245,
+          "end": 37.37
+        },
+        {
+          "text": "posada,",
+          "start": 37.37,
+          "end": 37.97
+        },
+        {
+          "text": "a",
+          "start": 38.045,
+          "end": 38.12
+        },
+        {
+          "text": "place",
+          "start": 38.12,
+          "end": 38.42
+        },
+        {
+          "text": "to",
+          "start": 38.42,
+          "end": 38.545
+        }
+      ]
+    },
+    {
+      "start": 38.545,
+      "end": 39.295,
+      "words": [
+        {
+          "text": "stay.",
+          "start": 38.545,
+          "end": 39.295
+        }
+      ]
+    },
+    {
+      "start": 40.29,
+      "end": 42.54,
+      "words": [
+        {
+          "text": "The",
+          "start": 40.29,
+          "end": 40.402
+        },
+        {
+          "text": "family",
+          "start": 40.402,
+          "end": 40.84
+        },
+        {
+          "text": "inside",
+          "start": 40.84,
+          "end": 41.352
+        },
+        {
+          "text": "sings",
+          "start": 41.352,
+          "end": 41.69
+        },
+        {
+          "text": "back.",
+          "start": 41.69,
+          "end": 42.315
+        },
+        {
+          "text": "The",
+          "start": 42.44,
+          "end": 42.54
+        }
+      ]
+    },
+    {
+      "start": 42.54,
+      "end": 44.115,
+      "words": [
+        {
+          "text": "two",
+          "start": 42.54,
+          "end": 42.74
+        },
+        {
+          "text": "groups",
+          "start": 42.74,
+          "end": 43.065
+        },
+        {
+          "text": "take",
+          "start": 43.065,
+          "end": 43.29
+        },
+        {
+          "text": "turns.",
+          "start": 43.29,
+          "end": 44.115
+        }
+      ]
+    },
+    {
+      "start": 45.11,
+      "end": 47.41,
+      "words": [
+        {
+          "text": "At",
+          "start": 45.11,
+          "end": 45.26
+        },
+        {
+          "text": "last,",
+          "start": 45.26,
+          "end": 45.71
+        },
+        {
+          "text": "the",
+          "start": 45.785,
+          "end": 45.885
+        },
+        {
+          "text": "door",
+          "start": 45.885,
+          "end": 46.11
+        },
+        {
+          "text": "opens!",
+          "start": 46.11,
+          "end": 46.885
+        },
+        {
+          "text": "Warm",
+          "start": 47.06,
+          "end": 47.41
+        }
+      ]
+    },
+    {
+      "start": 47.41,
+      "end": 49.26,
+      "words": [
+        {
+          "text": "light",
+          "start": 47.41,
+          "end": 47.71
+        },
+        {
+          "text": "welcomes",
+          "start": 47.71,
+          "end": 48.185
+        },
+        {
+          "text": "everyone",
+          "start": 48.185,
+          "end": 48.635
+        },
+        {
+          "text": "in.",
+          "start": 48.635,
+          "end": 49.26
+        }
+      ]
+    },
+    {
+      "start": 50.255,
+      "end": 52.218,
+      "words": [
+        {
+          "text": "They",
+          "start": 50.255,
+          "end": 50.418
+        },
+        {
+          "text": "share",
+          "start": 50.418,
+          "end": 50.718
+        },
+        {
+          "text": "fruit",
+          "start": 50.718,
+          "end": 51.155
+        },
+        {
+          "text": "and",
+          "start": 51.155,
+          "end": 51.293
+        },
+        {
+          "text": "warm",
+          "start": 51.293,
+          "end": 51.655
+        },
+        {
+          "text": "ponche",
+          "start": 51.655,
+          "end": 52.218
+        }
+      ]
+    },
+    {
+      "start": 52.218,
+      "end": 55.555,
+      "words": [
+        {
+          "text": "beside",
+          "start": 52.218,
+          "end": 52.593
+        },
+        {
+          "text": "a",
+          "start": 52.593,
+          "end": 52.668
+        },
+        {
+          "text": "colorful,",
+          "start": 52.668,
+          "end": 53.455
+        },
+        {
+          "text": "seven-pointed",
+          "start": 53.593,
+          "end": 54.355
+        },
+        {
+          "text": "star",
+          "start": 54.355,
+          "end": 54.68
+        },
+        {
+          "text": "piñata.",
+          "start": 54.68,
+          "end": 55.555
+        }
+      ]
+    },
+    {
+      "start": 56.575,
+      "end": 58.725,
+      "words": [
+        {
+          "text": "An",
+          "start": 56.575,
+          "end": 56.675
+        },
+        {
+          "text": "adult",
+          "start": 56.675,
+          "end": 57.063
+        },
+        {
+          "text": "pours",
+          "start": 57.063,
+          "end": 57.675
+        },
+        {
+          "text": "the",
+          "start": 57.675,
+          "end": 57.8
+        },
+        {
+          "text": "warm",
+          "start": 57.8,
+          "end": 58.163
+        },
+        {
+          "text": "fruit",
+          "start": 58.163,
+          "end": 58.725
+        }
+      ]
+    },
+    {
+      "start": 58.725,
+      "end": 60.55,
+      "words": [
+        {
+          "text": "drink",
+          "start": 58.725,
+          "end": 58.988
+        },
+        {
+          "text": "into",
+          "start": 58.988,
+          "end": 59.213
+        },
+        {
+          "text": "a",
+          "start": 59.213,
+          "end": 59.263
+        },
+        {
+          "text": "little",
+          "start": 59.263,
+          "end": 59.488
+        },
+        {
+          "text": "clay",
+          "start": 59.488,
+          "end": 59.863
+        },
+        {
+          "text": "cup.",
+          "start": 59.863,
+          "end": 60.55
+        }
+      ]
+    },
+    {
+      "start": 61.57,
+      "end": 63.407,
+      "words": [
+        {
+          "text": "A",
+          "start": 61.57,
+          "end": 61.657
+        },
+        {
+          "text": "child",
+          "start": 61.657,
+          "end": 62.07
+        },
+        {
+          "text": "spots",
+          "start": 62.07,
+          "end": 62.42
+        },
+        {
+          "text": "someone",
+          "start": 62.42,
+          "end": 62.695
+        },
+        {
+          "text": "outside",
+          "start": 62.695,
+          "end": 63.282
+        },
+        {
+          "text": "and",
+          "start": 63.282,
+          "end": 63.407
+        }
+      ]
+    },
+    {
+      "start": 63.407,
+      "end": 66.095,
+      "words": [
+        {
+          "text": "smiles.",
+          "start": 63.407,
+          "end": 64.32
+        },
+        {
+          "text": "They",
+          "start": 64.445,
+          "end": 64.558
+        },
+        {
+          "text": "make",
+          "start": 64.558,
+          "end": 64.782
+        },
+        {
+          "text": "room",
+          "start": 64.782,
+          "end": 65.095
+        },
+        {
+          "text": "beside",
+          "start": 65.095,
+          "end": 65.52
+        },
+        {
+          "text": "them.",
+          "start": 65.52,
+          "end": 66.095
+        }
+      ]
+    },
+    {
+      "start": 67.09,
+      "end": 69.615,
+      "words": [
+        {
+          "text": "This",
+          "start": 67.09,
+          "end": 67.377
+        },
+        {
+          "text": "is",
+          "start": 67.377,
+          "end": 67.565
+        },
+        {
+          "text": "how",
+          "start": 67.565,
+          "end": 67.79
+        },
+        {
+          "text": "families",
+          "start": 67.79,
+          "end": 68.727
+        },
+        {
+          "text": "joyfully",
+          "start": 68.727,
+          "end": 69.215
+        },
+        {
+          "text": "prepare",
+          "start": 69.215,
+          "end": 69.615
+        }
+      ]
+    },
+    {
+      "start": 69.615,
+      "end": 71.665,
+      "words": [
+        {
+          "text": "to",
+          "start": 69.615,
+          "end": 69.752
+        },
+        {
+          "text": "celebrate",
+          "start": 69.752,
+          "end": 70.252
+        },
+        {
+          "text": "the",
+          "start": 70.252,
+          "end": 70.34
+        },
+        {
+          "text": "birth",
+          "start": 70.34,
+          "end": 70.627
+        },
+        {
+          "text": "of",
+          "start": 70.627,
+          "end": 70.752
+        },
+        {
+          "text": "Jesus.",
+          "start": 70.752,
+          "end": 71.665
+        }
+      ]
+    },
+    {
+      "start": 72.685,
+      "end": 75.135,
+      "words": [
+        {
+          "text": "In",
+          "start": 72.685,
+          "end": 72.785
+        },
+        {
+          "text": "many",
+          "start": 72.785,
+          "end": 73.06
+        },
+        {
+          "text": "homes,",
+          "start": 73.06,
+          "end": 73.81
+        },
+        {
+          "text": "families",
+          "start": 73.947,
+          "end": 74.485
+        },
+        {
+          "text": "pray",
+          "start": 74.485,
+          "end": 74.71
+        },
+        {
+          "text": "together",
+          "start": 74.71,
+          "end": 75.135
+        }
+      ]
+    },
+    {
+      "start": 75.135,
+      "end": 76.835,
+      "words": [
+        {
+          "text": "beside",
+          "start": 75.135,
+          "end": 75.522
+        },
+        {
+          "text": "the",
+          "start": 75.522,
+          "end": 75.597
+        },
+        {
+          "text": "Nativity",
+          "start": 75.597,
+          "end": 76.047
+        },
+        {
+          "text": "scene.",
+          "start": 76.047,
+          "end": 76.835
+        }
+      ]
+    },
+    {
+      "start": 77.83,
+      "end": 79.505,
+      "words": [
+        {
+          "text": "When",
+          "start": 77.83,
+          "end": 77.942
+        },
+        {
+          "text": "we",
+          "start": 77.942,
+          "end": 78.08
+        },
+        {
+          "text": "welcome",
+          "start": 78.08,
+          "end": 78.505
+        },
+        {
+          "text": "someone",
+          "start": 78.505,
+          "end": 78.767
+        },
+        {
+          "text": "with",
+          "start": 78.767,
+          "end": 78.93
+        },
+        {
+          "text": "love,",
+          "start": 78.93,
+          "end": 79.505
+        }
+      ]
+    },
+    {
+      "start": 79.605,
+      "end": 81.655,
+      "words": [
+        {
+          "text": "we",
+          "start": 79.605,
+          "end": 79.755
+        },
+        {
+          "text": "make",
+          "start": 79.755,
+          "end": 79.98
+        },
+        {
+          "text": "room",
+          "start": 79.98,
+          "end": 80.23
+        },
+        {
+          "text": "for",
+          "start": 80.23,
+          "end": 80.392
+        },
+        {
+          "text": "Jesus,",
+          "start": 80.392,
+          "end": 80.88
+        },
+        {
+          "text": "too.",
+          "start": 80.967,
+          "end": 81.655
+        }
+      ]
+    }
+  ]
+}
